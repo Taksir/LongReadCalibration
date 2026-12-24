@@ -8,6 +8,7 @@ import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
 from heldout import biology as Y  # noqa: E402
+from heldout import biology_spread as W  # noqa: E402
 from heldout import calibration as C  # noqa: E402
 from heldout import gtex as G  # noqa: E402
 
@@ -71,6 +72,23 @@ def test_shifts(tmp_path):
     assert np.isclose(f["length"][0], np.log2((0.7 * 600 + 0.3 * 500) / (0.2 * 600 + 0.8 * 500))) and f["length"][1] == 0
     assert np.isclose(f["coding"][0], 0.5) and np.isnan(f["coding"][1]) and np.isclose(f["retained_intron"][0], -0.5)
     assert np.isclose(f["lacks_5prime"][0], -0.5) and np.isnan(f["lacks_5prime"][1]) and np.isclose(f["lacks_3prime"][1], 0)
+
+
+def test_even_spread(tmp_path):
+    rows = (lines("G1", "A", FULL, [(0, 60)]) + lines("G1", "B", FULL[1:], kind="retained_intron")
+            + lines("G2", "C", FULL, [(0, 60)]) + lines("G2", "E", FULL[:3], [(0, 60)]) + lines("G2", "F", FULL[:2], kind="retained_intron"))
+    A = Y.Isoforms(["G1", "G1", "G2", "G2", "G2"], list("ABCEF"), Y.read_annotation(write(tmp_path / "a.gtf", rows)))
+    long, even = np.array([0.9, 0.1, 0.8, 0.1, 0.1]), np.array([1 / 2] * 2 + [1 / 3] * 3)
+    short = 0.7 * long + 0.3 * even
+    unit = dict(study="x", cell="y", truth="z", est=[short], long=long, ok=np.array([True, True]))
+    r = pd.DataFrame(W.unit_rows(A, unit)).set_index("feature")
+    assert np.allclose(r.spread_weight, 0.3) and np.allclose(r.spread, r.observed, equal_nan=True)     # the planted spread is found
+    assert r.observed["length"] > 0 and r.observed["coding"] > 0 and r.observed["retained_intron"] < 0
+    assert (r.concentration_short < r.concentration_long).all() and (r.focused_share == 0).all()
+    g = np.array([1])
+    assert W.others(A, g, np.array([0, 2]), False) == 1 and W.others(A, g, np.array([0, 3]), True) == 0.5
+    r = pd.DataFrame(W.unit_rows(A, {**unit, "est": [np.array([0.9, 0.1, 0.0, 0.0, 1.0])]})).set_index("feature")
+    assert (r.focused_share == 1).all() and np.allclose(r.focused, r.observed, equal_nan=True) and np.allclose(r.random_longer, 1)
 
 
 @pytest.fixture(scope="module")

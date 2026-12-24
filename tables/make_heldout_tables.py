@@ -1074,6 +1074,21 @@ table("biology_features", "biologyfeatures",
       " & & & Mean & \\multicolumn{5}{c}{Long minus short usage} \\\\\n\\cmidrule(l){5-9}\n"
       "Study & Long reads & $n$ & length (\\%) & Protein coding & Retained intron & Without 3$'$ part & Without 5$'$ part & Marked for decay", body, wide=True)
 
+BE = tsv("biology_spread")
+SIGN = {"length": 1, "coding": 1, "retained_intron": -1, "nmd": -1, "lacks_5prime": -1, "lacks_3prime": -1}
+NAME = {"length": "Mean length (log$_2$ ratio)", "coding": "Protein coding", "retained_intron": "Retained intron", "nmd": "Marked for decay",
+        "lacks_3prime": "Without 3$'$ part", "lacks_5prime": "Without 5$'$ part"}
+body = []
+for k, kn in NAME.items():
+    q = BE[BE.feature == k]
+    body.append([kn, "more" if SIGN[k] > 0 else "less"] + [x for c in ("observed", "spread", "focused") for x in (span(q[c], 2), f"{(SIGN[k] * q[c] > 0).sum()}")])
+table("biology_spread", "biologyspread",
+      "Shift of each feature from short to long reads, observed and after an even spread of long-read usage, as the range over the 44 comparisons. The even spread mixes long-read usage with equal usage of all "
+      "isoforms of a gene, at the weight that gives the observed squared disagreement. Concentrated genes are those in which the sum of squared short-read usage is at least that of long-read usage. $n$ counts "
+      "the comparisons in which long reads have more (or less) of the feature, without regard to intervals.", "lllrlrlr",
+      " & Long & \\multicolumn{2}{c}{Observed} & \\multicolumn{2}{c}{Even spread} & \\multicolumn{2}{c}{Concentrated genes} \\\\\n\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}\\cmidrule(l){7-8}\n"
+      "Feature & reads & Shift & $n$ & Shift & $n$ & Shift & $n$", body, wide=True)
+
 
 def share(r, col, lo=None, hi=None):
     if pd.isna(r[col]):

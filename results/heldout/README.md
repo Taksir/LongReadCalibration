@@ -326,6 +326,7 @@ tests and estimates nothing again. A cell is one line and one long-read type (11
 | `biology_gene_features.tsv` | Rank correlation of the offset per gene with gene features |
 | `biology_across.tsv`, `biology_genes.tsv` | Genes whose predicted product differs in all three studies |
 | `biology_cohort.tsv` | GTEx samples without long reads: genes whose main isoform and predicted product change with calibration |
+| `biology_spread.tsv` | Added after these results (`heldout/biology_spread.py`): the shifts that an even spread of ambiguous reads gives, and the shifts in genes with concentrated short-read usage |
 
 | Code | Statement | Cells that pass | Result |
 | --- | --- | --- | --- |
@@ -344,4 +345,8 @@ tests and estimates nothing again. A cell is one line and one long-read type (11
 - The one cell that misses B2 and B3 is HEYA8 against PacBio (B3: 0.0085, interval -0.007 to 0.025; B2: 0.0023, -0.014 to 0.019).
 - Isoforms marked for nonsense-mediated decay miss in HepG2, H9 and HEYA8 against direct RNA. In H9 and HEYA8 the shift is in the other direction.
   Isoforms that lack a 5' part miss in A549 and HepG2 against PacBio, where the interval includes 0.
+- An even spread of long-read usage over the isoforms of a gene gives the observed direction in 44 of 44 comparisons for length, coding isoforms, retained
+  introns and a missing 3' part. In genes whose short-read usage is at least as concentrated as the long-read usage, the direction of length and of the
+  missing 3' part stays (44 of 44), and that of coding isoforms (10) and retained introns (20) does not. The cause of the direction can therefore lie on
+  the short-read side.
 - The 3,546 GTEx samples have no long reads. `biology_cohort.tsv` counts changes and does not show that they are right.

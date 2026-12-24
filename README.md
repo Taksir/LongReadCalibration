@@ -3,8 +3,9 @@
 LongReadCalibration holds the analysis code, tests, result tables and test protocols for this study. The manuscript is not in this repository.
 
 Within a study, short-read and long-read isoform usage differ mainly by an offset of each isoform that the samples share.
-Long reads move usage toward longer, protein-coding isoforms with a complete 3' part, and the predicted main protein differs
-in 14% to 28% of protein-coding genes. A few samples with both read types measure the offset and calibrate the short reads of
+The offset has one consistent direction: long reads give more usage to longer, protein-coding isoforms with a complete 3'
+part. An even spread of ambiguous short reads can account for the shift in coding isoforms and retained introns. The predicted
+main protein differs in 14% to 28% of protein-coding genes. A few samples with both read types measure the offset and calibrate the short reads of
 the other samples. The claim is agreement with the long-read protocol used, not better accuracy. Targeted panels chosen from
 the offset are a secondary result: panels learned in SG-NEx failed in LongBench.
 
@@ -43,7 +44,7 @@ export PYTHONPATH=src:.
 python -m pytest tests -q
 ```
 
-A successful run ends with `130 passed` and may list warnings. It took 6 to 16 minutes on 4 cores, nearly all of it
+A successful run ends with `131 passed` and may list warnings. It took 6 to 16 minutes on 4 cores, nearly all of it
 in `tests/theory`.
 
 To run one group only:
@@ -199,6 +200,13 @@ python3 -m heldout.biology --run
 
 It uses the usage estimates of the tests above and estimates nothing again. Questions, definitions and criteria are in
 `heldout/BIOLOGY.md`. The tables are `results/heldout/biology_*.tsv`.
+
+```
+python3 -m heldout.biology_spread --run
+```
+
+A check added after these results: the shifts that an even spread of ambiguous reads would give, written to
+`results/heldout/biology_spread.tsv`.
 
 ### Genome-wide rankings
 
