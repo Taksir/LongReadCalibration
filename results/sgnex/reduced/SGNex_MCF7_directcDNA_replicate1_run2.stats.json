@@ -1,0 +1,36 @@
+{
+ "bam": "SGNex_MCF7_directcDNA_replicate1_run2.bam",
+ "counts": {
+  "drop_3prime_incomplete": 167700,
+  "drop_short_or_low_aln_frac": 213845,
+  "drop_start_too_late": 0,
+  "primary_in_kept_genes": 625901,
+  "skip_secondary_supp_unmapped": 2148014,
+  "used": 244356,
+  "used_full": 34358
+ },
+ "idx_reads_in_scanned_contigs": 2773915,
+ "kind": "long",
+ "n_class_rows": 28381,
+ "params": {
+  "L": 150,
+  "min_aln_frac": 0.5,
+  "min_len": 100,
+  "tau3": 50,
+  "tau5": 25
+ },
+ "sample": "SGNex_MCF7_directcDNA_replicate1_run2",
+ "seconds": 22.2,
+ "start_pos_hist_10bins": [
+  101250,
+  32874,
+  20489,
+  17062,
+  15648,
+  12559,
+  12866,
+  15649,
+  11732,
+  4227
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "note": "Stopping-rule replay on simulated data. Fixed before any replay run. The lambda*c values in stopping_lambda.json are computed from the TRUE design (oracle panel and true curves) by stopping_calibrate.py, not from any replicate.",
+ "sim_config": "sim/config.json",
+ "variant": "main",
+ "replicates": 30,
+ "panel_sizes": [50, 200, 500],
+ "primary_panel_size": 200,
+ "panel_policy": "voi_capacity",
+ "panel_reference_budget_per_gene": 50,
+ "panel_note": "Panel chosen as in the main run at 108,100 long reads (50 per universe gene) and design from the same short reads. Replay reads are on-target only; off-target reads are not simulated and cost nothing.",
+ "target_reads_per_panel_gene": [5, 20, 60, 200, 600],
+ "target_note": "Fisher-form oracle stop N* = t x panel size on the true curves of the oracle panel; lambda*c is the share-weighted marginal value at that point.",
+ "batches": {"pilot_reads_per_panel_gene": 10, "factor": 1.25, "max_reads_per_panel_gene": 1500},
+ "regime_threshold": 0.2,
+ "seeds": {"replay_long_reads": 21, "replay_picks": 22},
+ "loss": "squared usage error summed over panel genes + lambda*c*N",
+ "rules": ["batch_fisher", "derivative_hybrid", "plan_from_pilot", "pilot_only", "run_to_end"],
+ "baselines": ["fisher_oracle_stop", "hindsight_best_grid_stop", "best_fixed_depth_over_replicates"]
+}

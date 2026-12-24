@@ -1,0 +1,62 @@
+hypothesis	line	truth	value	passed	detail
+H1a	Hct116	direct_cDNA	0.0330355	True	removed learned 0.0454 K 0.0123
+H1b	Hct116	direct_cDNA	0.0232955	True	best other expr: removed 0.0221
+H2	Hct116	direct_cDNA	0.0181283	True	removed learned_free 0.0673 none 0.0491
+H3	Hct116	direct_cDNA	1.18096	True	Salmon error 0.234 to 0.277, 1/n ratio 0.062
+H3	Hct116	direct_cDNA	1.25551	True	RSEM error 0.179 to 0.225, 1/n ratio 0.062
+H4	Hct116	direct_cDNA	0.036417	True	n=2: tempered 0.1062 full 0.2335 long 0.1426
+H4	Hct116	direct_cDNA	0.0069944	True	n=8: tempered 0.0433 full 0.2143 long 0.0503
+H5a	Hct116	direct_cDNA	0.227226	True	no new reads: reference 0.0180 short 0.2452; own long reads per gene to match 32
+H1a	Hct116	direct_RNA	0.0278293	True	removed learned 0.0271 K -0.0008
+H1b	Hct116	direct_RNA	0.0122085	True	best other lowdepth: removed 0.0149
+H2	Hct116	direct_RNA	0.0112295	True	removed learned_free 0.0367 none 0.0254
+H3	Hct116	direct_RNA	1.19087	True	Salmon error 0.237 to 0.282, 1/n ratio 0.062
+H3	Hct116	direct_RNA	1.30965	True	RSEM error 0.195 to 0.255, 1/n ratio 0.062
+H4	Hct116	direct_RNA	0.047521	True	n=2: tempered 0.1588 full 0.2334 long 0.2063
+H4	Hct116	direct_RNA	0.015663	True	n=8: tempered 0.1369 full 0.2198 long 0.1525
+H5a	Hct116	direct_RNA	0.131668	True	no new reads: reference 0.1103 short 0.2420; own long reads per gene to match 32
+H5b	Hct116	direct_cDNA	0.00154521	True	removed shift 0.00208 none 0.00053
+H5b	Hct116	direct_cDNA	0.0014363	True	removed shift 0.00208 K 0.00064
+H1a	MCF7	direct_cDNA	0.0583204	True	removed learned 0.0829 K 0.0245
+H1b	MCF7	direct_cDNA	0.0399601	True	best other expr: removed 0.0429
+H2	MCF7	direct_cDNA	0.017369	True	removed learned_free 0.0923 none 0.0749
+H3	MCF7	direct_cDNA	1.28755	True	Salmon error 0.219 to 0.282, 1/n ratio 0.087
+H3	MCF7	direct_cDNA	1.35125	True	RSEM error 0.211 to 0.286, 1/n ratio 0.087
+H4	MCF7	direct_cDNA	0.046575	True	n=2: tempered 0.1538 full 0.2987 long 0.2004
+H4	MCF7	direct_cDNA	0.0199881	True	n=8: tempered 0.0935 full 0.2811 long 0.1135
+H5a	MCF7	direct_cDNA	0.29759	True	no new reads: reference 0.0144 short 0.3120; own long reads per gene to match more than 256
+H1a	MCF7	direct_RNA	0.0453504	True	removed learned 0.0476 K 0.0023
+H1b	MCF7	direct_RNA	0.0212632	True	best other expr: removed 0.0263
+H2	MCF7	direct_RNA	0.00771179	True	removed learned_free 0.0504 none 0.0426
+H3	MCF7	direct_RNA	1.40245	True	Salmon error 0.223 to 0.313, 1/n ratio 0.087
+H3	MCF7	direct_RNA	1.47754	True	RSEM error 0.218 to 0.323, 1/n ratio 0.087
+H4	MCF7	direct_RNA	0.045685	True	n=2: tempered 0.1935 full 0.3050 long 0.2392
+H4	MCF7	direct_RNA	0.021936	True	n=8: tempered 0.1656 full 0.2916 long 0.1875
+H5a	MCF7	direct_RNA	0.203551	True	no new reads: reference 0.1099 short 0.3134; own long reads per gene to match more than 256
+H5b	MCF7	direct_cDNA	0.000867115	True	removed shift 0.00096 none 0.00009
+H5b	MCF7	direct_cDNA	0.000631747	True	removed shift 0.00096 K 0.00033
+H1a	K562	direct_cDNA	0.0641303	True	removed learned 0.1117 K 0.0476
+H1b	K562	direct_cDNA	0.0433069	True	best other invvar: removed 0.0684
+H2	K562	direct_cDNA	0.0213847	True	removed learned_free 0.1203 none 0.0989
+H3	K562	direct_cDNA	1.31633	True	Salmon error 0.217 to 0.286, 1/n ratio 0.054
+H3	K562	direct_cDNA	1.28114	True	RSEM error 0.197 to 0.252, 1/n ratio 0.054
+H4	K562	direct_cDNA	0.036704	True	n=2: tempered 0.1092 full 0.2516 long 0.1459
+H4	K562	direct_cDNA	0.0095829	True	n=8: tempered 0.0469 full 0.2401 long 0.0565
+H5a	K562	direct_cDNA	0.242606	True	no new reads: reference 0.0181 short 0.2607; own long reads per gene to match 64
+H1a	K562	direct_RNA	0.0620245	True	removed learned 0.0811 K 0.0191
+H1b	K562	direct_RNA	0.0260786	True	best other lowdepth: removed 0.0550
+H2	K562	direct_RNA	0.0188058	True	removed learned_free 0.0841 none 0.0653
+H3	K562	direct_RNA	1.40723	True	Salmon error 0.217 to 0.305, 1/n ratio 0.054
+H3	K562	direct_RNA	1.39522	True	RSEM error 0.205 to 0.286, 1/n ratio 0.054
+H4	K562	direct_RNA	0.045815	True	n=2: tempered 0.1521 full 0.2620 long 0.1979
+H4	K562	direct_RNA	0.016854	True	n=8: tempered 0.1190 full 0.2522 long 0.1358
+H5a	K562	direct_RNA	0.165615	True	no new reads: reference 0.1039 short 0.2695; own long reads per gene to match more than 256
+H5b	K562	direct_cDNA	0.00229106	True	removed shift 0.00268 none 0.00039
+H5b	K562	direct_cDNA	0.00205127	True	removed shift 0.00268 K 0.00063
+H1a	ALL	both	1	True	6 of 6
+H1b	ALL	both	1	True	6 of 6
+H2	ALL	both	1	True	6 of 6
+H3	ALL	both	1	True	12 of 12
+H4	ALL	both	1	True	12 of 12
+H5a	ALL	both	1	True	6 of 6
+H5b	ALL	both	1	True	6 of 6

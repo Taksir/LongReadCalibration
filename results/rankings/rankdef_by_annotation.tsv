@@ -1,0 +1,5 @@
+set	annotation	n_genes	rank_deficient_ours	rank_deficient_code	median_isoforms_used
+expressed_genes_in_both	gencode50_models	12018	0.28316	0.32401	23
+expressed_genes_in_both	ensembl91_models	12018	0.0061574	0.020469	8
+gencode50_all	gencode50_models	35215	0.12818	0.15144	9
+gencode50_dropped_fewer_than_2_isoforms_at_L150	gencode50_models	10			1

@@ -1,0 +1,36 @@
+{
+ "bam": "SGNex_K562_directcDNA_replicate3_run1.bam",
+ "counts": {
+  "drop_3prime_incomplete": 132058,
+  "drop_short_or_low_aln_frac": 136613,
+  "drop_start_too_late": 0,
+  "primary_in_kept_genes": 436294,
+  "skip_secondary_supp_unmapped": 1400036,
+  "used": 167623,
+  "used_full": 26454
+ },
+ "idx_reads_in_scanned_contigs": 1836330,
+ "kind": "long",
+ "n_class_rows": 20938,
+ "params": {
+  "L": 150,
+  "min_aln_frac": 0.5,
+  "min_len": 100,
+  "tau3": 50,
+  "tau5": 25
+ },
+ "sample": "SGNex_K562_directcDNA_replicate3_run1",
+ "seconds": 19.1,
+ "start_pos_hist_10bins": [
+  58443,
+  21078,
+  14648,
+  10988,
+  12650,
+  9270,
+  12291,
+  11402,
+  11488,
+  5365
+ ]
+}

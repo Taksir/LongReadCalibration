@@ -1,0 +1,16 @@
+test	line	test_rep	stratum	comparison	mean_sq	genes
+0	Hct116	3	sequin genes	short_vs_known	0.066163678955368	22
+0	Hct116	3	sequin genes	pooled_long_truth_vs_known	0.0538104873095152	22
+0	Hct116	3	sequin genes	test_all_reads_vs_known	0.0402235979794059	22
+1	Hct116	4	sequin genes	short_vs_known	0.0666447553793349	22
+1	Hct116	4	sequin genes	pooled_long_truth_vs_known	0.0433494289591685	22
+1	Hct116	4	sequin genes	test_all_reads_vs_known	0.0593043672644457	22
+2	Hct116	5	sequin genes	short_vs_known	0.0751655303608244	23
+2	Hct116	5	sequin genes	pooled_long_truth_vs_known	0.0458392123423876	23
+2	Hct116	5	sequin genes	test_all_reads_vs_known	0.047845948149729	23
+3	MCF7	3	sequin genes	short_vs_known	0.0708865314597306	19
+3	MCF7	3	sequin genes	pooled_long_truth_vs_known	0.0341061245082693	19
+3	MCF7	3	sequin genes	test_all_reads_vs_known	0.0416773684989706	19
+4	MCF7	4	sequin genes	short_vs_known	0.0729504866751478	15
+4	MCF7	4	sequin genes	pooled_long_truth_vs_known	0.0459782203374229	15
+4	MCF7	4	sequin genes	test_all_reads_vs_known	0.042103959340966	15

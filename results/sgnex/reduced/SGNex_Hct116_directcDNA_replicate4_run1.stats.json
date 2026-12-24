@@ -1,0 +1,37 @@
+{
+ "bam": "SGNex_Hct116_directcDNA_replicate4_run1.bam",
+ "counts": {
+  "drop_3prime_incomplete": 1902705,
+  "drop_short_or_low_aln_frac": 1478540,
+  "drop_start_too_late": 0,
+  "primary_in_kept_genes": 6104513,
+  "skip_secondary_supp_unmapped": 17583110,
+  "spike_primary": 520,
+  "used": 2723268,
+  "used_full": 554307
+ },
+ "idx_reads_in_scanned_contigs": 23688143,
+ "kind": "long",
+ "n_class_rows": 61379,
+ "params": {
+  "L": 150,
+  "min_aln_frac": 0.5,
+  "min_len": 100,
+  "tau3": 50,
+  "tau5": 25
+ },
+ "sample": "SGNex_Hct116_directcDNA_replicate4_run1",
+ "seconds": 47.5,
+ "start_pos_hist_10bins": [
+  1237980,
+  343216,
+  255782,
+  180178,
+  160209,
+  113169,
+  114517,
+  143015,
+  124455,
+  50747
+ ]
+}

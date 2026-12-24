@@ -1,0 +1,113 @@
+{
+  "note": "Fixed before the runs. Reduction settings: see sgnex/reduce.py docstring. Samples are SG-NEx transcriptome BAMs.",
+  "bucket": "https://sg-nex-data.s3.amazonaws.com/data",
+  "reduce": {
+    "tau5": 25,
+    "tau3": 50,
+    "min_aln_frac": 0.5,
+    "min_len": 100,
+    "L": 150
+  },
+  "lines": {
+    "Hct116": {
+      "ont": [
+        "SGNex_Hct116_directcDNA_replicate3_run2",
+        "SGNex_Hct116_directcDNA_replicate4_run1",
+        "SGNex_Hct116_directcDNA_replicate5_run1"
+      ],
+      "illumina": [
+        "SGNex_Hct116_Illumina_replicate3_run1",
+        "SGNex_Hct116_Illumina_replicate4_run1",
+        "SGNex_Hct116_Illumina_replicate5_run1"
+      ]
+    },
+    "MCF7": {
+      "ont": [
+        "SGNex_MCF7_directcDNA_replicate1_run2",
+        "SGNex_MCF7_directcDNA_replicate3_run3",
+        "SGNex_MCF7_directcDNA_replicate4_run2"
+      ],
+      "illumina": [
+        "SGNex_MCF7_Illumina_replicate3_run1",
+        "SGNex_MCF7_Illumina_replicate4_run1",
+        "SGNex_MCF7_Illumina_replicate2_run1"
+      ]
+    },
+    "K562": {
+      "ont": [
+        "SGNex_K562_directcDNA_replicate1_run2",
+        "SGNex_K562_directcDNA_replicate2_run1",
+        "SGNex_K562_directcDNA_replicate2_run2",
+        "SGNex_K562_directcDNA_replicate3_run1",
+        "SGNex_K562_directcDNA_replicate4_run2"
+      ],
+      "illumina": [
+        "SGNex_K562_Illumina_replicate3_run1",
+        "SGNex_K562_Illumina_replicate4_run1",
+        "SGNex_K562_Illumina_replicate5_run1"
+      ]
+    },
+    "A549": {
+      "ont": [
+        "SGNex_A549_directcDNA_replicate1_run3",
+        "SGNex_A549_directcDNA_replicate2_run1",
+        "SGNex_A549_directcDNA_replicate3_run1",
+        "SGNex_A549_directcDNA_replicate3_run2",
+        "SGNex_A549_directcDNA_replicate5_run3"
+      ],
+      "illumina": [
+        "SGNex_A549_Illumina_replicate3_run1"
+      ]
+    },
+    "HepG2": {
+      "ont": [
+        "SGNex_HepG2_directcDNA_replicate1_run1",
+        "SGNex_HepG2_directcDNA_replicate1_run2",
+        "SGNex_HepG2_directcDNA_replicate4_run1",
+        "SGNex_HepG2_directcDNA_replicate4_run2",
+        "SGNex_HepG2_directcDNA_replicate5_run3"
+      ],
+      "illumina": [
+        "SGNex_HepG2_Illumina_replicate4_run1"
+      ]
+    },
+    "H9": {
+      "ont": [
+        "SGNex_H9_directcDNA_replicate1_run2",
+        "SGNex_H9_directcDNA_replicate2_run3",
+        "SGNex_H9_directcDNA_replicate3_run3",
+        "SGNex_H9_directcDNA_replicate4_run3"
+      ],
+      "illumina": [
+        "SGNex_H9_Illumina_replicate2_run1"
+      ]
+    },
+    "HEYA8": {
+      "ont": [
+        "SGNex_HEYA8_directcDNA_replicate1_run3",
+        "SGNex_HEYA8_directcDNA_replicate2_run3",
+        "SGNex_HEYA8_directcDNA_replicate3_run2"
+      ],
+      "illumina": [
+        "SGNex_HEYA8_Illumina_replicate1_run1"
+      ]
+    }
+  },
+  "inputs": {
+    "note": "Expected checksums of the annotation inputs; `python -m sgnex.inputs` checks them. URLs are in data_manifest.tsv.",
+    "ensembl91_gtf": {
+      "url": "https://sg-nex-data.s3.amazonaws.com/data/annotations/gtf_file/Homo_sapiens.GRCh38.91.gtf",
+      "md5": "0fe9b2670938a740154f5260e7d3bf89"
+    },
+    "spikein_gtf": {
+      "url": "https://sg-nex-data.s3.amazonaws.com/data/annotations/gtf_file/hg38_sequins_SIRV_ERCCs_longSIRVs_corrected.gtf",
+      "md5": "782b47a5f25dee906e31d93ae3f026e2"
+    },
+    "sequin_gtf_md5": "308dd9ce6150ed397eaf4b8215d2a6fb",
+    "spike_in_rds": {
+      "url": "https://sg-nex-data.s3.amazonaws.com/data/processed_data/manuscript/raw/spike_in.rds",
+      "md5": "4b60b6a85a8121ba57b118411500a28c"
+    },
+    "spike_in_tsv_md5": "953db202b3bbb0344e5e7f0d3a4fb753"
+  }
+}

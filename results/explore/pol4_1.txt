@@ -1,0 +1,24 @@
+test 1 genes 4705 with reference 2483
+k=200 B=1000 truth ours full GAIN x1000: none 0.4  learned 2.4  learned_top 0.6  K 0.8  K+expr 0.5  expr 0.1  lowdepth 2.2  R0 2.3  gini 0.6  VOI_now 2.0  VOI_d3 1.0
+k=200 B=1000 truth ours long GAIN x1000: none 11.6  learned 28.2  learned_top 23.8  K 2.5  K+expr 3.4  expr 10.3  lowdepth 7.3  R0 5.3  gini 3.2  VOI_now 3.1  VOI_d3 4.5
+k=200 B=1000 truth ours t10  GAIN x1000: none 16.9  learned 23.4  learned_top 17.3  K 3.6  K+expr 4.4  expr 9.0  lowdepth 7.3  R0 6.7  gini 4.3  VOI_now 3.4  VOI_d3 5.6
+k=200 B=1000 truth dRNA full GAIN x1000: none 0.3  learned 1.8  learned_top 0.5  K 0.4  K+expr 0.3  expr 0.1  lowdepth 1.9  R0 1.4  gini 0.5  VOI_now 1.2  VOI_d3 0.7
+k=200 B=1000 truth dRNA long GAIN x1000: none 5.8  learned 19.6  learned_top 16.3  K 1.4  K+expr 1.6  expr 5.1  lowdepth 6.3  R0 1.5  gini 1.0  VOI_now 1.0  VOI_d3 1.0
+k=200 B=1000 truth dRNA t10  GAIN x1000: none 9.1  learned 16.1  learned_top 11.7  K -0.5  K+expr 0.5  expr 4.4  lowdepth 5.9  R0 2.1  gini 2.2  VOI_now 1.1  VOI_d3 2.0
+k=200 B=5000 truth ours full GAIN x1000: none 1.8  learned 8.4  learned_top 2.7  K 2.2  K+expr 1.4  expr 0.4  lowdepth 6.2  R0 6.3  gini 1.9  VOI_now 6.5  VOI_d3 3.9
+k=200 B=5000 truth ours long GAIN x1000: none 31.6  learned 34.1  learned_top 35.1  K 6.2  K+expr 7.4  expr 14.6  lowdepth 10.2  R0 9.0  gini 7.4  VOI_now 9.0  VOI_d3 8.6
+k=200 B=5000 truth ours t10  GAIN x1000: none 49.1  learned 29.3  learned_top 28.8  K 6.3  K+expr 7.5  expr 12.4  lowdepth 9.9  R0 9.4  gini 7.8  VOI_now 9.4  VOI_d3 9.0
+k=200 B=5000 truth dRNA full GAIN x1000: none 1.3  learned 6.7  learned_top 2.0  K 1.3  K+expr 0.8  expr 0.3  lowdepth 5.4  R0 3.7  gini 1.4  VOI_now 3.7  VOI_d3 2.5
+k=200 B=5000 truth dRNA long GAIN x1000: none 14.5  learned 22.3  learned_top 23.0  K 1.6  K+expr 2.2  expr 6.7  lowdepth 8.6  R0 3.4  gini 3.3  VOI_now 3.8  VOI_d3 3.5
+k=200 B=5000 truth dRNA t10  GAIN x1000: none 26.0  learned 18.7  learned_top 18.5  K -1.2  K+expr 0.2  expr 5.7  lowdepth 8.0  R0 3.0  gini 3.6  VOI_now 3.3  VOI_d3 3.5
+k=500 B=5000 truth ours full GAIN x1000: none 1.8  learned 7.9  learned_top 2.9  K 2.3  K+expr 1.5  expr 0.6  lowdepth 7.0  R0 7.9  gini 2.8  VOI_now 7.0  VOI_d3 5.5
+k=500 B=5000 truth ours long GAIN x1000: none 31.6  learned 50.8  learned_top 50.7  K 10.3  K+expr 13.9  expr 24.5  lowdepth 20.4  R0 16.9  gini 15.8  VOI_now 10.5  VOI_d3 19.0
+k=500 B=5000 truth ours t10  GAIN x1000: none 49.1  learned 45.0  learned_top 42.4  K 11.9  K+expr 15.2  expr 22.0  lowdepth 20.8  R0 19.0  gini 17.7  VOI_now 11.1  VOI_d3 20.7
+k=500 B=5000 truth dRNA full GAIN x1000: none 1.3  learned 6.0  learned_top 2.1  K 1.3  K+expr 0.9  expr 0.4  lowdepth 5.8  R0 5.0  gini 1.9  VOI_now 4.2  VOI_d3 3.8
+k=500 B=5000 truth dRNA long GAIN x1000: none 14.5  learned 31.7  learned_top 31.8  K 3.6  K+expr 4.5  expr 12.1  lowdepth 15.4  R0 6.9  gini 5.0  VOI_now 4.9  VOI_d3 7.5
+k=500 B=5000 truth dRNA t10  GAIN x1000: none 26.0  learned 27.1  learned_top 26.4  K -0.7  K+expr 2.4  expr 10.7  lowdepth 14.9  R0 6.7  gini 7.4  VOI_now 4.5  VOI_d3 9.0
+reference-prior world: genes 2483, error without new reads 18.02
+  spearman with reference-prior error: shift 0.35 between-line 0.12 gini 0.47 K 0.52
+  k=200 B=5000 GAIN x1000: none 0.50  shift 1.74  between 0.98  both 1.78  voi_shift 1.93  K 0.49  expr 0.31  gini 0.61  hind 5.68
+  k=500 B=5000 GAIN x1000: none 0.50  shift 1.80  between 0.83  both 1.45  voi_shift 2.09  K 0.69  expr 0.36  gini 0.73  hind 5.68
+  k=500 B=30000 GAIN x1000: none 2.19  shift 4.45  between 2.20  both 3.91  voi_shift 4.64  K 2.09  expr 1.04  gini 2.15  hind 9.35

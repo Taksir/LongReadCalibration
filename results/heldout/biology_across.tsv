@@ -1,0 +1,5 @@
+studies	genes	observed	expected	largest_permuted	differs_SG-NEx	differs_LongBench	differs_GTEx
+SG-NEx and LongBench and GTEx	865	14	0.325	3	61	59	68
+SG-NEx and LongBench	865	19	4.205	11	61	59	
+SG-NEx and GTEx	865	31	4.839	13	61		68
+LongBench and GTEx	865	27	4.636	13		59	68

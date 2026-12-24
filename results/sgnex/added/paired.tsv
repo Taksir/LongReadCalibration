@@ -1,0 +1,1441 @@
+scope	a	b	k	B	metric	diff_e3	lo_e3	hi_e3	n	fed	wins
+across_tests	voi_capacity	K_expr50	50	2000	gain_sq_all	1.90337	1.07733	2.72941	6	True	6
+Hct116	voi_capacity	K_expr50	50	2000	gain_sq_all	1.23143			3	True	
+K562	voi_capacity	K_expr50	50	2000	gain_sq_all	2.86342			1	True	
+MCF7	voi_capacity	K_expr50	50	2000	gain_sq_all	2.43126			2	True	
+across_tests	voi_capacity	K_expr50	50	2000	gain_sq_wexpr	-0.739099	-1.31086	-0.167333	6	True	0
+Hct116	voi_capacity	K_expr50	50	2000	gain_sq_wexpr	-1.21218			3	True	
+K562	voi_capacity	K_expr50	50	2000	gain_sq_wexpr	-0.282803			1	True	
+MCF7	voi_capacity	K_expr50	50	2000	gain_sq_wexpr	-0.257628			2	True	
+across_tests	voi_capacity	K_expr50	50	5000	gain_sq_all	2.01116	0.78825	3.23406	6	False	6
+Hct116	voi_capacity	K_expr50	50	5000	gain_sq_all	1.03944			3	False	
+K562	voi_capacity	K_expr50	50	5000	gain_sq_all	3.10831			1	False	
+MCF7	voi_capacity	K_expr50	50	5000	gain_sq_all	2.92016			2	False	
+across_tests	voi_capacity	K_expr50	50	5000	gain_sq_wexpr	-2.02752	-2.96699	-1.08804	6	False	0
+Hct116	voi_capacity	K_expr50	50	5000	gain_sq_wexpr	-2.74122			3	False	
+K562	voi_capacity	K_expr50	50	5000	gain_sq_wexpr	-1.48645			1	False	
+MCF7	voi_capacity	K_expr50	50	5000	gain_sq_wexpr	-1.22749			2	False	
+across_tests	voi_capacity	K_expr50	50	10000	gain_sq_all	1.56336	0.258391	2.86833	6	False	6
+Hct116	voi_capacity	K_expr50	50	10000	gain_sq_all	0.633464			3	False	
+K562	voi_capacity	K_expr50	50	10000	gain_sq_all	2.19307			1	False	
+MCF7	voi_capacity	K_expr50	50	10000	gain_sq_all	2.64335			2	False	
+across_tests	voi_capacity	K_expr50	50	10000	gain_sq_wexpr	-3.75686	-4.75609	-2.75763	6	False	0
+Hct116	voi_capacity	K_expr50	50	10000	gain_sq_wexpr	-4.40096			3	False	
+K562	voi_capacity	K_expr50	50	10000	gain_sq_wexpr	-3.491			1	False	
+MCF7	voi_capacity	K_expr50	50	10000	gain_sq_wexpr	-2.92364			2	False	
+across_tests	voi_capacity	K_expr50	50	30000	gain_sq_all	0.519598	-0.381121	1.42032	6	False	4
+Hct116	voi_capacity	K_expr50	50	30000	gain_sq_all	-0.0529555			3	False	
+K562	voi_capacity	K_expr50	50	30000	gain_sq_all	0.127169			1	False	
+MCF7	voi_capacity	K_expr50	50	30000	gain_sq_all	1.57464			2	False	
+across_tests	voi_capacity	K_expr50	50	30000	gain_sq_wexpr	-6.13203	-7.61497	-4.64909	6	False	0
+Hct116	voi_capacity	K_expr50	50	30000	gain_sq_wexpr	-5.45295			3	False	
+K562	voi_capacity	K_expr50	50	30000	gain_sq_wexpr	-8.4845			1	False	
+MCF7	voi_capacity	K_expr50	50	30000	gain_sq_wexpr	-5.97441			2	False	
+across_tests	voi_capacity	K_expr50	50	100000	gain_sq_all	0.307112	-0.283228	0.897451	6	False	4
+Hct116	voi_capacity	K_expr50	50	100000	gain_sq_all	-0.0904574			3	False	
+K562	voi_capacity	K_expr50	50	100000	gain_sq_all	0.0645603			1	False	
+MCF7	voi_capacity	K_expr50	50	100000	gain_sq_all	1.02474			2	False	
+across_tests	voi_capacity	K_expr50	50	100000	gain_sq_wexpr	-6.73137	-9.14282	-4.31993	6	False	0
+Hct116	voi_capacity	K_expr50	50	100000	gain_sq_wexpr	-5.4967			3	False	
+K562	voi_capacity	K_expr50	50	100000	gain_sq_wexpr	-8.49411			1	False	
+MCF7	voi_capacity	K_expr50	50	100000	gain_sq_wexpr	-7.70201			2	False	
+across_tests	voi_capacity	K_expr50	200	2000	gain_sq_all	2.60543	2.02951	3.18135	6	True	6
+Hct116	voi_capacity	K_expr50	200	2000	gain_sq_all	2.53698			3	True	
+K562	voi_capacity	K_expr50	200	2000	gain_sq_all	2.66624			1	True	
+MCF7	voi_capacity	K_expr50	200	2000	gain_sq_all	2.6777			2	True	
+across_tests	voi_capacity	K_expr50	200	2000	gain_sq_wexpr	-0.811238	-1.02524	-0.597237	6	True	0
+Hct116	voi_capacity	K_expr50	200	2000	gain_sq_wexpr	-0.834371			3	True	
+K562	voi_capacity	K_expr50	200	2000	gain_sq_wexpr	-0.58501			1	True	
+MCF7	voi_capacity	K_expr50	200	2000	gain_sq_wexpr	-0.889652			2	True	
+across_tests	voi_capacity	K_expr50	200	5000	gain_sq_all	4.81693	3.84226	5.7916	6	True	6
+Hct116	voi_capacity	K_expr50	200	5000	gain_sq_all	4.86713			3	True	
+K562	voi_capacity	K_expr50	200	5000	gain_sq_all	4.58169			1	True	
+MCF7	voi_capacity	K_expr50	200	5000	gain_sq_all	4.85926			2	True	
+across_tests	voi_capacity	K_expr50	200	5000	gain_sq_wexpr	-1.86043	-2.26584	-1.45503	6	True	0
+Hct116	voi_capacity	K_expr50	200	5000	gain_sq_wexpr	-1.67788			3	True	
+K562	voi_capacity	K_expr50	200	5000	gain_sq_wexpr	-1.74629			1	True	
+MCF7	voi_capacity	K_expr50	200	5000	gain_sq_wexpr	-2.19133			2	True	
+across_tests	voi_capacity	K_expr50	200	10000	gain_sq_all	6.21001	4.74183	7.67819	6	False	6
+Hct116	voi_capacity	K_expr50	200	10000	gain_sq_all	5.55556			3	False	
+K562	voi_capacity	K_expr50	200	10000	gain_sq_all	6.59891			1	False	
+MCF7	voi_capacity	K_expr50	200	10000	gain_sq_all	6.99725			2	False	
+across_tests	voi_capacity	K_expr50	200	10000	gain_sq_wexpr	-3.72017	-4.53705	-2.90329	6	False	0
+Hct116	voi_capacity	K_expr50	200	10000	gain_sq_wexpr	-3.25638			3	False	
+K562	voi_capacity	K_expr50	200	10000	gain_sq_wexpr	-3.61142			1	False	
+MCF7	voi_capacity	K_expr50	200	10000	gain_sq_wexpr	-4.47023			2	False	
+across_tests	voi_capacity	K_expr50	200	30000	gain_sq_all	6.59198	3.01007	10.1739	6	False	6
+Hct116	voi_capacity	K_expr50	200	30000	gain_sq_all	4.20435			3	False	
+K562	voi_capacity	K_expr50	200	30000	gain_sq_all	9.01973			1	False	
+MCF7	voi_capacity	K_expr50	200	30000	gain_sq_all	8.95955			2	False	
+across_tests	voi_capacity	K_expr50	200	30000	gain_sq_wexpr	-10.1687	-12.6472	-7.69011	6	False	0
+Hct116	voi_capacity	K_expr50	200	30000	gain_sq_wexpr	-8.5321			3	False	
+K562	voi_capacity	K_expr50	200	30000	gain_sq_wexpr	-10.8417			1	False	
+MCF7	voi_capacity	K_expr50	200	30000	gain_sq_wexpr	-12.2869			2	False	
+across_tests	voi_capacity	K_expr50	200	100000	gain_sq_all	1.77712	0.477857	3.07637	6	False	6
+Hct116	voi_capacity	K_expr50	200	100000	gain_sq_all	1.16039			3	False	
+K562	voi_capacity	K_expr50	200	100000	gain_sq_all	0.527817			1	False	
+MCF7	voi_capacity	K_expr50	200	100000	gain_sq_all	3.32686			2	False	
+across_tests	voi_capacity	K_expr50	200	100000	gain_sq_wexpr	-20.3055	-27.0845	-13.5266	6	False	0
+Hct116	voi_capacity	K_expr50	200	100000	gain_sq_wexpr	-15.3265			3	False	
+K562	voi_capacity	K_expr50	200	100000	gain_sq_wexpr	-27.7634			1	False	
+MCF7	voi_capacity	K_expr50	200	100000	gain_sq_wexpr	-24.0452			2	False	
+across_tests	voi_capacity	K_expr50	500	2000	gain_sq_all	2.657	2.15656	3.15745	6	True	6
+Hct116	voi_capacity	K_expr50	500	2000	gain_sq_all	2.58505			3	True	
+K562	voi_capacity	K_expr50	500	2000	gain_sq_all	2.77428			1	True	
+MCF7	voi_capacity	K_expr50	500	2000	gain_sq_all	2.70629			2	True	
+across_tests	voi_capacity	K_expr50	500	2000	gain_sq_wexpr	-1.16984	-1.48564	-0.854033	6	True	0
+Hct116	voi_capacity	K_expr50	500	2000	gain_sq_wexpr	-0.931712			3	True	
+K562	voi_capacity	K_expr50	500	2000	gain_sq_wexpr	-1.64467			1	True	
+MCF7	voi_capacity	K_expr50	500	2000	gain_sq_wexpr	-1.28961			2	True	
+across_tests	voi_capacity	K_expr50	500	5000	gain_sq_all	4.8302	4.02934	5.63106	6	True	6
+Hct116	voi_capacity	K_expr50	500	5000	gain_sq_all	5.10122			3	True	
+K562	voi_capacity	K_expr50	500	5000	gain_sq_all	4.41806			1	True	
+MCF7	voi_capacity	K_expr50	500	5000	gain_sq_all	4.62974			2	True	
+across_tests	voi_capacity	K_expr50	500	5000	gain_sq_wexpr	-2.97332	-4.08988	-1.85676	6	True	0
+Hct116	voi_capacity	K_expr50	500	5000	gain_sq_wexpr	-2.07412			3	True	
+K562	voi_capacity	K_expr50	500	5000	gain_sq_wexpr	-4.5687			1	True	
+MCF7	voi_capacity	K_expr50	500	5000	gain_sq_wexpr	-3.52443			2	True	
+across_tests	voi_capacity	K_expr50	500	10000	gain_sq_all	7.01652	5.80367	8.22937	6	False	6
+Hct116	voi_capacity	K_expr50	500	10000	gain_sq_all	7.76225			3	False	
+K562	voi_capacity	K_expr50	500	10000	gain_sq_all	6.10411			1	False	
+MCF7	voi_capacity	K_expr50	500	10000	gain_sq_all	6.35413			2	False	
+across_tests	voi_capacity	K_expr50	500	10000	gain_sq_wexpr	-5.79797	-8.25893	-3.33701	6	False	0
+Hct116	voi_capacity	K_expr50	500	10000	gain_sq_wexpr	-3.75169			3	False	
+K562	voi_capacity	K_expr50	500	10000	gain_sq_wexpr	-9.02401			1	False	
+MCF7	voi_capacity	K_expr50	500	10000	gain_sq_wexpr	-7.25437			2	False	
+across_tests	voi_capacity	K_expr50	500	30000	gain_sq_all	12.4424	11.2117	13.6732	6	False	6
+Hct116	voi_capacity	K_expr50	500	30000	gain_sq_all	12.6669			3	False	
+K562	voi_capacity	K_expr50	500	30000	gain_sq_all	13.9754			1	False	
+MCF7	voi_capacity	K_expr50	500	30000	gain_sq_all	11.3392			2	False	
+across_tests	voi_capacity	K_expr50	500	30000	gain_sq_wexpr	-15.0699	-21.2072	-8.93261	6	False	0
+Hct116	voi_capacity	K_expr50	500	30000	gain_sq_wexpr	-9.82115			3	False	
+K562	voi_capacity	K_expr50	500	30000	gain_sq_wexpr	-22.054			1	False	
+MCF7	voi_capacity	K_expr50	500	30000	gain_sq_wexpr	-19.4509			2	False	
+across_tests	voi_capacity	K_expr50	500	100000	gain_sq_all	9.99459	4.19203	15.7972	6	False	6
+Hct116	voi_capacity	K_expr50	500	100000	gain_sq_all	8.14936			3	False	
+K562	voi_capacity	K_expr50	500	100000	gain_sq_all	11.8835			1	False	
+MCF7	voi_capacity	K_expr50	500	100000	gain_sq_all	11.818			2	False	
+across_tests	voi_capacity	K_expr50	500	100000	gain_sq_wexpr	-38.743	-54.6928	-22.7931	6	False	0
+Hct116	voi_capacity	K_expr50	500	100000	gain_sq_wexpr	-25.1576			3	False	
+K562	voi_capacity	K_expr50	500	100000	gain_sq_wexpr	-57.2819			1	False	
+MCF7	voi_capacity	K_expr50	500	100000	gain_sq_wexpr	-49.8515			2	False	
+across_tests	voi_capacity	K	50	2000	gain_sq_all	1.42629	0.81328	2.03931	6	True	6
+Hct116	voi_capacity	K	50	2000	gain_sq_all	0.987055			3	True	
+K562	voi_capacity	K	50	2000	gain_sq_all	1.58197			1	True	
+MCF7	voi_capacity	K	50	2000	gain_sq_all	2.00731			2	True	
+across_tests	voi_capacity	K	50	2000	gain_sq_wexpr	-0.556094	-1.01546	-0.0967284	6	True	0
+Hct116	voi_capacity	K	50	2000	gain_sq_wexpr	-0.42007			3	True	
+K562	voi_capacity	K	50	2000	gain_sq_wexpr	-1.43122			1	True	
+MCF7	voi_capacity	K	50	2000	gain_sq_wexpr	-0.322566			2	True	
+across_tests	voi_capacity	K	50	5000	gain_sq_all	1.23028	0.361121	2.09944	6	False	6
+Hct116	voi_capacity	K	50	5000	gain_sq_all	0.676838			3	False	
+K562	voi_capacity	K	50	5000	gain_sq_all	0.925843			1	False	
+MCF7	voi_capacity	K	50	5000	gain_sq_all	2.21267			2	False	
+across_tests	voi_capacity	K	50	5000	gain_sq_wexpr	-1.48683	-2.70797	-0.265695	6	False	0
+Hct116	voi_capacity	K	50	5000	gain_sq_wexpr	-0.81461			3	False	
+K562	voi_capacity	K	50	5000	gain_sq_wexpr	-3.73831			1	False	
+MCF7	voi_capacity	K	50	5000	gain_sq_wexpr	-1.36943			2	False	
+across_tests	voi_capacity	K	50	10000	gain_sq_all	0.628486	-0.337067	1.59404	6	False	5
+Hct116	voi_capacity	K	50	10000	gain_sq_all	0.278182			3	False	
+K562	voi_capacity	K	50	10000	gain_sq_all	-0.429801			1	False	
+MCF7	voi_capacity	K	50	10000	gain_sq_all	1.68308			2	False	
+across_tests	voi_capacity	K	50	10000	gain_sq_wexpr	-2.54543	-4.59488	-0.495973	6	False	0
+Hct116	voi_capacity	K	50	10000	gain_sq_wexpr	-1.11423			3	False	
+K562	voi_capacity	K	50	10000	gain_sq_wexpr	-6.06531			1	False	
+MCF7	voi_capacity	K	50	10000	gain_sq_wexpr	-2.93228			2	False	
+across_tests	voi_capacity	K	50	30000	gain_sq_all	0.174984	-0.396828	0.746796	6	False	2
+Hct116	voi_capacity	K	50	30000	gain_sq_all	0.0354059			3	False	
+K562	voi_capacity	K	50	30000	gain_sq_all	-0.221199			1	False	
+MCF7	voi_capacity	K	50	30000	gain_sq_all	0.582442			2	False	
+across_tests	voi_capacity	K	50	30000	gain_sq_wexpr	-3.34273	-6.07405	-0.611403	6	False	0
+Hct116	voi_capacity	K	50	30000	gain_sq_wexpr	-1.26279			3	False	
+K562	voi_capacity	K	50	30000	gain_sq_wexpr	-5.92428			1	False	
+MCF7	voi_capacity	K	50	30000	gain_sq_wexpr	-5.17186			2	False	
+across_tests	voi_capacity	K	50	100000	gain_sq_all	0.207092	-0.312542	0.726725	6	False	3
+Hct116	voi_capacity	K	50	100000	gain_sq_all	0.00810418			3	False	
+K562	voi_capacity	K	50	100000	gain_sq_all	-0.283807			1	False	
+MCF7	voi_capacity	K	50	100000	gain_sq_all	0.751023			2	False	
+across_tests	voi_capacity	K	50	100000	gain_sq_wexpr	-3.35383	-6.03807	-0.669593	6	False	0
+Hct116	voi_capacity	K	50	100000	gain_sq_wexpr	-1.29851			3	False	
+K562	voi_capacity	K	50	100000	gain_sq_wexpr	-5.93388			1	False	
+MCF7	voi_capacity	K	50	100000	gain_sq_wexpr	-5.14679			2	False	
+across_tests	voi_capacity	K	200	2000	gain_sq_all	2.15775	1.72551	2.58998	6	True	6
+Hct116	voi_capacity	K	200	2000	gain_sq_all	2.12437			3	True	
+K562	voi_capacity	K	200	2000	gain_sq_all	2.44207			1	True	
+MCF7	voi_capacity	K	200	2000	gain_sq_all	2.06565			2	True	
+across_tests	voi_capacity	K	200	2000	gain_sq_wexpr	-0.655294	-0.966749	-0.34384	6	True	0
+Hct116	voi_capacity	K	200	2000	gain_sq_wexpr	-0.90927			3	True	
+K562	voi_capacity	K	200	2000	gain_sq_wexpr	-0.324001			1	True	
+MCF7	voi_capacity	K	200	2000	gain_sq_wexpr	-0.439977			2	True	
+across_tests	voi_capacity	K	200	5000	gain_sq_all	3.9569	3.34748	4.56632	6	True	6
+Hct116	voi_capacity	K	200	5000	gain_sq_all	4.10202			3	True	
+K562	voi_capacity	K	200	5000	gain_sq_all	4.1319			1	True	
+MCF7	voi_capacity	K	200	5000	gain_sq_all	3.65172			2	True	
+across_tests	voi_capacity	K	200	5000	gain_sq_wexpr	-1.40299	-1.79326	-1.01273	6	True	0
+Hct116	voi_capacity	K	200	5000	gain_sq_wexpr	-1.69327			3	True	
+K562	voi_capacity	K	200	5000	gain_sq_wexpr	-1.09991			1	True	
+MCF7	voi_capacity	K	200	5000	gain_sq_wexpr	-1.11913			2	True	
+across_tests	voi_capacity	K	200	10000	gain_sq_all	4.97003	4.06241	5.87764	6	False	6
+Hct116	voi_capacity	K	200	10000	gain_sq_all	4.42978			3	False	
+K562	voi_capacity	K	200	10000	gain_sq_all	5.79765			1	False	
+MCF7	voi_capacity	K	200	10000	gain_sq_all	5.36658			2	False	
+across_tests	voi_capacity	K	200	10000	gain_sq_wexpr	-2.74962	-3.32275	-2.17649	6	False	0
+Hct116	voi_capacity	K	200	10000	gain_sq_wexpr	-3.15661			3	False	
+K562	voi_capacity	K	200	10000	gain_sq_wexpr	-2.45436			1	False	
+MCF7	voi_capacity	K	200	10000	gain_sq_wexpr	-2.28677			2	False	
+across_tests	voi_capacity	K	200	30000	gain_sq_all	4.94413	0.981701	8.90656	6	False	6
+Hct116	voi_capacity	K	200	30000	gain_sq_all	2.81574			3	False	
+K562	voi_capacity	K	200	30000	gain_sq_all	7.52917			1	False	
+MCF7	voi_capacity	K	200	30000	gain_sq_all	6.84419			2	False	
+across_tests	voi_capacity	K	200	30000	gain_sq_wexpr	-6.55612	-7.81133	-5.30091	6	False	0
+Hct116	voi_capacity	K	200	30000	gain_sq_wexpr	-6.53743			3	False	
+K562	voi_capacity	K	200	30000	gain_sq_wexpr	-7.74215			1	False	
+MCF7	voi_capacity	K	200	30000	gain_sq_wexpr	-5.99114			2	False	
+across_tests	voi_capacity	K	200	100000	gain_sq_all	2.28059	1.05823	3.50295	6	False	6
+Hct116	voi_capacity	K	200	100000	gain_sq_all	1.25545			3	False	
+K562	voi_capacity	K	200	100000	gain_sq_all	3.72104			1	False	
+MCF7	voi_capacity	K	200	100000	gain_sq_all	3.09808			2	False	
+across_tests	voi_capacity	K	200	100000	gain_sq_wexpr	-10.0621	-14.1773	-5.94685	6	False	0
+Hct116	voi_capacity	K	200	100000	gain_sq_wexpr	-7.82396			3	False	
+K562	voi_capacity	K	200	100000	gain_sq_wexpr	-13.8541			1	False	
+MCF7	voi_capacity	K	200	100000	gain_sq_wexpr	-11.5233			2	False	
+across_tests	voi_capacity	K	500	2000	gain_sq_all	2.0377	1.53355	2.54185	6	True	6
+Hct116	voi_capacity	K	500	2000	gain_sq_all	2.12869			3	True	
+K562	voi_capacity	K	500	2000	gain_sq_all	2.11917			1	True	
+MCF7	voi_capacity	K	500	2000	gain_sq_all	1.86048			2	True	
+across_tests	voi_capacity	K	500	2000	gain_sq_wexpr	-0.899515	-1.16201	-0.637018	6	True	0
+Hct116	voi_capacity	K	500	2000	gain_sq_wexpr	-0.896543			3	True	
+K562	voi_capacity	K	500	2000	gain_sq_wexpr	-0.667364			1	True	
+MCF7	voi_capacity	K	500	2000	gain_sq_wexpr	-1.02005			2	True	
+across_tests	voi_capacity	K	500	5000	gain_sq_all	3.49748	2.46739	4.52758	6	True	6
+Hct116	voi_capacity	K	500	5000	gain_sq_all	4.25061			3	True	
+K562	voi_capacity	K	500	5000	gain_sq_all	2.88967			1	True	
+MCF7	voi_capacity	K	500	5000	gain_sq_all	2.67169			2	True	
+across_tests	voi_capacity	K	500	5000	gain_sq_wexpr	-2.17336	-2.79621	-1.55052	6	True	0
+Hct116	voi_capacity	K	500	5000	gain_sq_wexpr	-1.83016			3	True	
+K562	voi_capacity	K	500	5000	gain_sq_wexpr	-2.17585			1	True	
+MCF7	voi_capacity	K	500	5000	gain_sq_wexpr	-2.68692			2	True	
+across_tests	voi_capacity	K	500	10000	gain_sq_all	4.87102	2.90454	6.8375	6	False	6
+Hct116	voi_capacity	K	500	10000	gain_sq_all	6.43574			3	False	
+K562	voi_capacity	K	500	10000	gain_sq_all	3.58432			1	False	
+MCF7	voi_capacity	K	500	10000	gain_sq_all	3.16729			2	False	
+across_tests	voi_capacity	K	500	10000	gain_sq_wexpr	-4.1482	-5.53771	-2.75869	6	False	0
+Hct116	voi_capacity	K	500	10000	gain_sq_wexpr	-3.2454			3	False	
+K562	voi_capacity	K	500	10000	gain_sq_wexpr	-4.3589			1	False	
+MCF7	voi_capacity	K	500	10000	gain_sq_wexpr	-5.39705			2	False	
+across_tests	voi_capacity	K	500	30000	gain_sq_all	8.41335	5.83809	10.9886	6	False	6
+Hct116	voi_capacity	K	500	30000	gain_sq_all	10.2798			3	False	
+K562	voi_capacity	K	500	30000	gain_sq_all	8.82873			1	False	
+MCF7	voi_capacity	K	500	30000	gain_sq_all	5.40596			2	False	
+across_tests	voi_capacity	K	500	30000	gain_sq_wexpr	-10.1485	-13.3406	-6.9565	6	False	0
+Hct116	voi_capacity	K	500	30000	gain_sq_wexpr	-8.11529			3	False	
+K562	voi_capacity	K	500	30000	gain_sq_wexpr	-9.77885			1	False	
+MCF7	voi_capacity	K	500	30000	gain_sq_wexpr	-13.3832			2	False	
+across_tests	voi_capacity	K	500	100000	gain_sq_all	5.14686	1.67382	8.6199	6	False	5
+Hct116	voi_capacity	K	500	100000	gain_sq_all	5.41353			3	False	
+K562	voi_capacity	K	500	100000	gain_sq_all	4.48624			1	False	
+MCF7	voi_capacity	K	500	100000	gain_sq_all	5.07717			2	False	
+across_tests	voi_capacity	K	500	100000	gain_sq_wexpr	-23.3667	-29.1507	-17.5827	6	False	0
+Hct116	voi_capacity	K	500	100000	gain_sq_wexpr	-19.1099			3	False	
+K562	voi_capacity	K	500	100000	gain_sq_wexpr	-27.8553			1	False	
+MCF7	voi_capacity	K	500	100000	gain_sq_wexpr	-27.5076			2	False	
+across_tests	voi_capacity	none	50	2000	gain_sq_all	1.65083	0.892169	2.40949	6	True	6
+Hct116	voi_capacity	none	50	2000	gain_sq_all	1.07471			3	True	
+K562	voi_capacity	none	50	2000	gain_sq_all	2.71896			1	True	
+MCF7	voi_capacity	none	50	2000	gain_sq_all	1.98094			2	True	
+across_tests	voi_capacity	none	50	2000	gain_sq_wexpr	-1.05525	-1.26948	-0.841011	6	True	0
+Hct116	voi_capacity	none	50	2000	gain_sq_wexpr	-1.19584			3	True	
+K562	voi_capacity	none	50	2000	gain_sq_wexpr	-1.01943			1	True	
+MCF7	voi_capacity	none	50	2000	gain_sq_wexpr	-0.862272			2	True	
+across_tests	voi_capacity	none	50	5000	gain_sq_all	0.918367	0.023993	1.81274	6	False	6
+Hct116	voi_capacity	none	50	5000	gain_sq_all	0.338463			3	False	
+K562	voi_capacity	none	50	5000	gain_sq_all	1.89229			1	False	
+MCF7	voi_capacity	none	50	5000	gain_sq_all	1.30126			2	False	
+across_tests	voi_capacity	none	50	5000	gain_sq_wexpr	-3.33449	-3.81438	-2.8546	6	False	0
+Hct116	voi_capacity	none	50	5000	gain_sq_wexpr	-3.30559			3	False	
+K562	voi_capacity	none	50	5000	gain_sq_wexpr	-3.90564			1	False	
+MCF7	voi_capacity	none	50	5000	gain_sq_wexpr	-3.09227			2	False	
+across_tests	voi_capacity	none	50	10000	gain_sq_all	-1.05453	-1.94944	-0.15962	6	False	1
+Hct116	voi_capacity	none	50	10000	gain_sq_all	-1.16004			3	False	
+K562	voi_capacity	none	50	10000	gain_sq_all	-0.836207			1	False	
+MCF7	voi_capacity	none	50	10000	gain_sq_all	-1.00542			2	False	
+across_tests	voi_capacity	none	50	10000	gain_sq_wexpr	-7.1197	-8.195	-6.04439	6	False	0
+Hct116	voi_capacity	none	50	10000	gain_sq_wexpr	-6.70983			3	False	
+K562	voi_capacity	none	50	10000	gain_sq_wexpr	-8.76366			1	False	
+MCF7	voi_capacity	none	50	10000	gain_sq_wexpr	-6.91251			2	False	
+across_tests	voi_capacity	none	50	30000	gain_sq_all	-8.59008	-11.0946	-6.08557	6	False	0
+Hct116	voi_capacity	none	50	30000	gain_sq_all	-6.71157			3	False	
+K562	voi_capacity	none	50	30000	gain_sq_all	-10.1512			1	False	
+MCF7	voi_capacity	none	50	30000	gain_sq_all	-10.6273			2	False	
+across_tests	voi_capacity	none	50	30000	gain_sq_wexpr	-20.9053	-24.1532	-17.6574	6	False	0
+Hct116	voi_capacity	none	50	30000	gain_sq_wexpr	-19.0431			3	False	
+K562	voi_capacity	none	50	30000	gain_sq_wexpr	-26.289			1	False	
+MCF7	voi_capacity	none	50	30000	gain_sq_wexpr	-21.0068			2	False	
+across_tests	voi_capacity	none	50	100000	gain_sq_all	-29.7984	-38.4464	-21.1503	6	False	0
+Hct116	voi_capacity	none	50	100000	gain_sq_all	-22.4462			3	False	
+K562	voi_capacity	none	50	100000	gain_sq_all	-36.2144			1	False	
+MCF7	voi_capacity	none	50	100000	gain_sq_all	-37.6185			2	False	
+across_tests	voi_capacity	none	50	100000	gain_sq_wexpr	-58.8281	-67.6572	-49.999	6	False	0
+Hct116	voi_capacity	none	50	100000	gain_sq_wexpr	-53.0604			3	False	
+K562	voi_capacity	none	50	100000	gain_sq_wexpr	-73.226			1	False	
+MCF7	voi_capacity	none	50	100000	gain_sq_wexpr	-60.2807			2	False	
+across_tests	voi_capacity	none	200	2000	gain_sq_all	2.63206	2.05424	3.20987	6	True	6
+Hct116	voi_capacity	none	200	2000	gain_sq_all	2.63093			3	True	
+K562	voi_capacity	none	200	2000	gain_sq_all	2.73827			1	True	
+MCF7	voi_capacity	none	200	2000	gain_sq_all	2.58064			2	True	
+across_tests	voi_capacity	none	200	2000	gain_sq_wexpr	-0.872494	-1.03547	-0.709516	6	True	0
+Hct116	voi_capacity	none	200	2000	gain_sq_wexpr	-0.929201			3	True	
+K562	voi_capacity	none	200	2000	gain_sq_wexpr	-1.0087			1	True	
+MCF7	voi_capacity	none	200	2000	gain_sq_wexpr	-0.719332			2	True	
+across_tests	voi_capacity	none	200	5000	gain_sq_all	4.3804	3.48602	5.27479	6	True	6
+Hct116	voi_capacity	none	200	5000	gain_sq_all	4.62543			3	True	
+K562	voi_capacity	none	200	5000	gain_sq_all	4.17331			1	True	
+MCF7	voi_capacity	none	200	5000	gain_sq_all	4.11642			2	True	
+across_tests	voi_capacity	none	200	5000	gain_sq_wexpr	-2.59552	-2.99308	-2.19797	6	True	0
+Hct116	voi_capacity	none	200	5000	gain_sq_wexpr	-2.55142			3	True	
+K562	voi_capacity	none	200	5000	gain_sq_wexpr	-3.20817			1	True	
+MCF7	voi_capacity	none	200	5000	gain_sq_wexpr	-2.35536			2	True	
+across_tests	voi_capacity	none	200	10000	gain_sq_all	4.80143	3.82859	5.77427	6	False	6
+Hct116	voi_capacity	none	200	10000	gain_sq_all	4.56335			3	False	
+K562	voi_capacity	none	200	10000	gain_sq_all	5.0645			1	False	
+MCF7	voi_capacity	none	200	10000	gain_sq_all	5.02701			2	False	
+across_tests	voi_capacity	none	200	10000	gain_sq_wexpr	-5.82083	-6.58085	-5.06081	6	False	0
+Hct116	voi_capacity	none	200	10000	gain_sq_wexpr	-5.74649			3	False	
+K562	voi_capacity	none	200	10000	gain_sq_wexpr	-6.90772			1	False	
+MCF7	voi_capacity	none	200	10000	gain_sq_wexpr	-5.38889			2	False	
+across_tests	voi_capacity	none	200	30000	gain_sq_all	1.00325	-2.65983	4.66633	6	False	3
+Hct116	voi_capacity	none	200	30000	gain_sq_all	-0.24476			3	False	
+K562	voi_capacity	none	200	30000	gain_sq_all	3.1439			1	False	
+MCF7	voi_capacity	none	200	30000	gain_sq_all	1.80494			2	False	
+across_tests	voi_capacity	none	200	30000	gain_sq_wexpr	-18.4641	-21.0721	-15.8562	6	False	0
+Hct116	voi_capacity	none	200	30000	gain_sq_wexpr	-17.9578			3	False	
+K562	voi_capacity	none	200	30000	gain_sq_wexpr	-21.8829			1	False	
+MCF7	voi_capacity	none	200	30000	gain_sq_wexpr	-17.5142			2	False	
+across_tests	voi_capacity	none	200	100000	gain_sq_all	-19.8283	-25.5062	-14.1505	6	False	0
+Hct116	voi_capacity	none	200	100000	gain_sq_all	-16.1237			3	False	
+K562	voi_capacity	none	200	100000	gain_sq_all	-22.6492			1	False	
+MCF7	voi_capacity	none	200	100000	gain_sq_all	-23.9749			2	False	
+across_tests	voi_capacity	none	200	100000	gain_sq_wexpr	-56.1473	-63.8368	-48.4577	6	False	0
+Hct116	voi_capacity	none	200	100000	gain_sq_wexpr	-51.8782			3	False	
+K562	voi_capacity	none	200	100000	gain_sq_wexpr	-68.8257			1	False	
+MCF7	voi_capacity	none	200	100000	gain_sq_wexpr	-56.2116			2	False	
+across_tests	voi_capacity	none	500	2000	gain_sq_all	2.63983	2.04898	3.23067	6	True	6
+Hct116	voi_capacity	none	500	2000	gain_sq_all	2.63211			3	True	
+K562	voi_capacity	none	500	2000	gain_sq_all	2.76054			1	True	
+MCF7	voi_capacity	none	500	2000	gain_sq_all	2.59103			2	True	
+across_tests	voi_capacity	none	500	2000	gain_sq_wexpr	-0.870826	-1.03669	-0.704966	6	True	0
+Hct116	voi_capacity	none	500	2000	gain_sq_wexpr	-0.929442			3	True	
+K562	voi_capacity	none	500	2000	gain_sq_wexpr	-1.00637			1	True	
+MCF7	voi_capacity	none	500	2000	gain_sq_wexpr	-0.715129			2	True	
+across_tests	voi_capacity	none	500	5000	gain_sq_all	4.52995	3.54744	5.51246	6	True	6
+Hct116	voi_capacity	none	500	5000	gain_sq_all	4.93586			3	True	
+K562	voi_capacity	none	500	5000	gain_sq_all	4.13584			1	True	
+MCF7	voi_capacity	none	500	5000	gain_sq_all	4.11814			2	True	
+across_tests	voi_capacity	none	500	5000	gain_sq_wexpr	-2.55737	-2.94952	-2.16522	6	True	0
+Hct116	voi_capacity	none	500	5000	gain_sq_wexpr	-2.47186			3	True	
+K562	voi_capacity	none	500	5000	gain_sq_wexpr	-3.2166			1	True	
+MCF7	voi_capacity	none	500	5000	gain_sq_wexpr	-2.35603			2	True	
+across_tests	voi_capacity	none	500	10000	gain_sq_all	6.02984	4.50338	7.55631	6	False	6
+Hct116	voi_capacity	none	500	10000	gain_sq_all	7.01788			3	False	
+K562	voi_capacity	none	500	10000	gain_sq_all	5.07017			1	False	
+MCF7	voi_capacity	none	500	10000	gain_sq_all	5.02763			2	False	
+across_tests	voi_capacity	none	500	10000	gain_sq_wexpr	-5.5672	-6.38308	-4.75133	6	False	0
+Hct116	voi_capacity	none	500	10000	gain_sq_wexpr	-5.23969			3	False	
+K562	voi_capacity	none	500	10000	gain_sq_wexpr	-6.90625			1	False	
+MCF7	voi_capacity	none	500	10000	gain_sq_wexpr	-5.38895			2	False	
+across_tests	voi_capacity	none	500	30000	gain_sq_all	8.48585	6.68456	10.2871	6	False	6
+Hct116	voi_capacity	none	500	30000	gain_sq_all	9.23437			3	False	
+K562	voi_capacity	none	500	30000	gain_sq_all	10.2962			1	False	
+MCF7	voi_capacity	none	500	30000	gain_sq_all	6.45787			2	False	
+across_tests	voi_capacity	none	500	30000	gain_sq_wexpr	-16.6097	-18.3676	-14.8518	6	False	0
+Hct116	voi_capacity	none	500	30000	gain_sq_wexpr	-16.1699			3	False	
+K562	voi_capacity	none	500	30000	gain_sq_wexpr	-18.917			1	False	
+MCF7	voi_capacity	none	500	30000	gain_sq_wexpr	-16.1159			2	False	
+across_tests	voi_capacity	none	500	100000	gain_sq_all	-4.51579	-11.3118	2.28024	6	False	1
+Hct116	voi_capacity	none	500	100000	gain_sq_all	-4.93753			3	False	
+K562	voi_capacity	none	500	100000	gain_sq_all	-1.59469			1	False	
+MCF7	voi_capacity	none	500	100000	gain_sq_all	-5.34373			2	False	
+across_tests	voi_capacity	none	500	100000	gain_sq_wexpr	-51.7449	-57.9772	-45.5125	6	False	0
+Hct116	voi_capacity	none	500	100000	gain_sq_wexpr	-49.9141			3	False	
+K562	voi_capacity	none	500	100000	gain_sq_wexpr	-60.2979			1	False	
+MCF7	voi_capacity	none	500	100000	gain_sq_wexpr	-50.2145			2	False	
+across_tests	voi_capacity	expr	50	2000	gain_sq_all	2.47883	1.46106	3.49661	6	True	6
+Hct116	voi_capacity	expr	50	2000	gain_sq_all	1.65023			3	True	
+K562	voi_capacity	expr	50	2000	gain_sq_all	3.79734			1	True	
+MCF7	voi_capacity	expr	50	2000	gain_sq_all	3.06249			2	True	
+across_tests	voi_capacity	expr	50	2000	gain_sq_wexpr	-1.11823	-1.84728	-0.389174	6	True	0
+Hct116	voi_capacity	expr	50	2000	gain_sq_wexpr	-1.66693			3	True	
+K562	voi_capacity	expr	50	2000	gain_sq_wexpr	-1.13014			1	True	
+MCF7	voi_capacity	expr	50	2000	gain_sq_wexpr	-0.289219			2	True	
+across_tests	voi_capacity	expr	50	5000	gain_sq_all	2.97364	1.48784	4.45945	6	False	6
+Hct116	voi_capacity	expr	50	5000	gain_sq_all	1.76759			3	False	
+K562	voi_capacity	expr	50	5000	gain_sq_all	4.55139			1	False	
+MCF7	voi_capacity	expr	50	5000	gain_sq_all	3.99386			2	False	
+across_tests	voi_capacity	expr	50	5000	gain_sq_wexpr	-3.34331	-4.81716	-1.86945	6	False	0
+Hct116	voi_capacity	expr	50	5000	gain_sq_wexpr	-4.31414			3	False	
+K562	voi_capacity	expr	50	5000	gain_sq_wexpr	-3.94781			1	False	
+MCF7	voi_capacity	expr	50	5000	gain_sq_wexpr	-1.5848			2	False	
+across_tests	voi_capacity	expr	50	10000	gain_sq_all	2.96279	1.28643	4.63915	6	False	6
+Hct116	voi_capacity	expr	50	10000	gain_sq_all	1.6634			3	False	
+K562	voi_capacity	expr	50	10000	gain_sq_all	4.22938			1	False	
+MCF7	voi_capacity	expr	50	10000	gain_sq_all	4.27857			2	False	
+across_tests	voi_capacity	expr	50	10000	gain_sq_wexpr	-6.90988	-9.51546	-4.30429	6	False	0
+Hct116	voi_capacity	expr	50	10000	gain_sq_wexpr	-8.34292			3	False	
+K562	voi_capacity	expr	50	10000	gain_sq_wexpr	-8.8595			1	False	
+MCF7	voi_capacity	expr	50	10000	gain_sq_wexpr	-3.7855			2	False	
+across_tests	voi_capacity	expr	50	30000	gain_sq_all	2.4033	0.707422	4.09917	6	False	6
+Hct116	voi_capacity	expr	50	30000	gain_sq_all	1.16796			3	False	
+K562	voi_capacity	expr	50	30000	gain_sq_all	3.12177			1	False	
+MCF7	voi_capacity	expr	50	30000	gain_sq_all	3.89706			2	False	
+across_tests	voi_capacity	expr	50	30000	gain_sq_wexpr	-18.8901	-25.5764	-12.2038	6	False	0
+Hct116	voi_capacity	expr	50	30000	gain_sq_wexpr	-21.9734			3	False	
+K562	voi_capacity	expr	50	30000	gain_sq_wexpr	-25.4176			1	False	
+MCF7	voi_capacity	expr	50	30000	gain_sq_wexpr	-11.0014			2	False	
+across_tests	voi_capacity	expr	50	100000	gain_sq_all	1.03504	-0.548808	2.61888	6	False	5
+Hct116	voi_capacity	expr	50	100000	gain_sq_all	0.238044			3	False	
+K562	voi_capacity	expr	50	100000	gain_sq_all	0.0342632			1	False	
+MCF7	voi_capacity	expr	50	100000	gain_sq_all	2.73091			2	False	
+across_tests	voi_capacity	expr	50	100000	gain_sq_wexpr	-44.5741	-60.8546	-28.2936	6	False	0
+Hct116	voi_capacity	expr	50	100000	gain_sq_wexpr	-50.6886			3	False	
+K562	voi_capacity	expr	50	100000	gain_sq_wexpr	-63.6034			1	False	
+MCF7	voi_capacity	expr	50	100000	gain_sq_wexpr	-25.8876			2	False	
+across_tests	voi_capacity	expr	200	2000	gain_sq_all	3.35712	2.69733	4.01691	6	True	6
+Hct116	voi_capacity	expr	200	2000	gain_sq_all	3.1557			3	True	
+K562	voi_capacity	expr	200	2000	gain_sq_all	3.68505			1	True	
+MCF7	voi_capacity	expr	200	2000	gain_sq_all	3.49529			2	True	
+across_tests	voi_capacity	expr	200	2000	gain_sq_wexpr	-1.16032	-1.45653	-0.864101	6	True	0
+Hct116	voi_capacity	expr	200	2000	gain_sq_wexpr	-1.3517			3	True	
+K562	voi_capacity	expr	200	2000	gain_sq_wexpr	-1.21028			1	True	
+MCF7	voi_capacity	expr	200	2000	gain_sq_wexpr	-0.84826			2	True	
+across_tests	voi_capacity	expr	200	5000	gain_sq_all	6.18263	5.18045	7.18482	6	True	6
+Hct116	voi_capacity	expr	200	5000	gain_sq_all	5.93562			3	True	
+K562	voi_capacity	expr	200	5000	gain_sq_all	6.49243			1	True	
+MCF7	voi_capacity	expr	200	5000	gain_sq_all	6.39825			2	True	
+across_tests	voi_capacity	expr	200	5000	gain_sq_wexpr	-3.27161	-3.85645	-2.68677	6	True	0
+Hct116	voi_capacity	expr	200	5000	gain_sq_wexpr	-3.56754			3	True	
+K562	voi_capacity	expr	200	5000	gain_sq_wexpr	-3.66711			1	True	
+MCF7	voi_capacity	expr	200	5000	gain_sq_wexpr	-2.62996			2	True	
+across_tests	voi_capacity	expr	200	10000	gain_sq_all	8.32276	6.54585	10.0997	6	False	6
+Hct116	voi_capacity	expr	200	10000	gain_sq_all	7.15619			3	False	
+K562	voi_capacity	expr	200	10000	gain_sq_all	9.45655			1	False	
+MCF7	voi_capacity	expr	200	10000	gain_sq_all	9.50572			2	False	
+across_tests	voi_capacity	expr	200	10000	gain_sq_wexpr	-7.09023	-8.22997	-5.95048	6	False	0
+Hct116	voi_capacity	expr	200	10000	gain_sq_wexpr	-7.59025			3	False	
+K562	voi_capacity	expr	200	10000	gain_sq_wexpr	-8.07017			1	False	
+MCF7	voi_capacity	expr	200	10000	gain_sq_wexpr	-5.85022			2	False	
+across_tests	voi_capacity	expr	200	30000	gain_sq_all	10.5986	5.64508	15.5521	6	False	6
+Hct116	voi_capacity	expr	200	30000	gain_sq_all	6.9985			3	False	
+K562	voi_capacity	expr	200	30000	gain_sq_all	14.552			1	False	
+MCF7	voi_capacity	expr	200	30000	gain_sq_all	14.0221			2	False	
+across_tests	voi_capacity	expr	200	30000	gain_sq_wexpr	-21.3822	-24.3533	-18.4111	6	False	0
+Hct116	voi_capacity	expr	200	30000	gain_sq_wexpr	-22.2581			3	False	
+K562	voi_capacity	expr	200	30000	gain_sq_wexpr	-24.4525			1	False	
+MCF7	voi_capacity	expr	200	30000	gain_sq_wexpr	-18.5332			2	False	
+across_tests	voi_capacity	expr	200	100000	gain_sq_all	7.00532	3.51301	10.4976	6	False	6
+Hct116	voi_capacity	expr	200	100000	gain_sq_all	4.68664			3	False	
+K562	voi_capacity	expr	200	100000	gain_sq_all	8.53853			1	False	
+MCF7	voi_capacity	expr	200	100000	gain_sq_all	9.71675			2	False	
+across_tests	voi_capacity	expr	200	100000	gain_sq_wexpr	-58.6115	-64.5219	-52.701	6	False	0
+Hct116	voi_capacity	expr	200	100000	gain_sq_wexpr	-58.4144			3	False	
+K562	voi_capacity	expr	200	100000	gain_sq_wexpr	-68.1462			1	False	
+MCF7	voi_capacity	expr	200	100000	gain_sq_wexpr	-54.1397			2	False	
+across_tests	voi_capacity	expr	500	2000	gain_sq_all	3.2158	2.57279	3.85881	6	True	6
+Hct116	voi_capacity	expr	500	2000	gain_sq_all	3.08407			3	True	
+K562	voi_capacity	expr	500	2000	gain_sq_all	3.42831			1	True	
+MCF7	voi_capacity	expr	500	2000	gain_sq_all	3.30714			2	True	
+across_tests	voi_capacity	expr	500	2000	gain_sq_wexpr	-1.08461	-1.31225	-0.856972	6	True	0
+Hct116	voi_capacity	expr	500	2000	gain_sq_wexpr	-1.243			3	True	
+K562	voi_capacity	expr	500	2000	gain_sq_wexpr	-1.08554			1	True	
+MCF7	voi_capacity	expr	500	2000	gain_sq_wexpr	-0.846559			2	True	
+across_tests	voi_capacity	expr	500	5000	gain_sq_all	5.98456	5.03049	6.93863	6	True	6
+Hct116	voi_capacity	expr	500	5000	gain_sq_all	6.05817			3	True	
+K562	voi_capacity	expr	500	5000	gain_sq_all	5.87382			1	True	
+MCF7	voi_capacity	expr	500	5000	gain_sq_all	5.92952			2	True	
+across_tests	voi_capacity	expr	500	5000	gain_sq_wexpr	-3.00604	-3.46432	-2.54776	6	True	0
+Hct116	voi_capacity	expr	500	5000	gain_sq_wexpr	-3.24338			3	True	
+K562	voi_capacity	expr	500	5000	gain_sq_wexpr	-3.25448			1	True	
+MCF7	voi_capacity	expr	500	5000	gain_sq_wexpr	-2.5258			2	True	
+across_tests	voi_capacity	expr	500	10000	gain_sq_all	8.89868	7.6161	10.1813	6	False	6
+Hct116	voi_capacity	expr	500	10000	gain_sq_all	9.25875			3	False	
+K562	voi_capacity	expr	500	10000	gain_sq_all	8.31275			1	False	
+MCF7	voi_capacity	expr	500	10000	gain_sq_all	8.65154			2	False	
+across_tests	voi_capacity	expr	500	10000	gain_sq_wexpr	-6.36326	-7.17105	-5.55546	6	False	0
+Hct116	voi_capacity	expr	500	10000	gain_sq_wexpr	-6.55454			3	False	
+K562	voi_capacity	expr	500	10000	gain_sq_wexpr	-7.24791			1	False	
+MCF7	voi_capacity	expr	500	10000	gain_sq_wexpr	-5.63401			2	False	
+across_tests	voi_capacity	expr	500	30000	gain_sq_all	16.4077	15.075	17.7404	6	False	6
+Hct116	voi_capacity	expr	500	30000	gain_sq_all	15.6161			3	False	
+K562	voi_capacity	expr	500	30000	gain_sq_all	18.7983			1	False	
+MCF7	voi_capacity	expr	500	30000	gain_sq_all	16.3998			2	False	
+across_tests	voi_capacity	expr	500	30000	gain_sq_wexpr	-18.4488	-20.5307	-16.3669	6	False	0
+Hct116	voi_capacity	expr	500	30000	gain_sq_wexpr	-19.1921			3	False	
+K562	voi_capacity	expr	500	30000	gain_sq_wexpr	-19.8276			1	False	
+MCF7	voi_capacity	expr	500	30000	gain_sq_wexpr	-16.6445			2	False	
+across_tests	voi_capacity	expr	500	100000	gain_sq_all	17.6815	10.9383	24.4248	6	False	6
+Hct116	voi_capacity	expr	500	100000	gain_sq_all	13.6381			3	False	
+K562	voi_capacity	expr	500	100000	gain_sq_all	21.6034			1	False	
+MCF7	voi_capacity	expr	500	100000	gain_sq_all	21.7858			2	False	
+across_tests	voi_capacity	expr	500	100000	gain_sq_wexpr	-53.7026	-59.5449	-47.8603	6	False	0
+Hct116	voi_capacity	expr	500	100000	gain_sq_wexpr	-54.6437			3	False	
+K562	voi_capacity	expr	500	100000	gain_sq_wexpr	-59.4038			1	False	
+MCF7	voi_capacity	expr	500	100000	gain_sq_wexpr	-49.4404			2	False	
+across_tests	voi_capacity	invvar	50	2000	gain_sq_all	-0.148348	-0.863991	0.567294	6	True	3
+Hct116	voi_capacity	invvar	50	2000	gain_sq_all	0.062249			3	True	
+K562	voi_capacity	invvar	50	2000	gain_sq_all	0.275209			1	True	
+MCF7	voi_capacity	invvar	50	2000	gain_sq_all	-0.676023			2	True	
+across_tests	voi_capacity	invvar	50	2000	gain_sq_wexpr	-0.0554845	-0.260613	0.149644	6	True	3
+Hct116	voi_capacity	invvar	50	2000	gain_sq_wexpr	0.0117326			3	True	
+K562	voi_capacity	invvar	50	2000	gain_sq_wexpr	0.0348541			1	True	
+MCF7	voi_capacity	invvar	50	2000	gain_sq_wexpr	-0.201479			2	True	
+across_tests	voi_capacity	invvar	50	5000	gain_sq_all	-0.138824	-0.756892	0.479244	6	False	4
+Hct116	voi_capacity	invvar	50	5000	gain_sq_all	0.0377393			3	False	
+K562	voi_capacity	invvar	50	5000	gain_sq_all	0.168118			1	False	
+MCF7	voi_capacity	invvar	50	5000	gain_sq_all	-0.55714			2	False	
+across_tests	voi_capacity	invvar	50	5000	gain_sq_wexpr	-0.052246	-0.207919	0.103427	6	False	2
+Hct116	voi_capacity	invvar	50	5000	gain_sq_wexpr	0.00425338			3	False	
+K562	voi_capacity	invvar	50	5000	gain_sq_wexpr	-0.0258704			1	False	
+MCF7	voi_capacity	invvar	50	5000	gain_sq_wexpr	-0.150183			2	False	
+across_tests	voi_capacity	invvar	50	10000	gain_sq_all	-0.101941	-0.686842	0.482961	6	False	4
+Hct116	voi_capacity	invvar	50	10000	gain_sq_all	0.0683482			3	False	
+K562	voi_capacity	invvar	50	10000	gain_sq_all	0.226238			1	False	
+MCF7	voi_capacity	invvar	50	10000	gain_sq_all	-0.521463			2	False	
+across_tests	voi_capacity	invvar	50	10000	gain_sq_wexpr	-0.0187	-0.17778	0.14038	6	False	3
+Hct116	voi_capacity	invvar	50	10000	gain_sq_wexpr	0.0550174			3	False	
+K562	voi_capacity	invvar	50	10000	gain_sq_wexpr	-0.0170858			1	False	
+MCF7	voi_capacity	invvar	50	10000	gain_sq_wexpr	-0.130083			2	False	
+across_tests	voi_capacity	invvar	50	30000	gain_sq_all	0.0199242	-0.300546	0.340394	6	False	4
+Hct116	voi_capacity	invvar	50	30000	gain_sq_all	0.0198696			3	False	
+K562	voi_capacity	invvar	50	30000	gain_sq_all	0.43484			1	False	
+MCF7	voi_capacity	invvar	50	30000	gain_sq_all	-0.187452			2	False	
+across_tests	voi_capacity	invvar	50	30000	gain_sq_wexpr	0.0242613	-0.0712584	0.119781	6	False	4
+Hct116	voi_capacity	invvar	50	30000	gain_sq_wexpr	0.0344255			3	False	
+K562	voi_capacity	invvar	50	30000	gain_sq_wexpr	0.123946			1	False	
+MCF7	voi_capacity	invvar	50	30000	gain_sq_wexpr	-0.0408274			2	False	
+across_tests	voi_capacity	invvar	50	100000	gain_sq_all	0.0551032	-0.108191	0.218398	6	False	1
+Hct116	voi_capacity	invvar	50	100000	gain_sq_all	-0.00743206			3	False	
+K562	voi_capacity	invvar	50	100000	gain_sq_all	0.372232			1	False	
+MCF7	voi_capacity	invvar	50	100000	gain_sq_all	-0.00965819			2	False	
+across_tests	voi_capacity	invvar	50	100000	gain_sq_wexpr	0.018763	-0.0305029	0.0680289	6	False	2
+Hct116	voi_capacity	invvar	50	100000	gain_sq_wexpr	-0.00128951			3	False	
+K562	voi_capacity	invvar	50	100000	gain_sq_wexpr	0.114342			1	False	
+MCF7	voi_capacity	invvar	50	100000	gain_sq_wexpr	0.00105218			2	False	
+across_tests	voi_capacity	invvar	200	2000	gain_sq_all	-1.25074	-2.28329	-0.218192	6	True	0
+Hct116	voi_capacity	invvar	200	2000	gain_sq_all	-0.5622			3	True	
+K562	voi_capacity	invvar	200	2000	gain_sq_all	-2.98116			1	True	
+MCF7	voi_capacity	invvar	200	2000	gain_sq_all	-1.41834			2	True	
+across_tests	voi_capacity	invvar	200	2000	gain_sq_wexpr	-0.539003	-1.09109	0.0130799	6	True	0
+Hct116	voi_capacity	invvar	200	2000	gain_sq_wexpr	-0.167787			3	True	
+K562	voi_capacity	invvar	200	2000	gain_sq_wexpr	-1.49696			1	True	
+MCF7	voi_capacity	invvar	200	2000	gain_sq_wexpr	-0.616849			2	True	
+across_tests	voi_capacity	invvar	200	5000	gain_sq_all	-1.60304	-4.07447	0.868387	6	True	3
+Hct116	voi_capacity	invvar	200	5000	gain_sq_all	0.186064			3	True	
+K562	voi_capacity	invvar	200	5000	gain_sq_all	-5.40949			1	True	
+MCF7	voi_capacity	invvar	200	5000	gain_sq_all	-2.38347			2	True	
+across_tests	voi_capacity	invvar	200	5000	gain_sq_wexpr	-0.770419	-1.86121	0.32037	6	True	2
+Hct116	voi_capacity	invvar	200	5000	gain_sq_wexpr	-0.0152476			3	True	
+K562	voi_capacity	invvar	200	5000	gain_sq_wexpr	-2.58256			1	True	
+MCF7	voi_capacity	invvar	200	5000	gain_sq_wexpr	-0.997105			2	True	
+across_tests	voi_capacity	invvar	200	10000	gain_sq_all	-2.01404	-5.37549	1.34741	6	False	3
+Hct116	voi_capacity	invvar	200	10000	gain_sq_all	0.152373			3	False	
+K562	voi_capacity	invvar	200	10000	gain_sq_all	-7.24851			1	False	
+MCF7	voi_capacity	invvar	200	10000	gain_sq_all	-2.64642			2	False	
+across_tests	voi_capacity	invvar	200	10000	gain_sq_wexpr	-0.968287	-2.42698	0.490406	6	False	1
+Hct116	voi_capacity	invvar	200	10000	gain_sq_wexpr	0.00792724			3	False	
+K562	voi_capacity	invvar	200	10000	gain_sq_wexpr	-3.34996			1	False	
+MCF7	voi_capacity	invvar	200	10000	gain_sq_wexpr	-1.24177			2	False	
+across_tests	voi_capacity	invvar	200	30000	gain_sq_all	-0.726288	-2.40883	0.956258	6	False	2
+Hct116	voi_capacity	invvar	200	30000	gain_sq_all	-0.0468393			3	False	
+K562	voi_capacity	invvar	200	30000	gain_sq_all	-3.99016			1	False	
+MCF7	voi_capacity	invvar	200	30000	gain_sq_all	-0.113523			2	False	
+across_tests	voi_capacity	invvar	200	30000	gain_sq_wexpr	-0.517595	-1.36079	0.325601	6	False	1
+Hct116	voi_capacity	invvar	200	30000	gain_sq_wexpr	-0.0321905			3	False	
+K562	voi_capacity	invvar	200	30000	gain_sq_wexpr	-2.10008			1	False	
+MCF7	voi_capacity	invvar	200	30000	gain_sq_wexpr	-0.454459			2	False	
+across_tests	voi_capacity	invvar	200	100000	gain_sq_all	-0.66986	-2.30576	0.966037	6	False	1
+Hct116	voi_capacity	invvar	200	100000	gain_sq_all	-0.218405			3	False	
+K562	voi_capacity	invvar	200	100000	gain_sq_all	-3.78263			1	False	
+MCF7	voi_capacity	invvar	200	100000	gain_sq_all	0.209343			2	False	
+across_tests	voi_capacity	invvar	200	100000	gain_sq_wexpr	-0.389252	-1.32335	0.544846	6	False	4
+Hct116	voi_capacity	invvar	200	100000	gain_sq_wexpr	0.0289115			3	False	
+K562	voi_capacity	invvar	200	100000	gain_sq_wexpr	-2.11554			1	False	
+MCF7	voi_capacity	invvar	200	100000	gain_sq_wexpr	-0.153355			2	False	
+across_tests	voi_capacity	invvar	500	2000	gain_sq_all	-1.0955	-1.76773	-0.423281	6	True	0
+Hct116	voi_capacity	invvar	500	2000	gain_sq_all	-0.670397			3	True	
+K562	voi_capacity	invvar	500	2000	gain_sq_all	-1.99462			1	True	
+MCF7	voi_capacity	invvar	500	2000	gain_sq_all	-1.2836			2	True	
+across_tests	voi_capacity	invvar	500	2000	gain_sq_wexpr	-0.688808	-1.26821	-0.109404	6	True	0
+Hct116	voi_capacity	invvar	500	2000	gain_sq_wexpr	-0.29074			3	True	
+K562	voi_capacity	invvar	500	2000	gain_sq_wexpr	-1.55378			1	True	
+MCF7	voi_capacity	invvar	500	2000	gain_sq_wexpr	-0.853427			2	True	
+across_tests	voi_capacity	invvar	500	5000	gain_sq_all	-2.78956	-4.72119	-0.857933	6	True	0
+Hct116	voi_capacity	invvar	500	5000	gain_sq_all	-1.28958			3	True	
+K562	voi_capacity	invvar	500	5000	gain_sq_all	-5.4887			1	True	
+MCF7	voi_capacity	invvar	500	5000	gain_sq_all	-3.68997			2	True	
+across_tests	voi_capacity	invvar	500	5000	gain_sq_wexpr	-1.48305	-2.88348	-0.0826247	6	True	0
+Hct116	voi_capacity	invvar	500	5000	gain_sq_wexpr	-0.459659			3	True	
+K562	voi_capacity	invvar	500	5000	gain_sq_wexpr	-3.50476			1	True	
+MCF7	voi_capacity	invvar	500	5000	gain_sq_wexpr	-2.00729			2	True	
+across_tests	voi_capacity	invvar	500	10000	gain_sq_all	-4.79727	-8.95932	-0.635213	6	False	0
+Hct116	voi_capacity	invvar	500	10000	gain_sq_all	-1.48405			3	False	
+K562	voi_capacity	invvar	500	10000	gain_sq_all	-10.1819			1	False	
+MCF7	voi_capacity	invvar	500	10000	gain_sq_all	-7.07477			2	False	
+across_tests	voi_capacity	invvar	500	10000	gain_sq_wexpr	-2.44972	-5.03643	0.136994	6	False	0
+Hct116	voi_capacity	invvar	500	10000	gain_sq_wexpr	-0.487733			3	False	
+K562	voi_capacity	invvar	500	10000	gain_sq_wexpr	-5.9764			1	False	
+MCF7	voi_capacity	invvar	500	10000	gain_sq_wexpr	-3.62936			2	False	
+across_tests	voi_capacity	invvar	500	30000	gain_sq_all	-6.50625	-14.6168	1.60431	6	False	2
+Hct116	voi_capacity	invvar	500	30000	gain_sq_all	0.0660913			3	False	
+K562	voi_capacity	invvar	500	30000	gain_sq_all	-15.6394			1	False	
+MCF7	voi_capacity	invvar	500	30000	gain_sq_all	-11.7982			2	False	
+across_tests	voi_capacity	invvar	500	30000	gain_sq_wexpr	-3.52085	-7.89852	0.856827	6	False	0
+Hct116	voi_capacity	invvar	500	30000	gain_sq_wexpr	-0.255952			3	False	
+K562	voi_capacity	invvar	500	30000	gain_sq_wexpr	-8.69511			1	False	
+MCF7	voi_capacity	invvar	500	30000	gain_sq_wexpr	-5.83105			2	False	
+across_tests	voi_capacity	invvar	500	100000	gain_sq_all	-5.8327	-14.4633	2.79789	6	False	1
+Hct116	voi_capacity	invvar	500	100000	gain_sq_all	-0.355095			3	False	
+K562	voi_capacity	invvar	500	100000	gain_sq_all	-12.4649			1	False	
+MCF7	voi_capacity	invvar	500	100000	gain_sq_all	-10.733			2	False	
+across_tests	voi_capacity	invvar	500	100000	gain_sq_wexpr	-3.36894	-8.08168	1.34381	6	False	0
+Hct116	voi_capacity	invvar	500	100000	gain_sq_wexpr	-0.389598			3	False	
+K562	voi_capacity	invvar	500	100000	gain_sq_wexpr	-7.35873			1	False	
+MCF7	voi_capacity	invvar	500	100000	gain_sq_wexpr	-5.84305			2	False	
+across_tests	voi_capacity	voi_first	50	2000	gain_sq_all	-0.206804	-0.521192	0.107585	6	True	1
+Hct116	voi_capacity	voi_first	50	2000	gain_sq_all	-0.0470043			3	True	
+K562	voi_capacity	voi_first	50	2000	gain_sq_all	-0.301565			1	True	
+MCF7	voi_capacity	voi_first	50	2000	gain_sq_all	-0.399122			2	True	
+across_tests	voi_capacity	voi_first	50	2000	gain_sq_wexpr	-0.0805316	-0.180509	0.0194456	6	True	1
+Hct116	voi_capacity	voi_first	50	2000	gain_sq_wexpr	-0.0528351			3	True	
+K562	voi_capacity	voi_first	50	2000	gain_sq_wexpr	-0.0720786			1	True	
+MCF7	voi_capacity	voi_first	50	2000	gain_sq_wexpr	-0.126303			2	True	
+across_tests	voi_capacity	voi_first	50	5000	gain_sq_all	-0.170962	-0.351747	0.00982203	6	False	2
+Hct116	voi_capacity	voi_first	50	5000	gain_sq_all	-0.148583			3	False	
+K562	voi_capacity	voi_first	50	5000	gain_sq_all	-0.348306			1	False	
+MCF7	voi_capacity	voi_first	50	5000	gain_sq_all	-0.115859			2	False	
+across_tests	voi_capacity	voi_first	50	5000	gain_sq_wexpr	-0.0622917	-0.115912	-0.0086712	6	False	1
+Hct116	voi_capacity	voi_first	50	5000	gain_sq_wexpr	-0.0768267			3	False	
+K562	voi_capacity	voi_first	50	5000	gain_sq_wexpr	-0.0807927			1	False	
+MCF7	voi_capacity	voi_first	50	5000	gain_sq_wexpr	-0.0312388			2	False	
+across_tests	voi_capacity	voi_first	50	10000	gain_sq_all	-0.119697	-0.264593	0.0251982	6	False	2
+Hct116	voi_capacity	voi_first	50	10000	gain_sq_all	-0.117975			3	False	
+K562	voi_capacity	voi_first	50	10000	gain_sq_all	-0.290186			1	False	
+MCF7	voi_capacity	voi_first	50	10000	gain_sq_all	-0.0370366			2	False	
+across_tests	voi_capacity	voi_first	50	10000	gain_sq_wexpr	-0.0240506	-0.0682573	0.0201562	6	False	2
+Hct116	voi_capacity	voi_first	50	10000	gain_sq_wexpr	-0.0260627			3	False	
+K562	voi_capacity	voi_first	50	10000	gain_sq_wexpr	-0.0720081			1	False	
+MCF7	voi_capacity	voi_first	50	10000	gain_sq_wexpr	0.00294639			2	False	
+across_tests	voi_capacity	voi_first	50	30000	gain_sq_all	0.00216762	-0.337389	0.341724	6	False	2
+Hct116	voi_capacity	voi_first	50	30000	gain_sq_all	-0.166453			3	False	
+K562	voi_capacity	voi_first	50	30000	gain_sq_all	-0.081584			1	False	
+MCF7	voi_capacity	voi_first	50	30000	gain_sq_all	0.296975			2	False	
+across_tests	voi_capacity	voi_first	50	30000	gain_sq_wexpr	0.0189107	-0.0766539	0.114475	6	False	4
+Hct116	voi_capacity	voi_first	50	30000	gain_sq_wexpr	-0.0466546			3	False	
+K562	voi_capacity	voi_first	50	30000	gain_sq_wexpr	0.0690238			1	False	
+MCF7	voi_capacity	voi_first	50	30000	gain_sq_wexpr	0.0922021			2	False	
+across_tests	voi_capacity	voi_first	50	100000	gain_sq_all	0.0373466	-0.527239	0.601933	6	False	1
+Hct116	voi_capacity	voi_first	50	100000	gain_sq_all	-0.193755			3	False	
+K562	voi_capacity	voi_first	50	100000	gain_sq_all	-0.144193			1	False	
+MCF7	voi_capacity	voi_first	50	100000	gain_sq_all	0.474769			2	False	
+across_tests	voi_capacity	voi_first	50	100000	gain_sq_wexpr	0.0134124	-0.15644	0.183264	6	False	3
+Hct116	voi_capacity	voi_first	50	100000	gain_sq_wexpr	-0.0823696			3	False	
+K562	voi_capacity	voi_first	50	100000	gain_sq_wexpr	0.0594197			1	False	
+MCF7	voi_capacity	voi_first	50	100000	gain_sq_wexpr	0.134082			2	False	
+across_tests	voi_capacity	voi_first	200	2000	gain_sq_all	-1.18746	-2.2176	-0.157324	6	True	1
+Hct116	voi_capacity	voi_first	200	2000	gain_sq_all	-0.392597			3	True	
+K562	voi_capacity	voi_first	200	2000	gain_sq_all	-2.60779			1	True	
+MCF7	voi_capacity	voi_first	200	2000	gain_sq_all	-1.66959			2	True	
+across_tests	voi_capacity	voi_first	200	2000	gain_sq_wexpr	-0.558907	-1.10042	-0.017394	6	True	0
+Hct116	voi_capacity	voi_first	200	2000	gain_sq_wexpr	-0.167334			3	True	
+K562	voi_capacity	voi_first	200	2000	gain_sq_wexpr	-1.43727			1	True	
+MCF7	voi_capacity	voi_first	200	2000	gain_sq_wexpr	-0.707083			2	True	
+across_tests	voi_capacity	voi_first	200	5000	gain_sq_all	-1.49416	-3.85227	0.863945	6	True	2
+Hct116	voi_capacity	voi_first	200	5000	gain_sq_all	0.344648			3	True	
+K562	voi_capacity	voi_first	200	5000	gain_sq_all	-4.56446			1	True	
+MCF7	voi_capacity	voi_first	200	5000	gain_sq_all	-2.71724			2	True	
+across_tests	voi_capacity	voi_first	200	5000	gain_sq_wexpr	-0.793434	-1.82476	0.237892	6	True	2
+Hct116	voi_capacity	voi_first	200	5000	gain_sq_wexpr	-0.0393115			3	True	
+K562	voi_capacity	voi_first	200	5000	gain_sq_wexpr	-2.40023			1	True	
+MCF7	voi_capacity	voi_first	200	5000	gain_sq_wexpr	-1.12122			2	True	
+across_tests	voi_capacity	voi_first	200	10000	gain_sq_all	-1.80842	-4.86334	1.2465	6	False	2
+Hct116	voi_capacity	voi_first	200	10000	gain_sq_all	0.329973			3	False	
+K562	voi_capacity	voi_first	200	10000	gain_sq_all	-5.65585			1	False	
+MCF7	voi_capacity	voi_first	200	10000	gain_sq_all	-3.09229			2	False	
+across_tests	voi_capacity	voi_first	200	10000	gain_sq_wexpr	-0.985454	-2.31893	0.348023	6	False	1
+Hct116	voi_capacity	voi_first	200	10000	gain_sq_wexpr	-0.0399745			3	False	
+K562	voi_capacity	voi_first	200	10000	gain_sq_wexpr	-2.97054			1	False	
+MCF7	voi_capacity	voi_first	200	10000	gain_sq_wexpr	-1.41113			2	False	
+across_tests	voi_capacity	voi_first	200	30000	gain_sq_all	-0.606065	-1.58736	0.375235	6	False	2
+Hct116	voi_capacity	voi_first	200	30000	gain_sq_all	0.0602573			3	False	
+K562	voi_capacity	voi_first	200	30000	gain_sq_all	-2.30449			1	False	
+MCF7	voi_capacity	voi_first	200	30000	gain_sq_all	-0.756336			2	False	
+across_tests	voi_capacity	voi_first	200	30000	gain_sq_wexpr	-0.573193	-1.25018	0.103792	6	False	0
+Hct116	voi_capacity	voi_first	200	30000	gain_sq_wexpr	-0.113574			3	False	
+K562	voi_capacity	voi_first	200	30000	gain_sq_wexpr	-1.76213			1	False	
+MCF7	voi_capacity	voi_first	200	30000	gain_sq_wexpr	-0.668153			2	False	
+across_tests	voi_capacity	voi_first	200	100000	gain_sq_all	-0.550313	-1.47627	0.375645	6	False	2
+Hct116	voi_capacity	voi_first	200	100000	gain_sq_all	-0.111309			3	False	
+K562	voi_capacity	voi_first	200	100000	gain_sq_all	-2.09695			1	False	
+MCF7	voi_capacity	voi_first	200	100000	gain_sq_all	-0.4355			2	False	
+across_tests	voi_capacity	voi_first	200	100000	gain_sq_wexpr	-0.445751	-1.2182	0.326698	6	False	2
+Hct116	voi_capacity	voi_first	200	100000	gain_sq_wexpr	-0.0524718			3	False	
+K562	voi_capacity	voi_first	200	100000	gain_sq_wexpr	-1.77758			1	False	
+MCF7	voi_capacity	voi_first	200	100000	gain_sq_wexpr	-0.369752			2	False	
+across_tests	voi_capacity	voi_first	500	2000	gain_sq_all	-1.06168	-1.74946	-0.373901	6	True	0
+Hct116	voi_capacity	voi_first	500	2000	gain_sq_all	-0.680841			3	True	
+K562	voi_capacity	voi_first	500	2000	gain_sq_all	-1.99176			1	True	
+MCF7	voi_capacity	voi_first	500	2000	gain_sq_all	-1.1679			2	True	
+across_tests	voi_capacity	voi_first	500	2000	gain_sq_wexpr	-0.702173	-1.26308	-0.141264	6	True	0
+Hct116	voi_capacity	voi_first	500	2000	gain_sq_wexpr	-0.298921			3	True	
+K562	voi_capacity	voi_first	500	2000	gain_sq_wexpr	-1.53072			1	True	
+MCF7	voi_capacity	voi_first	500	2000	gain_sq_wexpr	-0.892779			2	True	
+across_tests	voi_capacity	voi_first	500	5000	gain_sq_all	-2.64066	-4.53991	-0.7414	6	True	0
+Hct116	voi_capacity	voi_first	500	5000	gain_sq_all	-1.29813			3	True	
+K562	voi_capacity	voi_first	500	5000	gain_sq_all	-5.36382			1	True	
+MCF7	voi_capacity	voi_first	500	5000	gain_sq_all	-3.29286			2	True	
+across_tests	voi_capacity	voi_first	500	5000	gain_sq_wexpr	-1.47101	-2.81921	-0.122808	6	True	0
+Hct116	voi_capacity	voi_first	500	5000	gain_sq_wexpr	-0.481904			3	True	
+K562	voi_capacity	voi_first	500	5000	gain_sq_wexpr	-3.4315			1	True	
+MCF7	voi_capacity	voi_first	500	5000	gain_sq_wexpr	-1.97442			2	True	
+across_tests	voi_capacity	voi_first	500	10000	gain_sq_all	-4.4982	-8.52978	-0.466629	6	False	0
+Hct116	voi_capacity	voi_first	500	10000	gain_sq_all	-1.4716			3	False	
+K562	voi_capacity	voi_first	500	10000	gain_sq_all	-10.0764			1	False	
+MCF7	voi_capacity	voi_first	500	10000	gain_sq_all	-6.24901			2	False	
+across_tests	voi_capacity	voi_first	500	10000	gain_sq_wexpr	-2.38517	-4.85799	0.0876546	6	False	0
+Hct116	voi_capacity	voi_first	500	10000	gain_sq_wexpr	-0.526869			3	False	
+K562	voi_capacity	voi_first	500	10000	gain_sq_wexpr	-5.8412			1	False	
+MCF7	voi_capacity	voi_first	500	10000	gain_sq_wexpr	-3.44461			2	False	
+across_tests	voi_capacity	voi_first	500	30000	gain_sq_all	-5.83852	-13.226	1.54892	6	False	2
+Hct116	voi_capacity	voi_first	500	30000	gain_sq_all	0.0189756			3	False	
+K562	voi_capacity	voi_first	500	30000	gain_sq_all	-14.7944			1	False	
+MCF7	voi_capacity	voi_first	500	30000	gain_sq_all	-10.1468			2	False	
+across_tests	voi_capacity	voi_first	500	30000	gain_sq_wexpr	-3.31086	-7.28094	0.659231	6	False	0
+Hct116	voi_capacity	voi_first	500	30000	gain_sq_wexpr	-0.330085			3	False	
+K562	voi_capacity	voi_first	500	30000	gain_sq_wexpr	-8.17401			1	False	
+MCF7	voi_capacity	voi_first	500	30000	gain_sq_wexpr	-5.35044			2	False	
+across_tests	voi_capacity	voi_first	500	100000	gain_sq_all	-4.6896	-11.6614	2.28217	6	False	0
+Hct116	voi_capacity	voi_first	500	100000	gain_sq_all	-0.572764			3	False	
+K562	voi_capacity	voi_first	500	100000	gain_sq_all	-10.6124			1	False	
+MCF7	voi_capacity	voi_first	500	100000	gain_sq_all	-7.90349			2	False	
+across_tests	voi_capacity	voi_first	500	100000	gain_sq_wexpr	-2.9631	-6.8501	0.923902	6	False	0
+Hct116	voi_capacity	voi_first	500	100000	gain_sq_wexpr	-0.507863			3	False	
+K562	voi_capacity	voi_first	500	100000	gain_sq_wexpr	-6.42424			1	False	
+MCF7	voi_capacity	voi_first	500	100000	gain_sq_wexpr	-4.91538			2	False	
+across_tests	voi_capacity	lowdepth	50	2000	gain_sq_all	-0.606536	-1.57041	0.357342	6	True	1
+Hct116	voi_capacity	lowdepth	50	2000	gain_sq_all	-0.124057			3	True	
+K562	voi_capacity	lowdepth	50	2000	gain_sq_all	-0.517678			1	True	
+MCF7	voi_capacity	lowdepth	50	2000	gain_sq_all	-1.37468			2	True	
+across_tests	voi_capacity	lowdepth	50	2000	gain_sq_wexpr	-0.21277	-0.512672	0.0871326	6	True	1
+Hct116	voi_capacity	lowdepth	50	2000	gain_sq_wexpr	-0.0488928			3	True	
+K562	voi_capacity	lowdepth	50	2000	gain_sq_wexpr	-0.306658			1	True	
+MCF7	voi_capacity	lowdepth	50	2000	gain_sq_wexpr	-0.41164			2	True	
+across_tests	voi_capacity	lowdepth	50	5000	gain_sq_all	-1.2288	-2.73751	0.279914	6	False	1
+Hct116	voi_capacity	lowdepth	50	5000	gain_sq_all	-0.425163			3	False	
+K562	voi_capacity	lowdepth	50	5000	gain_sq_all	-1.61999			1	False	
+MCF7	voi_capacity	lowdepth	50	5000	gain_sq_all	-2.23865			2	False	
+across_tests	voi_capacity	lowdepth	50	5000	gain_sq_wexpr	-0.448208	-0.990868	0.0944515	6	False	0
+Hct116	voi_capacity	lowdepth	50	5000	gain_sq_wexpr	-0.134955			3	False	
+K562	voi_capacity	lowdepth	50	5000	gain_sq_wexpr	-0.840926			1	False	
+MCF7	voi_capacity	lowdepth	50	5000	gain_sq_wexpr	-0.721728			2	False	
+across_tests	voi_capacity	lowdepth	50	10000	gain_sq_all	-1.45269	-3.48775	0.582364	6	False	1
+Hct116	voi_capacity	lowdepth	50	10000	gain_sq_all	-0.428736			3	False	
+K562	voi_capacity	lowdepth	50	10000	gain_sq_all	-1.62931			1	False	
+MCF7	voi_capacity	lowdepth	50	10000	gain_sq_all	-2.90031			2	False	
+across_tests	voi_capacity	lowdepth	50	10000	gain_sq_wexpr	-0.517562	-1.27734	0.242216	6	False	1
+Hct116	voi_capacity	lowdepth	50	10000	gain_sq_wexpr	-0.0906001			3	False	
+K562	voi_capacity	lowdepth	50	10000	gain_sq_wexpr	-0.865339			1	False	
+MCF7	voi_capacity	lowdepth	50	10000	gain_sq_wexpr	-0.984115			2	False	
+across_tests	voi_capacity	lowdepth	50	30000	gain_sq_all	-1.33083	-3.04724	0.385589	6	False	0
+Hct116	voi_capacity	lowdepth	50	30000	gain_sq_all	-0.477214			3	False	
+K562	voi_capacity	lowdepth	50	30000	gain_sq_all	-1.42071			1	False	
+MCF7	voi_capacity	lowdepth	50	30000	gain_sq_all	-2.5663			2	False	
+across_tests	voi_capacity	lowdepth	50	30000	gain_sq_wexpr	-0.4746	-1.1473	0.1981	6	False	0
+Hct116	voi_capacity	lowdepth	50	30000	gain_sq_wexpr	-0.111192			3	False	
+K562	voi_capacity	lowdepth	50	30000	gain_sq_wexpr	-0.724307			1	False	
+MCF7	voi_capacity	lowdepth	50	30000	gain_sq_wexpr	-0.894859			2	False	
+across_tests	voi_capacity	lowdepth	50	100000	gain_sq_all	-1.29565	-2.78807	0.196781	6	False	0
+Hct116	voi_capacity	lowdepth	50	100000	gain_sq_all	-0.504516			3	False	
+K562	voi_capacity	lowdepth	50	100000	gain_sq_all	-1.48332			1	False	
+MCF7	voi_capacity	lowdepth	50	100000	gain_sq_all	-2.38851			2	False	
+across_tests	voi_capacity	lowdepth	50	100000	gain_sq_wexpr	-0.480099	-1.07966	0.11946	6	False	0
+Hct116	voi_capacity	lowdepth	50	100000	gain_sq_wexpr	-0.146907			3	False	
+K562	voi_capacity	lowdepth	50	100000	gain_sq_wexpr	-0.733911			1	False	
+MCF7	voi_capacity	lowdepth	50	100000	gain_sq_wexpr	-0.85298			2	False	
+across_tests	voi_capacity	lowdepth	200	2000	gain_sq_all	-0.623405	-1.65991	0.413104	6	True	3
+Hct116	voi_capacity	lowdepth	200	2000	gain_sq_all	-0.0292871			3	True	
+K562	voi_capacity	lowdepth	200	2000	gain_sq_all	-1.59967			1	True	
+MCF7	voi_capacity	lowdepth	200	2000	gain_sq_all	-1.02645			2	True	
+across_tests	voi_capacity	lowdepth	200	2000	gain_sq_wexpr	-0.48569	-1.0342	0.0628207	6	True	0
+Hct116	voi_capacity	lowdepth	200	2000	gain_sq_wexpr	-0.177611			3	True	
+K562	voi_capacity	lowdepth	200	2000	gain_sq_wexpr	-1.05637			1	True	
+MCF7	voi_capacity	lowdepth	200	2000	gain_sq_wexpr	-0.662469			2	True	
+across_tests	voi_capacity	lowdepth	200	5000	gain_sq_all	-1.27424	-3.86371	1.31523	6	True	4
+Hct116	voi_capacity	lowdepth	200	5000	gain_sq_all	0.402181			3	True	
+K562	voi_capacity	lowdepth	200	5000	gain_sq_all	-4.00654			1	True	
+MCF7	voi_capacity	lowdepth	200	5000	gain_sq_all	-2.42272			2	True	
+across_tests	voi_capacity	lowdepth	200	5000	gain_sq_wexpr	-0.980622	-2.26356	0.302321	6	True	0
+Hct116	voi_capacity	lowdepth	200	5000	gain_sq_wexpr	-0.191385			3	True	
+K562	voi_capacity	lowdepth	200	5000	gain_sq_wexpr	-2.38736			1	True	
+MCF7	voi_capacity	lowdepth	200	5000	gain_sq_wexpr	-1.46111			2	True	
+across_tests	voi_capacity	lowdepth	200	10000	gain_sq_all	-2.43706	-6.35758	1.48346	6	False	1
+Hct116	voi_capacity	lowdepth	200	10000	gain_sq_all	-0.019628			3	False	
+K562	voi_capacity	lowdepth	200	10000	gain_sq_all	-6.43361			1	False	
+MCF7	voi_capacity	lowdepth	200	10000	gain_sq_all	-4.06494			2	False	
+across_tests	voi_capacity	lowdepth	200	10000	gain_sq_wexpr	-1.62309	-3.69755	0.451379	6	False	0
+Hct116	voi_capacity	lowdepth	200	10000	gain_sq_wexpr	-0.306686			3	False	
+K562	voi_capacity	lowdepth	200	10000	gain_sq_wexpr	-3.75714			1	False	
+MCF7	voi_capacity	lowdepth	200	10000	gain_sq_wexpr	-2.53066			2	False	
+across_tests	voi_capacity	lowdepth	200	30000	gain_sq_all	-2.93658	-6.52175	0.648585	6	False	0
+Hct116	voi_capacity	lowdepth	200	30000	gain_sq_all	-0.775755			3	False	
+K562	voi_capacity	lowdepth	200	30000	gain_sq_all	-5.92075			1	False	
+MCF7	voi_capacity	lowdepth	200	30000	gain_sq_all	-4.68574			2	False	
+across_tests	voi_capacity	lowdepth	200	30000	gain_sq_wexpr	-2.04355	-4.62648	0.539386	6	False	0
+Hct116	voi_capacity	lowdepth	200	30000	gain_sq_wexpr	-0.462248			3	False	
+K562	voi_capacity	lowdepth	200	30000	gain_sq_wexpr	-3.94497			1	False	
+MCF7	voi_capacity	lowdepth	200	30000	gain_sq_wexpr	-3.46479			2	False	
+across_tests	voi_capacity	lowdepth	200	100000	gain_sq_all	-3.08648	-7.21057	1.03762	6	False	0
+Hct116	voi_capacity	lowdepth	200	100000	gain_sq_all	-0.947321			3	False	
+K562	voi_capacity	lowdepth	200	100000	gain_sq_all	-5.71321			1	False	
+MCF7	voi_capacity	lowdepth	200	100000	gain_sq_all	-4.98184			2	False	
+across_tests	voi_capacity	lowdepth	200	100000	gain_sq_wexpr	-2.03347	-5.02202	0.955084	6	False	0
+Hct116	voi_capacity	lowdepth	200	100000	gain_sq_wexpr	-0.401146			3	False	
+K562	voi_capacity	lowdepth	200	100000	gain_sq_wexpr	-3.96042			1	False	
+MCF7	voi_capacity	lowdepth	200	100000	gain_sq_wexpr	-3.51848			2	False	
+across_tests	voi_capacity	lowdepth	500	2000	gain_sq_all	-0.126233	-0.731743	0.479276	6	True	2
+Hct116	voi_capacity	lowdepth	500	2000	gain_sq_all	0.300617			3	True	
+K562	voi_capacity	lowdepth	500	2000	gain_sq_all	-0.23056			1	True	
+MCF7	voi_capacity	lowdepth	500	2000	gain_sq_all	-0.714345			2	True	
+across_tests	voi_capacity	lowdepth	500	2000	gain_sq_wexpr	-0.480866	-0.879676	-0.0820554	6	True	0
+Hct116	voi_capacity	lowdepth	500	2000	gain_sq_wexpr	-0.186758			3	True	
+K562	voi_capacity	lowdepth	500	2000	gain_sq_wexpr	-0.882034			1	True	
+MCF7	voi_capacity	lowdepth	500	2000	gain_sq_wexpr	-0.721443			2	True	
+across_tests	voi_capacity	lowdepth	500	5000	gain_sq_all	-1.19941	-2.77909	0.380261	6	True	3
+Hct116	voi_capacity	lowdepth	500	5000	gain_sq_all	0.144896			3	True	
+K562	voi_capacity	lowdepth	500	5000	gain_sq_all	-2.28807			1	True	
+MCF7	voi_capacity	lowdepth	500	5000	gain_sq_all	-2.67155			2	True	
+across_tests	voi_capacity	lowdepth	500	5000	gain_sq_wexpr	-1.23543	-2.25497	-0.215894	6	True	0
+Hct116	voi_capacity	lowdepth	500	5000	gain_sq_wexpr	-0.433429			3	True	
+K562	voi_capacity	lowdepth	500	5000	gain_sq_wexpr	-2.4189			1	True	
+MCF7	voi_capacity	lowdepth	500	5000	gain_sq_wexpr	-1.8467			2	True	
+across_tests	voi_capacity	lowdepth	500	10000	gain_sq_all	-2.97161	-6.26264	0.319413	6	False	0
+Hct116	voi_capacity	lowdepth	500	10000	gain_sq_all	-0.160247			3	False	
+K562	voi_capacity	lowdepth	500	10000	gain_sq_all	-5.76629			1	False	
+MCF7	voi_capacity	lowdepth	500	10000	gain_sq_all	-5.79132			2	False	
+across_tests	voi_capacity	lowdepth	500	10000	gain_sq_wexpr	-2.33956	-4.40719	-0.271927	6	False	0
+Hct116	voi_capacity	lowdepth	500	10000	gain_sq_wexpr	-0.683194			3	False	
+K562	voi_capacity	lowdepth	500	10000	gain_sq_wexpr	-4.7118			1	False	
+MCF7	voi_capacity	lowdepth	500	10000	gain_sq_wexpr	-3.63799			2	False	
+across_tests	voi_capacity	lowdepth	500	30000	gain_sq_all	-5.18783	-11.6666	1.29099	6	False	3
+Hct116	voi_capacity	lowdepth	500	30000	gain_sq_all	0.358739			3	False	
+K562	voi_capacity	lowdepth	500	30000	gain_sq_all	-9.4659			1	False	
+MCF7	voi_capacity	lowdepth	500	30000	gain_sq_all	-11.3686			2	False	
+across_tests	voi_capacity	lowdepth	500	30000	gain_sq_wexpr	-4.04482	-7.93698	-0.152656	6	False	0
+Hct116	voi_capacity	lowdepth	500	30000	gain_sq_wexpr	-0.951077			3	False	
+K562	voi_capacity	lowdepth	500	30000	gain_sq_wexpr	-7.71195			1	False	
+MCF7	voi_capacity	lowdepth	500	30000	gain_sq_wexpr	-6.85186			2	False	
+across_tests	voi_capacity	lowdepth	500	100000	gain_sq_all	-6.6345	-14.0118	0.742834	6	False	0
+Hct116	voi_capacity	lowdepth	500	100000	gain_sq_all	-1.38516			3	False	
+K562	voi_capacity	lowdepth	500	100000	gain_sq_all	-12.4781			1	False	
+MCF7	voi_capacity	lowdepth	500	100000	gain_sq_all	-11.5867			2	False	
+across_tests	voi_capacity	lowdepth	500	100000	gain_sq_wexpr	-4.92275	-10.1659	0.320404	6	False	0
+Hct116	voi_capacity	lowdepth	500	100000	gain_sq_wexpr	-1.34679			3	False	
+K562	voi_capacity	lowdepth	500	100000	gain_sq_wexpr	-9.70384			1	False	
+MCF7	voi_capacity	lowdepth	500	100000	gain_sq_wexpr	-7.89615			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	2000	gain_sq_all	-0.0942726	-0.682162	0.493617	6	True	3
+Hct116	voi_capacity	invvar_gridsize	50	2000	gain_sq_all	0.0599355			3	True	
+K562	voi_capacity	invvar_gridsize	50	2000	gain_sq_all	0.309694			1	True	
+MCF7	voi_capacity	invvar_gridsize	50	2000	gain_sq_all	-0.527568			2	True	
+across_tests	voi_capacity	invvar_gridsize	50	2000	gain_sq_wexpr	-0.0369768	-0.196476	0.122523	6	True	3
+Hct116	voi_capacity	invvar_gridsize	50	2000	gain_sq_wexpr	0.011432			3	True	
+K562	voi_capacity	invvar_gridsize	50	2000	gain_sq_wexpr	0.0429536			1	True	
+MCF7	voi_capacity	invvar_gridsize	50	2000	gain_sq_wexpr	-0.149555			2	True	
+across_tests	voi_capacity	invvar_gridsize	50	5000	gain_sq_all	-0.136421	-0.748624	0.475782	6	False	4
+Hct116	voi_capacity	invvar_gridsize	50	5000	gain_sq_all	0.0377393			3	False	
+K562	voi_capacity	invvar_gridsize	50	5000	gain_sq_all	0.168118			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	5000	gain_sq_all	-0.549932			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	5000	gain_sq_wexpr	-0.0517077	-0.206068	0.102653	6	False	2
+Hct116	voi_capacity	invvar_gridsize	50	5000	gain_sq_wexpr	0.00425338			3	False	
+K562	voi_capacity	invvar_gridsize	50	5000	gain_sq_wexpr	-0.0258704			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	5000	gain_sq_wexpr	-0.148568			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	10000	gain_sq_all	-0.101941	-0.686842	0.482961	6	False	4
+Hct116	voi_capacity	invvar_gridsize	50	10000	gain_sq_all	0.0683482			3	False	
+K562	voi_capacity	invvar_gridsize	50	10000	gain_sq_all	0.226238			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	10000	gain_sq_all	-0.521463			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	10000	gain_sq_wexpr	-0.0187	-0.17778	0.14038	6	False	3
+Hct116	voi_capacity	invvar_gridsize	50	10000	gain_sq_wexpr	0.0550174			3	False	
+K562	voi_capacity	invvar_gridsize	50	10000	gain_sq_wexpr	-0.0170858			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	10000	gain_sq_wexpr	-0.130083			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	30000	gain_sq_all	0.0199242	-0.300546	0.340394	6	False	4
+Hct116	voi_capacity	invvar_gridsize	50	30000	gain_sq_all	0.0198696			3	False	
+K562	voi_capacity	invvar_gridsize	50	30000	gain_sq_all	0.43484			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	30000	gain_sq_all	-0.187452			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	30000	gain_sq_wexpr	0.0242613	-0.0712584	0.119781	6	False	4
+Hct116	voi_capacity	invvar_gridsize	50	30000	gain_sq_wexpr	0.0344255			3	False	
+K562	voi_capacity	invvar_gridsize	50	30000	gain_sq_wexpr	0.123946			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	30000	gain_sq_wexpr	-0.0408274			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	100000	gain_sq_all	0.0551032	-0.108191	0.218398	6	False	1
+Hct116	voi_capacity	invvar_gridsize	50	100000	gain_sq_all	-0.00743206			3	False	
+K562	voi_capacity	invvar_gridsize	50	100000	gain_sq_all	0.372232			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	100000	gain_sq_all	-0.00965819			2	False	
+across_tests	voi_capacity	invvar_gridsize	50	100000	gain_sq_wexpr	0.018763	-0.0305029	0.0680289	6	False	2
+Hct116	voi_capacity	invvar_gridsize	50	100000	gain_sq_wexpr	-0.00128951			3	False	
+K562	voi_capacity	invvar_gridsize	50	100000	gain_sq_wexpr	0.114342			1	False	
+MCF7	voi_capacity	invvar_gridsize	50	100000	gain_sq_wexpr	0.00105218			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	2000	gain_sq_all	-0.162973	-0.703622	0.377675	6	True	2
+Hct116	voi_capacity	invvar_gridsize	200	2000	gain_sq_all	0.02082			3	True	
+K562	voi_capacity	invvar_gridsize	200	2000	gain_sq_all	-0.00131944			1	True	
+MCF7	voi_capacity	invvar_gridsize	200	2000	gain_sq_all	-0.51949			2	True	
+across_tests	voi_capacity	invvar_gridsize	200	2000	gain_sq_wexpr	-0.0911176	-0.22761	0.0453747	6	True	1
+Hct116	voi_capacity	invvar_gridsize	200	2000	gain_sq_wexpr	-0.0578444			3	True	
+K562	voi_capacity	invvar_gridsize	200	2000	gain_sq_wexpr	-0.0463769			1	True	
+MCF7	voi_capacity	invvar_gridsize	200	2000	gain_sq_wexpr	-0.163398			2	True	
+across_tests	voi_capacity	invvar_gridsize	200	5000	gain_sq_all	-0.103025	-0.750548	0.544498	6	True	4
+Hct116	voi_capacity	invvar_gridsize	200	5000	gain_sq_all	0.180803			3	True	
+K562	voi_capacity	invvar_gridsize	200	5000	gain_sq_all	-0.665935			1	True	
+MCF7	voi_capacity	invvar_gridsize	200	5000	gain_sq_all	-0.247311			2	True	
+across_tests	voi_capacity	invvar_gridsize	200	5000	gain_sq_wexpr	-0.0948693	-0.224599	0.0348604	6	True	2
+Hct116	voi_capacity	invvar_gridsize	200	5000	gain_sq_wexpr	-0.0153949			3	True	
+K562	voi_capacity	invvar_gridsize	200	5000	gain_sq_wexpr	-0.23099			1	True	
+MCF7	voi_capacity	invvar_gridsize	200	5000	gain_sq_wexpr	-0.146021			2	True	
+across_tests	voi_capacity	invvar_gridsize	200	10000	gain_sq_all	-0.465142	-1.2929	0.362613	6	False	3
+Hct116	voi_capacity	invvar_gridsize	200	10000	gain_sq_all	0.154691			3	False	
+K562	voi_capacity	invvar_gridsize	200	10000	gain_sq_all	-1.77629			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	10000	gain_sq_all	-0.739317			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	10000	gain_sq_wexpr	-0.320724	-0.71318	0.0717329	6	False	1
+Hct116	voi_capacity	invvar_gridsize	200	10000	gain_sq_wexpr	0.00752297			3	False	
+K562	voi_capacity	invvar_gridsize	200	10000	gain_sq_wexpr	-0.812631			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	10000	gain_sq_wexpr	-0.56714			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	30000	gain_sq_all	-0.727338	-2.40925	0.954577	6	False	2
+Hct116	voi_capacity	invvar_gridsize	200	30000	gain_sq_all	-0.0468393			3	False	
+K562	voi_capacity	invvar_gridsize	200	30000	gain_sq_all	-3.99016			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	30000	gain_sq_all	-0.116673			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	30000	gain_sq_wexpr	-0.517882	-1.36106	0.325297	6	False	1
+Hct116	voi_capacity	invvar_gridsize	200	30000	gain_sq_wexpr	-0.0321905			3	False	
+K562	voi_capacity	invvar_gridsize	200	30000	gain_sq_wexpr	-2.10008			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	30000	gain_sq_wexpr	-0.45532			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	100000	gain_sq_all	-0.66986	-2.30576	0.966037	6	False	1
+Hct116	voi_capacity	invvar_gridsize	200	100000	gain_sq_all	-0.218405			3	False	
+K562	voi_capacity	invvar_gridsize	200	100000	gain_sq_all	-3.78263			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	100000	gain_sq_all	0.209343			2	False	
+across_tests	voi_capacity	invvar_gridsize	200	100000	gain_sq_wexpr	-0.389252	-1.32335	0.544846	6	False	4
+Hct116	voi_capacity	invvar_gridsize	200	100000	gain_sq_wexpr	0.0289115			3	False	
+K562	voi_capacity	invvar_gridsize	200	100000	gain_sq_wexpr	-2.11554			1	False	
+MCF7	voi_capacity	invvar_gridsize	200	100000	gain_sq_wexpr	-0.153355			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	2000	gain_sq_all	-0.14581	-0.685969	0.39435	6	True	3
+Hct116	voi_capacity	invvar_gridsize	500	2000	gain_sq_all	0.0304875			3	True	
+K562	voi_capacity	invvar_gridsize	500	2000	gain_sq_all	0.0146017			1	True	
+MCF7	voi_capacity	invvar_gridsize	500	2000	gain_sq_all	-0.490461			2	True	
+across_tests	voi_capacity	invvar_gridsize	500	2000	gain_sq_wexpr	-0.0860919	-0.222514	0.0503301	6	True	1
+Hct116	voi_capacity	invvar_gridsize	500	2000	gain_sq_wexpr	-0.0567847			3	True	
+K562	voi_capacity	invvar_gridsize	500	2000	gain_sq_wexpr	-0.0425061			1	True	
+MCF7	voi_capacity	invvar_gridsize	500	2000	gain_sq_wexpr	-0.151846			2	True	
+across_tests	voi_capacity	invvar_gridsize	500	5000	gain_sq_all	-0.0221701	-0.766513	0.722173	6	True	4
+Hct116	voi_capacity	invvar_gridsize	500	5000	gain_sq_all	0.377642			3	True	
+K562	voi_capacity	invvar_gridsize	500	5000	gain_sq_all	-0.703666			1	True	
+MCF7	voi_capacity	invvar_gridsize	500	5000	gain_sq_all	-0.28114			2	True	
+across_tests	voi_capacity	invvar_gridsize	500	5000	gain_sq_wexpr	-0.083185	-0.23864	0.07227	6	True	2
+Hct116	voi_capacity	invvar_gridsize	500	5000	gain_sq_wexpr	0.0184521			3	True	
+K562	voi_capacity	invvar_gridsize	500	5000	gain_sq_wexpr	-0.239637			1	True	
+MCF7	voi_capacity	invvar_gridsize	500	5000	gain_sq_wexpr	-0.157415			2	True	
+across_tests	voi_capacity	invvar_gridsize	500	10000	gain_sq_all	-0.496069	-1.3601	0.367965	6	False	2
+Hct116	voi_capacity	invvar_gridsize	500	10000	gain_sq_all	0.0920734			3	False	
+K562	voi_capacity	invvar_gridsize	500	10000	gain_sq_all	-1.76659			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	10000	gain_sq_all	-0.743022			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	10000	gain_sq_wexpr	-0.361556	-0.713918	-0.00919379	6	False	1
+Hct116	voi_capacity	invvar_gridsize	500	10000	gain_sq_wexpr	-0.0738985			3	False	
+K562	voi_capacity	invvar_gridsize	500	10000	gain_sq_wexpr	-0.811916			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	10000	gain_sq_wexpr	-0.567861			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	30000	gain_sq_all	-0.211341	-1.09048	0.667794	6	False	3
+Hct116	voi_capacity	invvar_gridsize	500	30000	gain_sq_all	0.0777919			3	False	
+K562	voi_capacity	invvar_gridsize	500	30000	gain_sq_all	-0.102415			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	30000	gain_sq_all	-0.699502			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	30000	gain_sq_wexpr	-0.378369	-0.672187	-0.0845508	6	False	0
+Hct116	voi_capacity	invvar_gridsize	500	30000	gain_sq_wexpr	-0.254367			3	False	
+K562	voi_capacity	invvar_gridsize	500	30000	gain_sq_wexpr	-0.262507			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	30000	gain_sq_wexpr	-0.622303			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	100000	gain_sq_all	-1.3126	-2.85215	0.226958	6	False	1
+Hct116	voi_capacity	invvar_gridsize	500	100000	gain_sq_all	-0.355095			3	False	
+K562	voi_capacity	invvar_gridsize	500	100000	gain_sq_all	-3.8352			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	100000	gain_sq_all	-1.48755			2	False	
+across_tests	voi_capacity	invvar_gridsize	500	100000	gain_sq_wexpr	-0.984215	-1.86549	-0.102941	6	False	0
+Hct116	voi_capacity	invvar_gridsize	500	100000	gain_sq_wexpr	-0.389598			3	False	
+K562	voi_capacity	invvar_gridsize	500	100000	gain_sq_wexpr	-2.51143			1	False	
+MCF7	voi_capacity	invvar_gridsize	500	100000	gain_sq_wexpr	-1.11253			2	False	
+across_tests	invvar	lowdepth	50	2000	gain_sq_all	-0.458187	-0.848144	-0.0682311	6	True	1
+Hct116	invvar	lowdepth	50	2000	gain_sq_all	-0.186306			3	True	
+K562	invvar	lowdepth	50	2000	gain_sq_all	-0.792887			1	True	
+MCF7	invvar	lowdepth	50	2000	gain_sq_all	-0.69866			2	True	
+across_tests	invvar	lowdepth	50	2000	gain_sq_wexpr	-0.157285	-0.295184	-0.0193865	6	True	0
+Hct116	invvar	lowdepth	50	2000	gain_sq_wexpr	-0.0606254			3	True	
+K562	invvar	lowdepth	50	2000	gain_sq_wexpr	-0.341512			1	True	
+MCF7	invvar	lowdepth	50	2000	gain_sq_wexpr	-0.210161			2	True	
+across_tests	invvar	lowdepth	50	5000	gain_sq_all	-1.08997	-2.08553	-0.0944193	6	False	0
+Hct116	invvar	lowdepth	50	5000	gain_sq_all	-0.462902			3	False	
+K562	invvar	lowdepth	50	5000	gain_sq_all	-1.78811			1	False	
+MCF7	invvar	lowdepth	50	5000	gain_sq_all	-1.68151			2	False	
+across_tests	invvar	lowdepth	50	5000	gain_sq_wexpr	-0.395962	-0.810057	0.0181323	6	False	0
+Hct116	invvar	lowdepth	50	5000	gain_sq_wexpr	-0.139209			3	False	
+K562	invvar	lowdepth	50	5000	gain_sq_wexpr	-0.815056			1	False	
+MCF7	invvar	lowdepth	50	5000	gain_sq_wexpr	-0.571545			2	False	
+across_tests	invvar	lowdepth	50	10000	gain_sq_all	-1.35075	-2.86207	0.160568	6	False	0
+Hct116	invvar	lowdepth	50	10000	gain_sq_all	-0.497084			3	False	
+K562	invvar	lowdepth	50	10000	gain_sq_all	-1.85555			1	False	
+MCF7	invvar	lowdepth	50	10000	gain_sq_all	-2.37885			2	False	
+across_tests	invvar	lowdepth	50	10000	gain_sq_wexpr	-0.498862	-1.11381	0.116087	6	False	0
+Hct116	invvar	lowdepth	50	10000	gain_sq_wexpr	-0.145617			3	False	
+K562	invvar	lowdepth	50	10000	gain_sq_wexpr	-0.848253			1	False	
+MCF7	invvar	lowdepth	50	10000	gain_sq_wexpr	-0.854032			2	False	
+across_tests	invvar	lowdepth	50	30000	gain_sq_all	-1.35075	-2.86207	0.160568	6	False	0
+Hct116	invvar	lowdepth	50	30000	gain_sq_all	-0.497084			3	False	
+K562	invvar	lowdepth	50	30000	gain_sq_all	-1.85555			1	False	
+MCF7	invvar	lowdepth	50	30000	gain_sq_all	-2.37885			2	False	
+across_tests	invvar	lowdepth	50	30000	gain_sq_wexpr	-0.498862	-1.11381	0.116087	6	False	0
+Hct116	invvar	lowdepth	50	30000	gain_sq_wexpr	-0.145617			3	False	
+K562	invvar	lowdepth	50	30000	gain_sq_wexpr	-0.848253			1	False	
+MCF7	invvar	lowdepth	50	30000	gain_sq_wexpr	-0.854032			2	False	
+across_tests	invvar	lowdepth	50	100000	gain_sq_all	-1.35075	-2.86207	0.160568	6	False	0
+Hct116	invvar	lowdepth	50	100000	gain_sq_all	-0.497084			3	False	
+K562	invvar	lowdepth	50	100000	gain_sq_all	-1.85555			1	False	
+MCF7	invvar	lowdepth	50	100000	gain_sq_all	-2.37885			2	False	
+across_tests	invvar	lowdepth	50	100000	gain_sq_wexpr	-0.498862	-1.11381	0.116087	6	False	0
+Hct116	invvar	lowdepth	50	100000	gain_sq_wexpr	-0.145617			3	False	
+K562	invvar	lowdepth	50	100000	gain_sq_wexpr	-0.848253			1	False	
+MCF7	invvar	lowdepth	50	100000	gain_sq_wexpr	-0.854032			2	False	
+across_tests	invvar	lowdepth	200	2000	gain_sq_all	0.627335	-0.0753819	1.33005	6	True	5
+Hct116	invvar	lowdepth	200	2000	gain_sq_all	0.532913			3	True	
+K562	invvar	lowdepth	200	2000	gain_sq_all	1.38149			1	True	
+MCF7	invvar	lowdepth	200	2000	gain_sq_all	0.391891			2	True	
+across_tests	invvar	lowdepth	200	2000	gain_sq_wexpr	0.0533131	-0.324052	0.430678	6	True	3
+Hct116	invvar	lowdepth	200	2000	gain_sq_wexpr	-0.0098238			3	True	
+K562	invvar	lowdepth	200	2000	gain_sq_wexpr	0.440589			1	True	
+MCF7	invvar	lowdepth	200	2000	gain_sq_wexpr	-0.0456196			2	True	
+across_tests	invvar	lowdepth	200	5000	gain_sq_all	0.328803	-0.738068	1.39567	6	True	5
+Hct116	invvar	lowdepth	200	5000	gain_sq_all	0.216117			3	True	
+K562	invvar	lowdepth	200	5000	gain_sq_all	1.40295			1	True	
+MCF7	invvar	lowdepth	200	5000	gain_sq_all	-0.0392449			2	True	
+across_tests	invvar	lowdepth	200	5000	gain_sq_wexpr	-0.210203	-0.849182	0.428776	6	True	2
+Hct116	invvar	lowdepth	200	5000	gain_sq_wexpr	-0.176137			3	True	
+K562	invvar	lowdepth	200	5000	gain_sq_wexpr	0.195201			1	True	
+MCF7	invvar	lowdepth	200	5000	gain_sq_wexpr	-0.464005			2	True	
+across_tests	invvar	lowdepth	200	10000	gain_sq_all	-0.423025	-1.93218	1.08613	6	True	2
+Hct116	invvar	lowdepth	200	10000	gain_sq_all	-0.172001			3	True	
+K562	invvar	lowdepth	200	10000	gain_sq_all	0.814898			1	True	
+MCF7	invvar	lowdepth	200	10000	gain_sq_all	-1.41852			2	True	
+across_tests	invvar	lowdepth	200	10000	gain_sq_wexpr	-0.6548	-1.6732	0.363605	6	True	1
+Hct116	invvar	lowdepth	200	10000	gain_sq_wexpr	-0.314614			3	True	
+K562	invvar	lowdepth	200	10000	gain_sq_wexpr	-0.407181			1	True	
+MCF7	invvar	lowdepth	200	10000	gain_sq_wexpr	-1.28889			2	True	
+across_tests	invvar	lowdepth	200	30000	gain_sq_all	-2.21029	-5.51398	1.09339	6	False	0
+Hct116	invvar	lowdepth	200	30000	gain_sq_all	-0.728916			3	False	
+K562	invvar	lowdepth	200	30000	gain_sq_all	-1.93058			1	False	
+MCF7	invvar	lowdepth	200	30000	gain_sq_all	-4.57221			2	False	
+across_tests	invvar	lowdepth	200	30000	gain_sq_wexpr	-1.52595	-3.77493	0.723026	6	False	0
+Hct116	invvar	lowdepth	200	30000	gain_sq_wexpr	-0.430057			3	False	
+K562	invvar	lowdepth	200	30000	gain_sq_wexpr	-1.84488			1	False	
+MCF7	invvar	lowdepth	200	30000	gain_sq_wexpr	-3.01033			2	False	
+across_tests	invvar	lowdepth	200	100000	gain_sq_all	-2.41662	-6.24486	1.41162	6	False	0
+Hct116	invvar	lowdepth	200	100000	gain_sq_all	-0.728916			3	False	
+K562	invvar	lowdepth	200	100000	gain_sq_all	-1.93058			1	False	
+MCF7	invvar	lowdepth	200	100000	gain_sq_all	-5.19119			2	False	
+across_tests	invvar	lowdepth	200	100000	gain_sq_wexpr	-1.64422	-4.18703	0.898592	6	False	0
+Hct116	invvar	lowdepth	200	100000	gain_sq_wexpr	-0.430057			3	False	
+K562	invvar	lowdepth	200	100000	gain_sq_wexpr	-1.84488			1	False	
+MCF7	invvar	lowdepth	200	100000	gain_sq_wexpr	-3.36512			2	False	
+across_tests	invvar	lowdepth	500	2000	gain_sq_all	0.96927	0.49007	1.44847	6	True	6
+Hct116	invvar	lowdepth	500	2000	gain_sq_all	0.971014			3	True	
+K562	invvar	lowdepth	500	2000	gain_sq_all	1.76406			1	True	
+MCF7	invvar	lowdepth	500	2000	gain_sq_all	0.569259			2	True	
+across_tests	invvar	lowdepth	500	2000	gain_sq_wexpr	0.207942	-0.0405293	0.456414	6	True	6
+Hct116	invvar	lowdepth	500	2000	gain_sq_wexpr	0.103982			3	True	
+K562	invvar	lowdepth	500	2000	gain_sq_wexpr	0.671741			1	True	
+MCF7	invvar	lowdepth	500	2000	gain_sq_wexpr	0.131984			2	True	
+across_tests	invvar	lowdepth	500	5000	gain_sq_all	1.59015	0.684707	2.49559	6	True	6
+Hct116	invvar	lowdepth	500	5000	gain_sq_all	1.43448			3	True	
+K562	invvar	lowdepth	500	5000	gain_sq_all	3.20062			1	True	
+MCF7	invvar	lowdepth	500	5000	gain_sq_all	1.01842			2	True	
+across_tests	invvar	lowdepth	500	5000	gain_sq_wexpr	0.247621	-0.225657	0.720899	6	True	4
+Hct116	invvar	lowdepth	500	5000	gain_sq_wexpr	0.0262302			3	True	
+K562	invvar	lowdepth	500	5000	gain_sq_wexpr	1.08585			1	True	
+MCF7	invvar	lowdepth	500	5000	gain_sq_wexpr	0.160593			2	True	
+across_tests	invvar	lowdepth	500	10000	gain_sq_all	1.82565	0.364681	3.28663	6	True	6
+Hct116	invvar	lowdepth	500	10000	gain_sq_all	1.3238			3	True	
+K562	invvar	lowdepth	500	10000	gain_sq_all	4.41562			1	True	
+MCF7	invvar	lowdepth	500	10000	gain_sq_all	1.28345			2	True	
+across_tests	invvar	lowdepth	500	10000	gain_sq_wexpr	0.110158	-0.554828	0.775144	6	True	3
+Hct116	invvar	lowdepth	500	10000	gain_sq_wexpr	-0.195461			3	True	
+K562	invvar	lowdepth	500	10000	gain_sq_wexpr	1.2646			1	True	
+MCF7	invvar	lowdepth	500	10000	gain_sq_wexpr	-0.00863503			2	True	
+across_tests	invvar	lowdepth	500	30000	gain_sq_all	1.31843	-1.72839	4.36524	6	False	4
+Hct116	invvar	lowdepth	500	30000	gain_sq_all	0.292648			3	False	
+K562	invvar	lowdepth	500	30000	gain_sq_all	6.17347			1	False	
+MCF7	invvar	lowdepth	500	30000	gain_sq_all	0.429567			2	False	
+across_tests	invvar	lowdepth	500	30000	gain_sq_wexpr	-0.52397	-1.46125	0.41331	6	False	1
+Hct116	invvar	lowdepth	500	30000	gain_sq_wexpr	-0.695125			3	False	
+K562	invvar	lowdepth	500	30000	gain_sq_wexpr	0.983164			1	False	
+MCF7	invvar	lowdepth	500	30000	gain_sq_wexpr	-1.0208			2	False	
+across_tests	invvar	lowdepth	500	100000	gain_sq_all	-0.801803	-2.66828	1.06467	6	False	2
+Hct116	invvar	lowdepth	500	100000	gain_sq_all	-1.03007			3	False	
+K562	invvar	lowdepth	500	100000	gain_sq_all	-0.0131542			1	False	
+MCF7	invvar	lowdepth	500	100000	gain_sq_all	-0.853734			2	False	
+across_tests	invvar	lowdepth	500	100000	gain_sq_wexpr	-1.55382	-2.31269	-0.794946	6	False	0
+Hct116	invvar	lowdepth	500	100000	gain_sq_wexpr	-0.957196			3	False	
+K562	invvar	lowdepth	500	100000	gain_sq_wexpr	-2.34511			1	False	
+MCF7	invvar	lowdepth	500	100000	gain_sq_wexpr	-2.0531			2	False	
+across_tests	invvar	invvar_gridsize	50	2000	gain_sq_all	0.0540758	-0.080736	0.188888	6	True	3
+Hct116	invvar	invvar_gridsize	50	2000	gain_sq_all	-0.00231357			3	True	
+K562	invvar	invvar_gridsize	50	2000	gain_sq_all	0.034485			1	True	
+MCF7	invvar	invvar_gridsize	50	2000	gain_sq_all	0.148455			2	True	
+across_tests	invvar	invvar_gridsize	50	2000	gain_sq_wexpr	0.0185077	-0.0284162	0.0654315	6	True	3
+Hct116	invvar	invvar_gridsize	50	2000	gain_sq_wexpr	-0.000300628			3	True	
+K562	invvar	invvar_gridsize	50	2000	gain_sq_wexpr	0.00809948			1	True	
+MCF7	invvar	invvar_gridsize	50	2000	gain_sq_wexpr	0.0519242			2	True	
+across_tests	invvar	invvar_gridsize	50	5000	gain_sq_all	0.00240284	-0.00377385	0.00857952	6	False	1
+Hct116	invvar	invvar_gridsize	50	5000	gain_sq_all	-3.63569e-14			3	False	
+K562	invvar	invvar_gridsize	50	5000	gain_sq_all	-1.38778e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	5000	gain_sq_all	0.00720851			2	False	
+across_tests	invvar	invvar_gridsize	50	5000	gain_sq_wexpr	0.0005383	-0.000845444	0.00192204	6	False	1
+Hct116	invvar	invvar_gridsize	50	5000	gain_sq_wexpr	-7.34547e-14			3	False	
+K562	invvar	invvar_gridsize	50	5000	gain_sq_wexpr	-9.08561e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	5000	gain_sq_wexpr	0.0016149			2	False	
+across_tests	invvar	invvar_gridsize	50	10000	gain_sq_all	-2.80086e-14	-4.98574e-14	-6.15975e-15	6	False	0
+Hct116	invvar	invvar_gridsize	50	10000	gain_sq_all	-3.63569e-14			3	False	
+K562	invvar	invvar_gridsize	50	10000	gain_sq_all	-1.38778e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	10000	gain_sq_all	-2.25514e-14			2	False	
+across_tests	invvar	invvar_gridsize	50	10000	gain_sq_wexpr	-6.27663e-14	-9.20541e-14	-3.34785e-14	6	False	0
+Hct116	invvar	invvar_gridsize	50	10000	gain_sq_wexpr	-7.34547e-14			3	False	
+K562	invvar	invvar_gridsize	50	10000	gain_sq_wexpr	-9.08561e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	10000	gain_sq_wexpr	-3.26887e-14			2	False	
+across_tests	invvar	invvar_gridsize	50	30000	gain_sq_all	-2.80086e-14	-4.98574e-14	-6.15975e-15	6	False	0
+Hct116	invvar	invvar_gridsize	50	30000	gain_sq_all	-3.63569e-14			3	False	
+K562	invvar	invvar_gridsize	50	30000	gain_sq_all	-1.38778e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	30000	gain_sq_all	-2.25514e-14			2	False	
+across_tests	invvar	invvar_gridsize	50	30000	gain_sq_wexpr	-6.27663e-14	-9.20541e-14	-3.34785e-14	6	False	0
+Hct116	invvar	invvar_gridsize	50	30000	gain_sq_wexpr	-7.34547e-14			3	False	
+K562	invvar	invvar_gridsize	50	30000	gain_sq_wexpr	-9.08561e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	30000	gain_sq_wexpr	-3.26887e-14			2	False	
+across_tests	invvar	invvar_gridsize	50	100000	gain_sq_all	-2.80086e-14	-4.98574e-14	-6.15975e-15	6	False	0
+Hct116	invvar	invvar_gridsize	50	100000	gain_sq_all	-3.63569e-14			3	False	
+K562	invvar	invvar_gridsize	50	100000	gain_sq_all	-1.38778e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	100000	gain_sq_all	-2.25514e-14			2	False	
+across_tests	invvar	invvar_gridsize	50	100000	gain_sq_wexpr	-6.27663e-14	-9.20541e-14	-3.34785e-14	6	False	0
+Hct116	invvar	invvar_gridsize	50	100000	gain_sq_wexpr	-7.34547e-14			3	False	
+K562	invvar	invvar_gridsize	50	100000	gain_sq_wexpr	-9.08561e-14			1	False	
+MCF7	invvar	invvar_gridsize	50	100000	gain_sq_wexpr	-3.26887e-14			2	False	
+across_tests	invvar	invvar_gridsize	200	2000	gain_sq_all	1.08777	0.0369384	2.13859	6	True	6
+Hct116	invvar	invvar_gridsize	200	2000	gain_sq_all	0.58302			3	True	
+K562	invvar	invvar_gridsize	200	2000	gain_sq_all	2.97984			1	True	
+MCF7	invvar	invvar_gridsize	200	2000	gain_sq_all	0.898847			2	True	
+across_tests	invvar	invvar_gridsize	200	2000	gain_sq_wexpr	0.447885	-0.0997565	0.995527	6	True	6
+Hct116	invvar	invvar_gridsize	200	2000	gain_sq_wexpr	0.109943			3	True	
+K562	invvar	invvar_gridsize	200	2000	gain_sq_wexpr	1.45058			1	True	
+MCF7	invvar	invvar_gridsize	200	2000	gain_sq_wexpr	0.453451			2	True	
+across_tests	invvar	invvar_gridsize	200	5000	gain_sq_all	1.50002	-0.50816	3.50819	6	True	4
+Hct116	invvar	invvar_gridsize	200	5000	gain_sq_all	-0.005261			3	True	
+K562	invvar	invvar_gridsize	200	5000	gain_sq_all	4.74356			1	True	
+MCF7	invvar	invvar_gridsize	200	5000	gain_sq_all	2.13616			2	True	
+across_tests	invvar	invvar_gridsize	200	5000	gain_sq_wexpr	0.675549	-0.308698	1.6598	6	True	5
+Hct116	invvar	invvar_gridsize	200	5000	gain_sq_wexpr	-0.000147246			3	True	
+K562	invvar	invvar_gridsize	200	5000	gain_sq_wexpr	2.35157			1	True	
+MCF7	invvar	invvar_gridsize	200	5000	gain_sq_wexpr	0.851084			2	True	
+across_tests	invvar	invvar_gridsize	200	10000	gain_sq_all	1.5489	-1.0373	4.13509	6	True	4
+Hct116	invvar	invvar_gridsize	200	10000	gain_sq_all	0.00231779			3	True	
+K562	invvar	invvar_gridsize	200	10000	gain_sq_all	5.47222			1	True	
+MCF7	invvar	invvar_gridsize	200	10000	gain_sq_all	1.9071			2	True	
+across_tests	invvar	invvar_gridsize	200	10000	gain_sq_wexpr	0.647564	-0.47978	1.77491	6	True	4
+Hct116	invvar	invvar_gridsize	200	10000	gain_sq_wexpr	-0.000404268			3	True	
+K562	invvar	invvar_gridsize	200	10000	gain_sq_wexpr	2.53733			1	True	
+MCF7	invvar	invvar_gridsize	200	10000	gain_sq_wexpr	0.674633			2	True	
+across_tests	invvar	invvar_gridsize	200	30000	gain_sq_all	-0.00104995	-0.00374894	0.00164903	6	False	0
+Hct116	invvar	invvar_gridsize	200	30000	gain_sq_all	-1.61908e-14			3	False	
+K562	invvar	invvar_gridsize	200	30000	gain_sq_all	0			1	False	
+MCF7	invvar	invvar_gridsize	200	30000	gain_sq_all	-0.00314985			2	False	
+across_tests	invvar	invvar_gridsize	200	30000	gain_sq_wexpr	-0.000287194	-0.00102545	0.000451062	6	False	0
+Hct116	invvar	invvar_gridsize	200	30000	gain_sq_wexpr	-6.39679e-14			3	False	
+K562	invvar	invvar_gridsize	200	30000	gain_sq_wexpr	-3.29597e-14			1	False	
+MCF7	invvar	invvar_gridsize	200	30000	gain_sq_wexpr	-0.000861582			2	False	
+across_tests	invvar	invvar_gridsize	200	100000	gain_sq_all	-2.45752e-14	-5.36441e-14	4.4936e-15	6	False	0
+Hct116	invvar	invvar_gridsize	200	100000	gain_sq_all	-1.61908e-14			3	False	
+K562	invvar	invvar_gridsize	200	100000	gain_sq_all	0			1	False	
+MCF7	invvar	invvar_gridsize	200	100000	gain_sq_all	-4.94396e-14			2	False	
+across_tests	invvar	invvar_gridsize	200	100000	gain_sq_wexpr	-5.1355e-14	-7.61962e-14	-2.65139e-14	6	False	0
+Hct116	invvar	invvar_gridsize	200	100000	gain_sq_wexpr	-6.39679e-14			3	False	
+K562	invvar	invvar_gridsize	200	100000	gain_sq_wexpr	-3.29597e-14			1	False	
+MCF7	invvar	invvar_gridsize	200	100000	gain_sq_wexpr	-4.16334e-14			2	False	
+across_tests	invvar	invvar_gridsize	500	2000	gain_sq_all	0.949694	0.266225	1.63316	6	True	6
+Hct116	invvar	invvar_gridsize	500	2000	gain_sq_all	0.700885			3	True	
+K562	invvar	invvar_gridsize	500	2000	gain_sq_all	2.00922			1	True	
+MCF7	invvar	invvar_gridsize	500	2000	gain_sq_all	0.793142			2	True	
+across_tests	invvar	invvar_gridsize	500	2000	gain_sq_wexpr	0.602716	0.062389	1.14304	6	True	6
+Hct116	invvar	invvar_gridsize	500	2000	gain_sq_wexpr	0.233956			3	True	
+K562	invvar	invvar_gridsize	500	2000	gain_sq_wexpr	1.51127			1	True	
+MCF7	invvar	invvar_gridsize	500	2000	gain_sq_wexpr	0.701581			2	True	
+across_tests	invvar	invvar_gridsize	500	5000	gain_sq_all	2.76739	1.38075	4.15403	6	True	6
+Hct116	invvar	invvar_gridsize	500	5000	gain_sq_all	1.66722			3	True	
+K562	invvar	invvar_gridsize	500	5000	gain_sq_all	4.78503			1	True	
+MCF7	invvar	invvar_gridsize	500	5000	gain_sq_all	3.40883			2	True	
+across_tests	invvar	invvar_gridsize	500	5000	gain_sq_wexpr	1.39987	0.133298	2.66644	6	True	6
+Hct116	invvar	invvar_gridsize	500	5000	gain_sq_wexpr	0.478111			3	True	
+K562	invvar	invvar_gridsize	500	5000	gain_sq_wexpr	3.26512			1	True	
+MCF7	invvar	invvar_gridsize	500	5000	gain_sq_wexpr	1.84987			2	True	
+across_tests	invvar	invvar_gridsize	500	10000	gain_sq_all	4.3012	0.932097	7.6703	6	True	6
+Hct116	invvar	invvar_gridsize	500	10000	gain_sq_all	1.57612			3	True	
+K562	invvar	invvar_gridsize	500	10000	gain_sq_all	8.41532			1	True	
+MCF7	invvar	invvar_gridsize	500	10000	gain_sq_all	6.33175			2	True	
+across_tests	invvar	invvar_gridsize	500	10000	gain_sq_wexpr	2.08816	-0.177991	4.35432	6	True	6
+Hct116	invvar	invvar_gridsize	500	10000	gain_sq_wexpr	0.413835			3	True	
+K562	invvar	invvar_gridsize	500	10000	gain_sq_wexpr	5.16448			1	True	
+MCF7	invvar	invvar_gridsize	500	10000	gain_sq_wexpr	3.0615			2	True	
+across_tests	invvar	invvar_gridsize	500	30000	gain_sq_all	6.29491	-1.73504	14.3249	6	False	5
+Hct116	invvar	invvar_gridsize	500	30000	gain_sq_all	0.0117006			3	False	
+K562	invvar	invvar_gridsize	500	30000	gain_sq_all	15.537			1	False	
+MCF7	invvar	invvar_gridsize	500	30000	gain_sq_all	11.0987			2	False	
+across_tests	invvar	invvar_gridsize	500	30000	gain_sq_wexpr	3.14248	-1.21916	7.50412	6	False	5
+Hct116	invvar	invvar_gridsize	500	30000	gain_sq_wexpr	0.00158528			3	False	
+K562	invvar	invvar_gridsize	500	30000	gain_sq_wexpr	8.43261			1	False	
+MCF7	invvar	invvar_gridsize	500	30000	gain_sq_wexpr	5.20875			2	False	
+across_tests	invvar	invvar_gridsize	500	100000	gain_sq_all	4.5201	-3.52432	12.5645	6	False	2
+Hct116	invvar	invvar_gridsize	500	100000	gain_sq_all	-4.74158e-14			3	False	
+K562	invvar	invvar_gridsize	500	100000	gain_sq_all	8.62971			1	False	
+MCF7	invvar	invvar_gridsize	500	100000	gain_sq_all	9.24544			2	False	
+across_tests	invvar	invvar_gridsize	500	100000	gain_sq_wexpr	2.38472	-1.78369	6.55314	6	False	2
+Hct116	invvar	invvar_gridsize	500	100000	gain_sq_wexpr	-2.73219e-14			3	False	
+K562	invvar	invvar_gridsize	500	100000	gain_sq_wexpr	4.8473			1	False	
+MCF7	invvar	invvar_gridsize	500	100000	gain_sq_wexpr	4.73052			2	False	
+across_tests	lowdepth	none	50	2000	gain_sq_all	2.25736	0.923651	3.59108	6	True	6
+Hct116	lowdepth	none	50	2000	gain_sq_all	1.19876			3	True	
+K562	lowdepth	none	50	2000	gain_sq_all	3.23664			1	True	
+MCF7	lowdepth	none	50	2000	gain_sq_all	3.35562			2	True	
+across_tests	lowdepth	none	50	2000	gain_sq_wexpr	-0.842477	-1.28933	-0.395618	6	True	0
+Hct116	lowdepth	none	50	2000	gain_sq_wexpr	-1.14694			3	True	
+K562	lowdepth	none	50	2000	gain_sq_wexpr	-0.712767			1	True	
+MCF7	lowdepth	none	50	2000	gain_sq_wexpr	-0.450632			2	True	
+across_tests	lowdepth	none	50	5000	gain_sq_all	2.14716	-0.103445	4.39777	6	False	6
+Hct116	lowdepth	none	50	5000	gain_sq_all	0.763626			3	False	
+K562	lowdepth	none	50	5000	gain_sq_all	3.51228			1	False	
+MCF7	lowdepth	none	50	5000	gain_sq_all	3.53991			2	False	
+across_tests	lowdepth	none	50	5000	gain_sq_wexpr	-2.88628	-3.67736	-2.0952	6	False	0
+Hct116	lowdepth	none	50	5000	gain_sq_wexpr	-3.17063			3	False	
+K562	lowdepth	none	50	5000	gain_sq_wexpr	-3.06471			1	False	
+MCF7	lowdepth	none	50	5000	gain_sq_wexpr	-2.37054			2	False	
+across_tests	lowdepth	none	50	10000	gain_sq_all	0.398161	-2.34989	3.14621	6	False	2
+Hct116	lowdepth	none	50	10000	gain_sq_all	-0.731305			3	False	
+K562	lowdepth	none	50	10000	gain_sq_all	0.793104			1	False	
+MCF7	lowdepth	none	50	10000	gain_sq_all	1.89489			2	False	
+across_tests	lowdepth	none	50	10000	gain_sq_wexpr	-6.60213	-7.89482	-5.30944	6	False	0
+Hct116	lowdepth	none	50	10000	gain_sq_wexpr	-6.61923			3	False	
+K562	lowdepth	none	50	10000	gain_sq_wexpr	-7.89832			1	False	
+MCF7	lowdepth	none	50	10000	gain_sq_wexpr	-5.92839			2	False	
+across_tests	lowdepth	none	50	30000	gain_sq_all	-7.25926	-9.99446	-4.52405	6	False	0
+Hct116	lowdepth	none	50	30000	gain_sq_all	-6.23435			3	False	
+K562	lowdepth	none	50	30000	gain_sq_all	-8.73052			1	False	
+MCF7	lowdepth	none	50	30000	gain_sq_all	-8.06098			2	False	
+across_tests	lowdepth	none	50	30000	gain_sq_wexpr	-20.4307	-23.6019	-17.2596	6	False	0
+Hct116	lowdepth	none	50	30000	gain_sq_wexpr	-18.9319			3	False	
+K562	lowdepth	none	50	30000	gain_sq_wexpr	-25.5647			1	False	
+MCF7	lowdepth	none	50	30000	gain_sq_wexpr	-20.1119			2	False	
+across_tests	lowdepth	none	50	100000	gain_sq_all	-28.5027	-36.4613	-20.5442	6	False	0
+Hct116	lowdepth	none	50	100000	gain_sq_all	-21.9417			3	False	
+K562	lowdepth	none	50	100000	gain_sq_all	-34.7311			1	False	
+MCF7	lowdepth	none	50	100000	gain_sq_all	-35.23			2	False	
+across_tests	lowdepth	none	50	100000	gain_sq_wexpr	-58.348	-66.989	-49.7071	6	False	0
+Hct116	lowdepth	none	50	100000	gain_sq_wexpr	-52.9135			3	False	
+K562	lowdepth	none	50	100000	gain_sq_wexpr	-72.4921			1	False	
+MCF7	lowdepth	none	50	100000	gain_sq_wexpr	-59.4278			2	False	
+across_tests	lowdepth	none	200	2000	gain_sq_all	3.25546	2.46628	4.04464	6	True	6
+Hct116	lowdepth	none	200	2000	gain_sq_all	2.66022			3	True	
+K562	lowdepth	none	200	2000	gain_sq_all	4.33794			1	True	
+MCF7	lowdepth	none	200	2000	gain_sq_all	3.60709			2	True	
+across_tests	lowdepth	none	200	2000	gain_sq_wexpr	-0.386804	-0.917758	0.14415	6	True	2
+Hct116	lowdepth	none	200	2000	gain_sq_wexpr	-0.75159			3	True	
+K562	lowdepth	none	200	2000	gain_sq_wexpr	0.04767			1	True	
+MCF7	lowdepth	none	200	2000	gain_sq_wexpr	-0.0568628			2	True	
+across_tests	lowdepth	none	200	5000	gain_sq_all	5.65464	3.71405	7.59524	6	True	6
+Hct116	lowdepth	none	200	5000	gain_sq_all	4.22325			3	True	
+K562	lowdepth	none	200	5000	gain_sq_all	8.17985			1	True	
+MCF7	lowdepth	none	200	5000	gain_sq_all	6.53913			2	True	
+across_tests	lowdepth	none	200	5000	gain_sq_wexpr	-1.6149	-2.77681	-0.452986	6	True	1
+Hct116	lowdepth	none	200	5000	gain_sq_wexpr	-2.36003			3	True	
+K562	lowdepth	none	200	5000	gain_sq_wexpr	-0.82081			1	True	
+MCF7	lowdepth	none	200	5000	gain_sq_wexpr	-0.894249			2	True	
+across_tests	lowdepth	none	200	10000	gain_sq_all	7.23849	3.63066	10.8463	6	True	6
+Hct116	lowdepth	none	200	10000	gain_sq_all	4.58298			3	True	
+K562	lowdepth	none	200	10000	gain_sq_all	11.4981			1	True	
+MCF7	lowdepth	none	200	10000	gain_sq_all	9.09195			2	True	
+across_tests	lowdepth	none	200	10000	gain_sq_wexpr	-4.19774	-6.19816	-2.19733	6	True	0
+Hct116	lowdepth	none	200	10000	gain_sq_wexpr	-5.43981			3	True	
+K562	lowdepth	none	200	10000	gain_sq_wexpr	-3.15058			1	True	
+MCF7	lowdepth	none	200	10000	gain_sq_wexpr	-2.85823			2	True	
+across_tests	lowdepth	none	200	30000	gain_sq_all	3.93983	-3.18185	11.0615	6	False	5
+Hct116	lowdepth	none	200	30000	gain_sq_all	0.530996			3	False	
+K562	lowdepth	none	200	30000	gain_sq_all	9.06465			1	False	
+MCF7	lowdepth	none	200	30000	gain_sq_all	6.49067			2	False	
+across_tests	lowdepth	none	200	30000	gain_sq_wexpr	-16.4206	-20.4465	-12.3946	6	False	0
+Hct116	lowdepth	none	200	30000	gain_sq_wexpr	-17.4955			3	False	
+K562	lowdepth	none	200	30000	gain_sq_wexpr	-17.9379			1	False	
+MCF7	lowdepth	none	200	30000	gain_sq_wexpr	-14.0494			2	False	
+across_tests	lowdepth	none	200	100000	gain_sq_all	-16.7419	-23.9647	-9.51908	6	False	0
+Hct116	lowdepth	none	200	100000	gain_sq_all	-15.1764			3	False	
+K562	lowdepth	none	200	100000	gain_sq_all	-16.936			1	False	
+MCF7	lowdepth	none	200	100000	gain_sq_all	-18.993			2	False	
+across_tests	lowdepth	none	200	100000	gain_sq_wexpr	-54.1138	-61.6665	-46.5611	6	False	0
+Hct116	lowdepth	none	200	100000	gain_sq_wexpr	-51.4771			3	False	
+K562	lowdepth	none	200	100000	gain_sq_wexpr	-64.8652			1	False	
+MCF7	lowdepth	none	200	100000	gain_sq_wexpr	-52.6931			2	False	
+across_tests	lowdepth	none	500	2000	gain_sq_all	2.76606	2.15958	3.37254	6	True	6
+Hct116	lowdepth	none	500	2000	gain_sq_all	2.3315			3	True	
+K562	lowdepth	none	500	2000	gain_sq_all	2.99111			1	True	
+MCF7	lowdepth	none	500	2000	gain_sq_all	3.30538			2	True	
+across_tests	lowdepth	none	500	2000	gain_sq_wexpr	-0.38996	-0.82131	0.0413887	6	True	1
+Hct116	lowdepth	none	500	2000	gain_sq_wexpr	-0.742684			3	True	
+K562	lowdepth	none	500	2000	gain_sq_wexpr	-0.124338			1	True	
+MCF7	lowdepth	none	500	2000	gain_sq_wexpr	0.00631355			2	True	
+across_tests	lowdepth	none	500	5000	gain_sq_all	5.72936	4.49429	6.96444	6	True	6
+Hct116	lowdepth	none	500	5000	gain_sq_all	4.79096			3	True	
+K562	lowdepth	none	500	5000	gain_sq_all	6.42391			1	True	
+MCF7	lowdepth	none	500	5000	gain_sq_all	6.78969			2	True	
+across_tests	lowdepth	none	500	5000	gain_sq_wexpr	-1.32194	-2.21747	-0.426413	6	True	0
+Hct116	lowdepth	none	500	5000	gain_sq_wexpr	-2.03843			3	True	
+K562	lowdepth	none	500	5000	gain_sq_wexpr	-0.797694			1	True	
+MCF7	lowdepth	none	500	5000	gain_sq_wexpr	-0.509338			2	True	
+across_tests	lowdepth	none	500	10000	gain_sq_all	9.00146	6.85844	11.1445	6	True	6
+Hct116	lowdepth	none	500	10000	gain_sq_all	7.17812			3	True	
+K562	lowdepth	none	500	10000	gain_sq_all	10.8365			1	True	
+MCF7	lowdepth	none	500	10000	gain_sq_all	10.819			2	True	
+across_tests	lowdepth	none	500	10000	gain_sq_wexpr	-3.22764	-4.94542	-1.50987	6	True	0
+Hct116	lowdepth	none	500	10000	gain_sq_wexpr	-4.5565			3	True	
+K562	lowdepth	none	500	10000	gain_sq_wexpr	-2.19445			1	True	
+MCF7	lowdepth	none	500	10000	gain_sq_wexpr	-1.75095			2	True	
+across_tests	lowdepth	none	500	30000	gain_sq_all	13.6737	7.92317	19.4242	6	True	6
+Hct116	lowdepth	none	500	30000	gain_sq_all	8.87563			3	True	
+K562	lowdepth	none	500	30000	gain_sq_all	19.7621			1	True	
+MCF7	lowdepth	none	500	30000	gain_sq_all	17.8265			2	True	
+across_tests	lowdepth	none	500	30000	gain_sq_wexpr	-12.5649	-16.5618	-8.56801	6	True	0
+Hct116	lowdepth	none	500	30000	gain_sq_wexpr	-15.2188			3	True	
+K562	lowdepth	none	500	30000	gain_sq_wexpr	-11.205			1	True	
+MCF7	lowdepth	none	500	30000	gain_sq_wexpr	-9.264			2	True	
+across_tests	lowdepth	none	500	100000	gain_sq_all	2.11871	-10.6499	14.8873	6	False	2
+Hct116	lowdepth	none	500	100000	gain_sq_all	-3.55237			3	False	
+K562	lowdepth	none	500	100000	gain_sq_all	10.8834			1	False	
+MCF7	lowdepth	none	500	100000	gain_sq_all	6.243			2	False	
+across_tests	lowdepth	none	500	100000	gain_sq_wexpr	-46.8221	-54.9078	-38.7364	6	False	0
+Hct116	lowdepth	none	500	100000	gain_sq_wexpr	-48.5673			3	False	
+K562	lowdepth	none	500	100000	gain_sq_wexpr	-50.5941			1	False	
+MCF7	lowdepth	none	500	100000	gain_sq_wexpr	-42.3184			2	False	
+across_tests	lowdepth	K	50	2000	gain_sq_all	2.03283	0.786747	3.27891	6	True	6
+Hct116	lowdepth	K	50	2000	gain_sq_all	1.11111			3	True	
+K562	lowdepth	K	50	2000	gain_sq_all	2.09964			1	True	
+MCF7	lowdepth	K	50	2000	gain_sq_all	3.382			2	True	
+across_tests	lowdepth	K	50	2000	gain_sq_wexpr	-0.343325	-0.881489	0.19484	6	True	1
+Hct116	lowdepth	K	50	2000	gain_sq_wexpr	-0.371178			3	True	
+K562	lowdepth	K	50	2000	gain_sq_wexpr	-1.12456			1	True	
+MCF7	lowdepth	K	50	2000	gain_sq_wexpr	0.0890743			2	True	
+across_tests	lowdepth	K	50	5000	gain_sq_all	2.45908	0.302331	4.61583	6	False	6
+Hct116	lowdepth	K	50	5000	gain_sq_all	1.102			3	False	
+K562	lowdepth	K	50	5000	gain_sq_all	2.54584			1	False	
+MCF7	lowdepth	K	50	5000	gain_sq_all	4.45132			2	False	
+across_tests	lowdepth	K	50	5000	gain_sq_wexpr	-1.03863	-2.1959	0.118644	6	False	1
+Hct116	lowdepth	K	50	5000	gain_sq_wexpr	-0.679654			3	False	
+K562	lowdepth	K	50	5000	gain_sq_wexpr	-2.89739			1	False	
+MCF7	lowdepth	K	50	5000	gain_sq_wexpr	-0.647702			2	False	
+across_tests	lowdepth	K	50	10000	gain_sq_all	2.08118	-0.658402	4.82075	6	False	6
+Hct116	lowdepth	K	50	10000	gain_sq_all	0.706918			3	False	
+K562	lowdepth	K	50	10000	gain_sq_all	1.19951			1	False	
+MCF7	lowdepth	K	50	10000	gain_sq_all	4.5834			2	False	
+across_tests	lowdepth	K	50	10000	gain_sq_wexpr	-2.02787	-3.89974	-0.155993	6	False	0
+Hct116	lowdepth	K	50	10000	gain_sq_wexpr	-1.02363			3	False	
+K562	lowdepth	K	50	10000	gain_sq_wexpr	-5.19997			1	False	
+MCF7	lowdepth	K	50	10000	gain_sq_wexpr	-1.94817			2	False	
+across_tests	lowdepth	K	50	30000	gain_sq_all	1.50581	-0.130569	3.14219	6	False	6
+Hct116	lowdepth	K	50	30000	gain_sq_all	0.51262			3	False	
+K562	lowdepth	K	50	30000	gain_sq_all	1.19951			1	False	
+MCF7	lowdepth	K	50	30000	gain_sq_all	3.14874			2	False	
+across_tests	lowdepth	K	50	30000	gain_sq_wexpr	-2.86813	-5.01934	-0.716913	6	False	0
+Hct116	lowdepth	K	50	30000	gain_sq_wexpr	-1.1516			3	False	
+K562	lowdepth	K	50	30000	gain_sq_wexpr	-5.19997			1	False	
+MCF7	lowdepth	K	50	30000	gain_sq_wexpr	-4.277			2	False	
+across_tests	lowdepth	K	50	100000	gain_sq_all	1.50274	-0.126368	3.13185	6	False	6
+Hct116	lowdepth	K	50	100000	gain_sq_all	0.51262			3	False	
+K562	lowdepth	K	50	100000	gain_sq_all	1.19951			1	False	
+MCF7	lowdepth	K	50	100000	gain_sq_all	3.13953			2	False	
+across_tests	lowdepth	K	50	100000	gain_sq_wexpr	-2.87373	-5.0338	-0.713659	6	False	0
+Hct116	lowdepth	K	50	100000	gain_sq_wexpr	-1.1516			3	False	
+K562	lowdepth	K	50	100000	gain_sq_wexpr	-5.19997			1	False	
+MCF7	lowdepth	K	50	100000	gain_sq_wexpr	-4.29381			2	False	
+across_tests	lowdepth	K	200	2000	gain_sq_all	2.78115	1.87221	3.69009	6	True	6
+Hct116	lowdepth	K	200	2000	gain_sq_all	2.15365			3	True	
+K562	lowdepth	K	200	2000	gain_sq_all	4.04174			1	True	
+MCF7	lowdepth	K	200	2000	gain_sq_all	3.0921			2	True	
+across_tests	lowdepth	K	200	2000	gain_sq_wexpr	-0.169604	-0.993256	0.654048	6	True	2
+Hct116	lowdepth	K	200	2000	gain_sq_wexpr	-0.731659			3	True	
+K562	lowdepth	K	200	2000	gain_sq_wexpr	0.732368			1	True	
+MCF7	lowdepth	K	200	2000	gain_sq_wexpr	0.222492			2	True	
+across_tests	lowdepth	K	200	5000	gain_sq_all	5.23114	3.01323	7.44905	6	True	6
+Hct116	lowdepth	K	200	5000	gain_sq_all	3.69984			3	True	
+K562	lowdepth	K	200	5000	gain_sq_all	8.13844			1	True	
+MCF7	lowdepth	K	200	5000	gain_sq_all	6.07444			2	True	
+across_tests	lowdepth	K	200	5000	gain_sq_wexpr	-0.422372	-2.05252	1.20778	6	True	2
+Hct116	lowdepth	K	200	5000	gain_sq_wexpr	-1.50188			3	True	
+K562	lowdepth	K	200	5000	gain_sq_wexpr	1.28745			1	True	
+MCF7	lowdepth	K	200	5000	gain_sq_wexpr	0.341984			2	True	
+across_tests	lowdepth	K	200	10000	gain_sq_all	7.40709	3.32776	11.4864	6	True	6
+Hct116	lowdepth	K	200	10000	gain_sq_all	4.44941			3	True	
+K562	lowdepth	K	200	10000	gain_sq_all	12.2313			1	True	
+MCF7	lowdepth	K	200	10000	gain_sq_all	9.43152			2	True	
+across_tests	lowdepth	K	200	10000	gain_sq_wexpr	-1.12654	-3.69051	1.43744	6	True	2
+Hct116	lowdepth	K	200	10000	gain_sq_wexpr	-2.84993			3	True	
+K562	lowdepth	K	200	10000	gain_sq_wexpr	1.30278			1	True	
+MCF7	lowdepth	K	200	10000	gain_sq_wexpr	0.243889			2	True	
+across_tests	lowdepth	K	200	30000	gain_sq_all	7.88071	0.349333	15.4121	6	False	6
+Hct116	lowdepth	K	200	30000	gain_sq_all	3.5915			3	False	
+K562	lowdepth	K	200	30000	gain_sq_all	13.4499			1	False	
+MCF7	lowdepth	K	200	30000	gain_sq_all	11.5299			2	False	
+across_tests	lowdepth	K	200	30000	gain_sq_wexpr	-4.51257	-7.93848	-1.08666	6	False	1
+Hct116	lowdepth	K	200	30000	gain_sq_wexpr	-6.07518			3	False	
+K562	lowdepth	K	200	30000	gain_sq_wexpr	-3.79718			1	False	
+MCF7	lowdepth	K	200	30000	gain_sq_wexpr	-2.52635			2	False	
+across_tests	lowdepth	K	200	100000	gain_sq_all	5.36707	0.386591	10.3475	6	False	6
+Hct116	lowdepth	K	200	100000	gain_sq_all	2.20277			3	False	
+K562	lowdepth	K	200	100000	gain_sq_all	9.43425			1	False	
+MCF7	lowdepth	K	200	100000	gain_sq_all	8.07993			2	False	
+across_tests	lowdepth	K	200	100000	gain_sq_wexpr	-8.02862	-9.298	-6.75924	6	False	0
+Hct116	lowdepth	K	200	100000	gain_sq_wexpr	-7.42281			3	False	
+K562	lowdepth	K	200	100000	gain_sq_wexpr	-9.89366			1	False	
+MCF7	lowdepth	K	200	100000	gain_sq_wexpr	-8.00482			2	False	
+across_tests	lowdepth	K	500	2000	gain_sq_all	2.16393	1.71125	2.61662	6	True	6
+Hct116	lowdepth	K	500	2000	gain_sq_all	1.82808			3	True	
+K562	lowdepth	K	500	2000	gain_sq_all	2.34973			1	True	
+MCF7	lowdepth	K	500	2000	gain_sq_all	2.57482			2	True	
+across_tests	lowdepth	K	500	2000	gain_sq_wexpr	-0.418649	-0.807943	-0.029354	6	True	1
+Hct116	lowdepth	K	500	2000	gain_sq_wexpr	-0.709785			3	True	
+K562	lowdepth	K	500	2000	gain_sq_wexpr	0.21467			1	True	
+MCF7	lowdepth	K	500	2000	gain_sq_wexpr	-0.298604			2	True	
+across_tests	lowdepth	K	500	5000	gain_sq_all	4.6969	3.94627	5.44752	6	True	6
+Hct116	lowdepth	K	500	5000	gain_sq_all	4.10571			3	True	
+K562	lowdepth	K	500	5000	gain_sq_all	5.17774			1	True	
+MCF7	lowdepth	K	500	5000	gain_sq_all	5.34324			2	True	
+across_tests	lowdepth	K	500	5000	gain_sq_wexpr	-0.937932	-1.61459	-0.261276	6	True	1
+Hct116	lowdepth	K	500	5000	gain_sq_wexpr	-1.39673			3	True	
+K562	lowdepth	K	500	5000	gain_sq_wexpr	0.24305			1	True	
+MCF7	lowdepth	K	500	5000	gain_sq_wexpr	-0.840223			2	True	
+across_tests	lowdepth	K	500	10000	gain_sq_all	7.84263	6.35409	9.33117	6	True	6
+Hct116	lowdepth	K	500	10000	gain_sq_all	6.59598			3	True	
+K562	lowdepth	K	500	10000	gain_sq_all	9.35061			1	True	
+MCF7	lowdepth	K	500	10000	gain_sq_all	8.95861			2	True	
+across_tests	lowdepth	K	500	10000	gain_sq_wexpr	-1.80864	-3.00704	-0.610247	6	True	1
+Hct116	lowdepth	K	500	10000	gain_sq_wexpr	-2.56221			3	True	
+K562	lowdepth	K	500	10000	gain_sq_wexpr	0.352897			1	True	
+MCF7	lowdepth	K	500	10000	gain_sq_wexpr	-1.75906			2	True	
+across_tests	lowdepth	K	500	30000	gain_sq_all	13.6012	9.11362	18.0887	6	True	6
+Hct116	lowdepth	K	500	30000	gain_sq_all	9.92108			3	True	
+K562	lowdepth	K	500	30000	gain_sq_all	18.2946			1	True	
+MCF7	lowdepth	K	500	30000	gain_sq_all	16.7746			2	True	
+across_tests	lowdepth	K	500	30000	gain_sq_wexpr	-6.10371	-8.23507	-3.97235	6	True	0
+Hct116	lowdepth	K	500	30000	gain_sq_wexpr	-7.16421			3	True	
+K562	lowdepth	K	500	30000	gain_sq_wexpr	-2.0669			1	True	
+MCF7	lowdepth	K	500	30000	gain_sq_wexpr	-6.53137			2	True	
+across_tests	lowdepth	K	500	100000	gain_sq_all	11.7814	2.20052	21.3622	6	False	6
+Hct116	lowdepth	K	500	100000	gain_sq_all	6.79869			3	False	
+K562	lowdepth	K	500	100000	gain_sq_all	16.9643			1	False	
+MCF7	lowdepth	K	500	100000	gain_sq_all	16.6639			2	False	
+across_tests	lowdepth	K	500	100000	gain_sq_wexpr	-18.4439	-19.5018	-17.3861	6	False	0
+Hct116	lowdepth	K	500	100000	gain_sq_wexpr	-17.7631			3	False	
+K562	lowdepth	K	500	100000	gain_sq_wexpr	-18.1515			1	False	
+MCF7	lowdepth	K	500	100000	gain_sq_wexpr	-19.6114			2	False	

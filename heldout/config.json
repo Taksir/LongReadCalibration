@@ -1,0 +1,26 @@
+{
+ "note": "Settings of the held-out test. Rules and pass criteria are in heldout/PROTOCOL.md. No setting changes after the first held-out file is opened.",
+ "kappa_short": 10,
+ "kappa_reference": 30,
+ "prior_a": 0.05,
+ "reference_floor": 0.001,
+ "panel_size": 500,
+ "budget": 5000,
+ "panel_sizes": [200, 500],
+ "budgets": [1000, 5000, 30000],
+ "replicates": 20,
+ "off_target_share": 0.5,
+ "bootstrap": 5000,
+ "seed": 20261224,
+ "curve_reads": [0, 1, 2, 4, 8, 16, 32, 64, 256],
+ "curve_draws": 4,
+ "estimator": {"maxit": 300, "tol": 1e-6},
+ "min_pacbio_cpm": 20,
+ "training": {"Hct116": 1, "MCF7": 3, "K562": 5},
+ "tests": [
+  {"line": "A549", "test_rep": 3, "design_illumina_rep": 3},
+  {"line": "HepG2", "test_rep": 4, "design_illumina_rep": 4},
+  {"line": "H9", "test_rep": 2, "design_illumina_rep": 2},
+  {"line": "HEYA8", "test_rep": 1, "design_illumina_rep": 1}
+ ]
+}

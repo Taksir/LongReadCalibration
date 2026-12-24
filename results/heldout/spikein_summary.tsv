@@ -1,0 +1,24 @@
+code	statement	genes	value	ci_lo	ci_hi	passed
+S1	Spearman, short-to-long distance and short-read error	23	0.6067	0.2538	0.8075	True
+info	short-read error minus pooled long-read error	23	0.0298	-0.00419	0.06651	
+info	short alone minus capped, 1 reads	23	6.355e-05	-0.006399	0.007136	
+info	full minus capped, 1 reads	23	5.481e-05	-0.006517	0.006906	
+info	long minus capped, 1 reads	23	0.2011	0.1473	0.2541	
+S2	short alone minus capped, 2 reads	23	0.002003	-0.007004	0.0128	False
+S3	full minus capped, 2 reads	23	0.001982	-0.007087	0.01222	False
+S3	long minus capped, 2 reads	23	0.09701	0.06625	0.128	True
+info	short alone minus capped, 4 reads	23	0.003286	-0.01005	0.01828	
+info	full minus capped, 4 reads	23	0.003264	-0.009636	0.01849	
+info	long minus capped, 4 reads	23	0.04483	0.02583	0.06411	
+S2	short alone minus capped, 8 reads	23	0.009054	-0.008969	0.02938	False
+S3	full minus capped, 8 reads	23	0.008977	-0.008441	0.02858	False
+S3	long minus capped, 8 reads	23	0.01484	-0.0002773	0.02971	False
+info	short alone minus capped, 16 reads	23	0.01534	-0.008216	0.04152	
+info	full minus capped, 16 reads	23	0.01518	-0.006939	0.04034	
+info	long minus capped, 16 reads	23	0.003033	-0.008327	0.01382	
+info	short alone minus capped, 32 reads	23	0.02082	-0.00586	0.04972	
+info	full minus capped, 32 reads	23	0.0205	-0.005131	0.04894	
+info	long minus capped, 32 reads	23	-0.0001516	-0.007377	0.006862	
+S4	K panel minus learned panel	23	0.006718	-0.003462	0.01845	False
+info	no panel minus learned panel	23	0.008155	-0.004566	0.02169	
+info	no long reads minus learned panel	23	0.007805	-0.003457	0.02105	

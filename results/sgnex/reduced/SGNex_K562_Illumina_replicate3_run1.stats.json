@@ -1,0 +1,21 @@
+{
+ "bam": "SGNex_K562_Illumina_replicate3_run1.bam",
+ "counts": {
+  "R1_in_kept_genes": 23930593,
+  "drop_window_past_3prime": 0,
+  "spike_R1": 6016,
+  "used": 23930593
+ },
+ "idx_reads_in_scanned_contigs": 166148682,
+ "kind": "short",
+ "n_class_rows": 479511,
+ "params": {
+  "L": 150,
+  "min_aln_frac": 0.5,
+  "min_len": 100,
+  "tau3": 50,
+  "tau5": 25
+ },
+ "sample": "SGNex_K562_Illumina_replicate3_run1",
+ "seconds": 114.7
+}

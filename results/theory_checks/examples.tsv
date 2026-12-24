@@ -1,0 +1,20 @@
+example	quantity	value
+combo	K	8.1928
+combo	rank_A	3
+three	K_regions	7.9223
+three	K_classes	7.6562
+alt5	full_frac=0.05,nS=1000	K=21.8372;VoI=1.406179e-05;IS=[0.121766];IL=[0.211931]
+alt3	full_frac=0.05,nS=1000	K=9.0236;VoI=1.574564e-05;IS=[0.355398];IL=[2.0]
+cassette	full_frac=0.05,nS=1000	K=9.4839;VoI=1.753784e-05;IS=[0.247126];IL=[1.079742]
+alt5	full_frac=0.1,nS=1000	K=21.8372;VoI=2.030599e-05;IS=[0.121766];IL=[0.30604]
+alt3	full_frac=0.1,nS=1000	K=9.0236;VoI=1.574564e-05;IS=[0.355398];IL=[2.0]
+cassette	full_frac=0.1,nS=1000	K=9.4839;VoI=1.832788e-05;IS=[0.247126];IL=[1.128382]
+alt5	full_frac=0.5,nS=1000	K=21.8372;VoI=7.025966e-05;IS=[0.121766];IL=[1.058911]
+alt3	full_frac=0.5,nS=1000	K=9.0236;VoI=1.574564e-05;IS=[0.355398];IL=[2.0]
+cassette	full_frac=0.5,nS=1000	K=9.4839;VoI=2.464825e-05;IS=[0.247126];IL=[1.517504]
+combo	VoI_nS_1e2_1e5	1.759282;1.758145;1.758133;1.758133
+panel_nonmonotone	G12_G012	1.666667;0.188280
+greedy_family	m=4	greedy 3.600 (first pick 0), panel without gene0 3.636
+greedy_family	m=8	greedy 5.199 (first pick 0), panel without gene0 7.273
+greedy_family	m=16	greedy 6.944 (first pick 0), panel without gene0 14.545
+greedy_family	m=32	greedy 8.476 (first pick 0), panel without gene0 29.091

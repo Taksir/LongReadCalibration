@@ -1,0 +1,13 @@
+comparison	threshold	n_genes	n_diverging	share_diverging	diverging_rank_deficient	diverging_full_rank_trunc_sensitive	diverging_other	diverging_vo_higher	diverging_k_higher
+gencode50: K vs structure-only VoI	0.1	35205	11950	0.33944	1825	870	9255	5812	6138
+gencode50: K vs structure-only VoI	0.25	35205	1819	0.051669	578	170	1071	1354	465
+ensembl91 expressed: K vs structure-only VoI	0.1	12498	6689	0.53521	29	239	6421	3100	3589
+ensembl91 expressed: K vs structure-only VoI	0.25	12498	2109	0.16875	16	101	1992	1172	937
+ensembl91 expressed: K vs expression-aware first-read VoI	0.1	12498	9511	0.761	38	264	9209	4610	4901
+ensembl91 expressed: K vs expression-aware first-read VoI	0.25	12498	6110	0.48888	18	178	5914	3013	3097
+ensembl91 expressed: K vs capture index (100 reads at median expression)	0.1	12498	9826	0.78621	35	260	9531	4788	5038
+ensembl91 expressed: K vs capture index (100 reads at median expression)	0.25	12498	6606	0.52856	20	164	6422	3261	3345
+ensembl91 expressed: structure-only VoI vs expression-aware first-read VoI (depth effect)	0.1	12498	9186	0.735	15	260	8911	4368	4818
+ensembl91 expressed: structure-only VoI vs expression-aware first-read VoI (depth effect)	0.25	12498	5784	0.46279	7	164	5613	2840	2944
+ensembl91 expressed: structure-only VoI vs capture index	0.1	12498	9615	0.76932	19	256	9340	4656	4959
+ensembl91 expressed: structure-only VoI vs capture index	0.25	12498	6246	0.49976	8	160	6078	3104	3142

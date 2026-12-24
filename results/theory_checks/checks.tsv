@@ -1,0 +1,35 @@
+statement	check	result	detail
+S1.1	column sums = 1 (combo)	PASS	A [1. 1. 1. 1.], B [1. 1. 1. 1.]
+S1.1	column sums = 1 (alt5)	PASS	A [1. 1.], B [1. 1.]
+S1.1	column sums = 1 (alt3)	PASS	A [1. 1.], B [1. 1.]
+S1.1	column sums = 1 (three)	PASS	A [1. 1. 1.], B [1. 1. 1.]
+S1.2	ker(A) is orthogonal to 1 (200 random rank-deficient A)	PASS	max |1^T v| = 6.11e-16
+S1.2	combinatorial gene is rank deficient	PASS	rank 3 of 4, K = 8.1928
+S1.3	I = G^T diag(p)^-1 G equals E[score score^T]	PASS	max diff 4.4e-16
+S1.4	theta/phi reparametrisation of Fisher information	PASS	Jacobian check True
+S1.4	Jacobian is identity when effective lengths are equal	PASS	
+S1.5	Fisher info invariant under splitting a class into proportional rows	PASS	K merged 2.5578, K split 2.7691
+S1.5	regions vs classes on a toy gene: K differs	PASS	K(regions, 10 rows) = 7.9223; K(classes, 5 rows) = 7.6562
+S2.1	Sherman-Morrison one-read decrement = direct	PASS	max rel err 4.6e-15
+S2.1	der/(1+q_max) <= one-read decrement <= derivative	PASS	200 random cases
+S2.2	R(n) nonincreasing and convex on a grid (200 random cases)	PASS	
+S2.3	Fisher-form risk <= E[observed-update risk] (n=10, exact enumeration, 50 cases)	PASS	min ratio 0.078
+S2.5	Dirichlet full-length case B(n) = B(0) a0/(a0+n)	PASS	n=0: MC 0.06420 exact 0.06420; n=5: MC 0.04127 exact 0.04127; n=20: MC 0.01992 exact 0.01992
+S2.7	a rank-one gain can grow after another rank-one update (counterexample found)	PASS	gain before 0.5973, after 0.7031
+S2.8	exploratory: E[observed-update risk] discretely convex in n (n<=6)	PASS	violations in 0 of 30 random cases (statement stays OPEN)
+S3.1	p_max^-1 G <= I_S <= p_min^-1 G (500 random A, phi)	PASS	
+S3.2	sigma_T(A) <= sigma_min(AU) <= min(c_A sigma_T(A), sigma_{T-1}(A))	PASS	max observed sigma_min(AU)/(c_A sigma_T) = 0.566
+S3.3	worst-direction variance between K^2 p_min/(c^2 smax^2 nS) and K^2 p_max/(smax^2 nS)	PASS	500 random cases
+S3.5	first-read value between L K^4/nS^2 and U K^4/nS^2	PASS	500 random cases
+S3.7	truncation family: higher K, lower value (alt5 vs alt3, full_frac 0.05, equal depth)	PASS	K 21.84 vs 9.02; VoI 1.406e-05 vs 1.575e-05
+S3.7	depth family: same K, VoI ratio = (n2/n1)^2	PASS	ratio 100.000000
+S3.4	rank-deficient gene: first-read value bounded below as nS grows	PASS	VoI at nS=1e2..1e5: ['1.7593', '1.7581', '1.7581', '1.7581']; floor v^T I_L v = 1.7581; K = 8.193
+S4.1	water-filling closed form is optimal (50 random scalar instances)	PASS	
+S4.2	greedy marginal allocation optimal, unit costs (100 brute-force cases)	PASS	
+S4.3	panel optimum equals max over capacities of knapsack values (100 brute-force cases)	PASS	
+S4.4	non-monotone: adding a high-expression, low-value gene lowers the gain	PASS	G({1,2})=1.6667 > G({0,1,2})=0.1883
+S4.4	not submodular: marginal gain larger for the larger panel (instance found)	PASS	w=[0.533, 9.152, 7.013] v=[0.822, 1.665, 0.884] a=[0.875, 2.697, 0.884] b=[0.359, 1.503, 1.311] B=13.609: 0.4185 < 0.7715
+S4.4	not supermodular (instance found)	PASS	
+S4.6	grid of capacities + exact knapsack >= OPT/(1+delta); ratio rule >= OPT/(2(1+delta))	PASS	delta=0.05; worst ratios 0.9992 and 0.9992
+S4.7	optimal panel is not a threshold set on h_g(mu*)/w_g in some instance	PASS	opt panel (0, 1, 2, 3), ratios [0.0351, 0.0485, 0.203, 0.3701, 0.0351]
+S4.8	forward greedy ratio shrinks as m grows	PASS	m=4: greedy 3.600 (first pick 0), panel without gene0 3.636; m=8: greedy 5.199 (first pick 0), panel without gene0 7.273; m=16: greedy 6.944 (first pick 0), panel without gene0 14.545; m=32: greedy 8.476 (first pick 0), panel without gene0 29.091

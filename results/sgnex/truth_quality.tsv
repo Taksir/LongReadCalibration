@@ -1,0 +1,256 @@
+test	line	test_rep	stratum	comparison	mean_sq	genes
+0	Hct116	3	all	short_vs_truth	0.2374827577426903	4724
+0	Hct116	3	all	test_all_reads_vs_truth	0.006047641634110968	4724
+0	Hct116	3	all	short_vs_test_all_reads	0.23850032662991474	4724
+0	Hct116	3	all	truth_half_vs_half	0.009382264953007539	4724
+0	Hct116	3	T=2	short_vs_truth	0.11308743925949902	254
+0	Hct116	3	T=2	test_all_reads_vs_truth	0.002096825215145777	254
+0	Hct116	3	T=2	short_vs_test_all_reads	0.11774117923713025	254
+0	Hct116	3	T=2	truth_half_vs_half	0.002879556320002935	254
+0	Hct116	3	T=3-4	short_vs_truth	0.18093029845730782	606
+0	Hct116	3	T=3-4	test_all_reads_vs_truth	0.002506111480853868	606
+0	Hct116	3	T=3-4	short_vs_test_all_reads	0.1806587400207776	606
+0	Hct116	3	T=3-4	truth_half_vs_half	0.0059931349016369055	606
+0	Hct116	3	T>=5	short_vs_truth	0.25452913487045226	3864
+0	Hct116	3	T>=5	test_all_reads_vs_truth	0.006862774823368464	3864
+0	Hct116	3	T>=5	short_vs_test_all_reads	0.2555098568894656	3864
+0	Hct116	3	T>=5	truth_half_vs_half	0.010341245492322697	3864
+0	Hct116	3	short reads: lowest third	short_vs_truth	0.22265835346255702	1574
+0	Hct116	3	short reads: lowest third	test_all_reads_vs_truth	0.00662928153602092	1574
+0	Hct116	3	short reads: lowest third	short_vs_test_all_reads	0.22306205511396893	1574
+0	Hct116	3	short reads: lowest third	truth_half_vs_half	0.009446191919407352	1574
+0	Hct116	3	short reads: middle third	short_vs_truth	0.2264598506020202	1574
+0	Hct116	3	short reads: middle third	test_all_reads_vs_truth	0.007044857079890658	1574
+0	Hct116	3	short reads: middle third	short_vs_test_all_reads	0.22810724242811806	1574
+0	Hct116	3	short reads: middle third	truth_half_vs_half	0.010555861896017519	1574
+0	Hct116	3	short reads: highest third	short_vs_truth	0.2632972680068683	1576
+0	Hct116	3	short reads: highest third	test_all_reads_vs_truth	0.004470789909959003	1576
+0	Hct116	3	short reads: highest third	short_vs_test_all_reads	0.26429890143938606	1576
+0	Hct116	3	short reads: highest third	truth_half_vs_half	0.008146311505411718	1576
+0	Hct116	3	truth reads<300	short_vs_truth	0.23323593379110652	2416
+0	Hct116	3	truth reads<300	test_all_reads_vs_truth	0.009924338757318425	2416
+0	Hct116	3	truth reads<300	short_vs_test_all_reads	0.23412633748292297	2416
+0	Hct116	3	truth reads<300	truth_half_vs_half	0.01569948709012543	2416
+0	Hct116	3	truth reads 300-999	short_vs_truth	0.2243599817261588	1528
+0	Hct116	3	truth reads 300-999	test_all_reads_vs_truth	0.002587625310542149	1528
+0	Hct116	3	truth reads 300-999	short_vs_test_all_reads	0.22501574231964222	1528
+0	Hct116	3	truth reads 300-999	truth_half_vs_half	0.003585033312395798	1528
+0	Hct116	3	truth reads>=1000	short_vs_truth	0.2763442044353654	780
+0	Hct116	3	truth reads>=1000	test_all_reads_vs_truth	0.0008179040607057669	780
+0	Hct116	3	truth reads>=1000	short_vs_test_all_reads	0.2784644325340541	780
+0	Hct116	3	truth reads>=1000	truth_half_vs_half	0.0011717024704151254	780
+0	Hct116	3	sequin genes	short_vs_known	0.06616367895536807	22
+0	Hct116	3	sequin genes	pooled_long_truth_vs_known	0.05381048730951528	22
+0	Hct116	3	sequin genes	test_all_reads_vs_known	0.04022359797940598	22
+1	Hct116	4	all	short_vs_truth	0.24086429690554576	4732
+1	Hct116	4	all	test_all_reads_vs_truth	0.007202229761453155	4732
+1	Hct116	4	all	short_vs_test_all_reads	0.2418567952706524	4732
+1	Hct116	4	all	truth_half_vs_half	0.008627108395919523	4732
+1	Hct116	4	T=2	short_vs_truth	0.12105720284411157	248
+1	Hct116	4	T=2	test_all_reads_vs_truth	0.0016128339612479796	248
+1	Hct116	4	T=2	short_vs_test_all_reads	0.11954659216381437	248
+1	Hct116	4	T=2	truth_half_vs_half	0.0029652514411921543	248
+1	Hct116	4	T=3-4	short_vs_truth	0.18438599527678257	612
+1	Hct116	4	T=3-4	test_all_reads_vs_truth	0.0033842883846842875	612
+1	Hct116	4	T=3-4	short_vs_test_all_reads	0.18547655920778316	612
+1	Hct116	4	T=3-4	truth_half_vs_half	0.005229274022800133	612
+1	Hct116	4	T>=5	short_vs_truth	0.2574647307702252	3872
+1	Hct116	4	T>=5	test_all_reads_vs_truth	0.008163683862959722	3872
+1	Hct116	4	T>=5	short_vs_test_all_reads	0.2586020522027216	3872
+1	Hct116	4	T>=5	truth_half_vs_half	0.00952680239414304	3872
+1	Hct116	4	short reads: lowest third	short_vs_truth	0.22841088413548905	1577
+1	Hct116	4	short reads: lowest third	test_all_reads_vs_truth	0.007952812250513936	1577
+1	Hct116	4	short reads: lowest third	short_vs_test_all_reads	0.22913040812944327	1577
+1	Hct116	4	short reads: lowest third	truth_half_vs_half	0.009155224618996056	1577
+1	Hct116	4	short reads: middle third	short_vs_truth	0.22675269865648234	1575
+1	Hct116	4	short reads: middle third	test_all_reads_vs_truth	0.0075850520965406254	1575
+1	Hct116	4	short reads: middle third	short_vs_test_all_reads	0.22864537802594342	1575
+1	Hct116	4	short reads: middle third	truth_half_vs_half	0.010190636607743941	1575
+1	Hct116	4	short reads: highest third	short_vs_truth	0.26736100524773204	1580
+1	Hct116	4	short reads: highest third	test_all_reads_vs_truth	0.006071461557015421	1580
+1	Hct116	4	short reads: highest third	short_vs_test_all_reads	0.2677286273479331	1580
+1	Hct116	4	short reads: highest third	truth_half_vs_half	0.006541414587428915	1580
+1	Hct116	4	truth reads<300	short_vs_truth	0.23468338368556904	2450
+1	Hct116	4	truth reads<300	test_all_reads_vs_truth	0.011877027148882925	2450
+1	Hct116	4	truth reads<300	short_vs_test_all_reads	0.23779085786095158	2450
+1	Hct116	4	truth reads<300	truth_half_vs_half	0.014311380213983883	2450
+1	Hct116	4	truth reads 300-999	short_vs_truth	0.23266342291927045	1523
+1	Hct116	4	truth reads 300-999	test_all_reads_vs_truth	0.002783496202838182	1523
+1	Hct116	4	truth reads 300-999	short_vs_test_all_reads	0.2316596824950702	1523
+1	Hct116	4	truth reads 300-999	truth_half_vs_half	0.0033334761681318606	1523
+1	Hct116	4	truth reads>=1000	short_vs_truth	0.27727163349321404	759
+1	Hct116	4	truth reads>=1000	test_all_reads_vs_truth	0.000978880104757063	759
+1	Hct116	4	truth reads>=1000	short_vs_test_all_reads	0.2754427628740499	759
+1	Hct116	4	truth reads>=1000	truth_half_vs_half	0.0009008052716282532	759
+1	Hct116	4	sequin genes	short_vs_known	0.06664475537933494	22
+1	Hct116	4	sequin genes	pooled_long_truth_vs_known	0.04334942895916852	22
+1	Hct116	4	sequin genes	test_all_reads_vs_known	0.059304367264445705	22
+2	Hct116	5	all	short_vs_truth	0.23921223195898322	4788
+2	Hct116	5	all	test_all_reads_vs_truth	0.006952198349915662	4788
+2	Hct116	5	all	short_vs_test_all_reads	0.23993096965466298	4788
+2	Hct116	5	all	truth_half_vs_half	0.00855640206765199	4788
+2	Hct116	5	T=2	short_vs_truth	0.12609201222576225	257
+2	Hct116	5	T=2	test_all_reads_vs_truth	0.0024856567339580403	257
+2	Hct116	5	T=2	short_vs_test_all_reads	0.12148289739329411	257
+2	Hct116	5	T=2	truth_half_vs_half	0.0026815849175444457	257
+2	Hct116	5	T=3-4	short_vs_truth	0.17947837659932872	618
+2	Hct116	5	T=3-4	test_all_reads_vs_truth	0.004939192037462591	618
+2	Hct116	5	T=3-4	short_vs_test_all_reads	0.18213476146100657	618
+2	Hct116	5	T=3-4	truth_half_vs_half	0.0030196513781787196	618
+2	Hct116	5	T>=5	short_vs_truth	0.2560758708763623	3913
+2	Hct116	5	T>=5	test_all_reads_vs_truth	0.007563478466551773	3913
+2	Hct116	5	T>=5	short_vs_test_all_reads	0.2568385114984788	3913
+2	Hct116	5	T>=5	truth_half_vs_half	0.009816698498439651	3913
+2	Hct116	5	short reads: lowest third	short_vs_truth	0.2229431404894249	1593
+2	Hct116	5	short reads: lowest third	test_all_reads_vs_truth	0.007525362078467617	1593
+2	Hct116	5	short reads: lowest third	short_vs_test_all_reads	0.22461910664445855	1593
+2	Hct116	5	short reads: lowest third	truth_half_vs_half	0.009895050445059068	1593
+2	Hct116	5	short reads: middle third	short_vs_truth	0.22750681945035162	1599
+2	Hct116	5	short reads: middle third	test_all_reads_vs_truth	0.007772995053965665	1599
+2	Hct116	5	short reads: middle third	short_vs_test_all_reads	0.2281648026375484	1599
+2	Hct116	5	short reads: middle third	truth_half_vs_half	0.009087097063970699	1599
+2	Hct116	5	short reads: highest third	short_vs_truth	0.2671781575932617	1596
+2	Hct116	5	short reads: highest third	test_all_reads_vs_truth	0.0055577724417958515	1596
+2	Hct116	5	short reads: highest third	short_vs_test_all_reads	0.2670023348398898	1596
+2	Hct116	5	short reads: highest third	truth_half_vs_half	0.006688577403289149	1596
+2	Hct116	5	truth reads<300	short_vs_truth	0.23474983106472935	2448
+2	Hct116	5	truth reads<300	test_all_reads_vs_truth	0.011651028510092103	2448
+2	Hct116	5	truth reads<300	short_vs_test_all_reads	0.23554052397736833	2448
+2	Hct116	5	truth reads<300	truth_half_vs_half	0.013977676566564722	2448
+2	Hct116	5	truth reads 300-999	short_vs_truth	0.22702661351189404	1534
+2	Hct116	5	truth reads 300-999	test_all_reads_vs_truth	0.0027183936996810557	1534
+2	Hct116	5	truth reads 300-999	short_vs_test_all_reads	0.2278952440466664	1534
+2	Hct116	5	truth reads 300-999	truth_half_vs_half	0.003701142239107193	1534
+2	Hct116	5	truth reads>=1000	short_vs_truth	0.2759575124639067	806
+2	Hct116	5	truth reads>=1000	test_all_reads_vs_truth	0.0007386997163523313	806
+2	Hct116	5	truth reads>=1000	short_vs_test_all_reads	0.2761724263552635	806
+2	Hct116	5	truth reads>=1000	truth_half_vs_half	0.001331449962998578	806
+2	Hct116	5	sequin genes	short_vs_known	0.07516553036082448	23
+2	Hct116	5	sequin genes	pooled_long_truth_vs_known	0.04583921234238768	23
+2	Hct116	5	sequin genes	test_all_reads_vs_known	0.047845948149729096	23
+3	MCF7	3	all	short_vs_truth	0.3048427107852249	2526
+3	MCF7	3	all	test_all_reads_vs_truth	0.06557438766445936	2526
+3	MCF7	3	all	short_vs_test_all_reads	0.2810882123187099	2526
+3	MCF7	3	all	truth_half_vs_half	0.02477115876563095	2504
+3	MCF7	3	T=2	short_vs_truth	0.11267245833528561	146
+3	MCF7	3	T=2	test_all_reads_vs_truth	0.025604466338660377	146
+3	MCF7	3	T=2	short_vs_test_all_reads	0.11343216785051163	146
+3	MCF7	3	T=2	truth_half_vs_half	0.00839423944318873	125
+3	MCF7	3	T=3-4	short_vs_truth	0.19944307389327665	311
+3	MCF7	3	T=3-4	test_all_reads_vs_truth	0.0331987550952054	311
+3	MCF7	3	T=3-4	short_vs_test_all_reads	0.18803047251063615	311
+3	MCF7	3	T=3-4	truth_half_vs_half	0.01100961047106901	310
+3	MCF7	3	T>=5	short_vs_truth	0.3342463569578141	2069
+3	MCF7	3	T>=5	test_all_reads_vs_truth	0.07326140083149882	2069
+3	MCF7	3	T>=5	short_vs_test_all_reads	0.3069068394683802	2069
+3	MCF7	3	T>=5	truth_half_vs_half	0.02782248543871915	2069
+3	MCF7	3	short reads: lowest third	short_vs_truth	0.28833612067756337	842
+3	MCF7	3	short reads: lowest third	test_all_reads_vs_truth	0.05144534718829218	842
+3	MCF7	3	short reads: lowest third	short_vs_test_all_reads	0.27098290732460456	842
+3	MCF7	3	short reads: lowest third	truth_half_vs_half	0.027713762819366716	842
+3	MCF7	3	short reads: middle third	short_vs_truth	0.29580308375766373	842
+3	MCF7	3	short reads: middle third	test_all_reads_vs_truth	0.07904010446850852	842
+3	MCF7	3	short reads: middle third	short_vs_test_all_reads	0.2654167645491954	842
+3	MCF7	3	short reads: middle third	truth_half_vs_half	0.022018648252439252	841
+3	MCF7	3	short reads: highest third	short_vs_truth	0.3303889279204478	842
+3	MCF7	3	short reads: highest third	test_all_reads_vs_truth	0.06623771133657737	842
+3	MCF7	3	short reads: highest third	short_vs_test_all_reads	0.30686496508232963	842
+3	MCF7	3	short reads: highest third	truth_half_vs_half	0.02457285027397285	821
+3	MCF7	3	truth reads<300	short_vs_truth	0.295029384742079	1681
+3	MCF7	3	truth reads<300	test_all_reads_vs_truth	0.08019312298196817	1681
+3	MCF7	3	truth reads<300	short_vs_test_all_reads	0.2703108314923577	1681
+3	MCF7	3	truth reads<300	truth_half_vs_half	0.03167051667083884	1677
+3	MCF7	3	truth reads 300-999	short_vs_truth	0.3047974220637406	638
+3	MCF7	3	truth reads 300-999	test_all_reads_vs_truth	0.04160082424317743	638
+3	MCF7	3	truth reads 300-999	short_vs_test_all_reads	0.287159059298609	638
+3	MCF7	3	truth reads 300-999	truth_half_vs_half	0.012729057161615154	634
+3	MCF7	3	truth reads>=1000	short_vs_truth	0.38467408896317307	207
+3	MCF7	3	truth reads>=1000	test_all_reads_vs_truth	0.02074849101733641	207
+3	MCF7	3	truth reads>=1000	short_vs_test_all_reads	0.34989776205746526	207
+3	MCF7	3	truth reads>=1000	truth_half_vs_half	0.004379807521653637	193
+3	MCF7	3	sequin genes	short_vs_known	0.07088653145973062	19
+3	MCF7	3	sequin genes	pooled_long_truth_vs_known	0.034106124508269386	19
+3	MCF7	3	sequin genes	test_all_reads_vs_known	0.04167736849897069	19
+4	MCF7	4	all	short_vs_truth	0.2741886561501918	1468
+4	MCF7	4	all	test_all_reads_vs_truth	0.017352680866779838	1468
+4	MCF7	4	all	short_vs_test_all_reads	0.2717568122981833	1468
+4	MCF7	4	all	truth_half_vs_half	0.06590134679501937	1450
+4	MCF7	4	T=2	short_vs_truth	0.12644803789400214	87
+4	MCF7	4	T=2	test_all_reads_vs_truth	0.004540563215515377	87
+4	MCF7	4	T=2	short_vs_test_all_reads	0.13119092657635695	87
+4	MCF7	4	T=2	truth_half_vs_half	0.039156088494038545	70
+4	MCF7	4	T=3-4	short_vs_truth	0.18089309764067596	172
+4	MCF7	4	T=3-4	test_all_reads_vs_truth	0.005868284849735538	172
+4	MCF7	4	T=3-4	short_vs_test_all_reads	0.17802761196399705	172
+4	MCF7	4	T=3-4	truth_half_vs_half	0.03346775161448047	171
+4	MCF7	4	T>=5	short_vs_truth	0.29809293228908773	1209
+4	MCF7	4	T>=5	test_all_reads_vs_truth	0.019908487608377545	1209
+4	MCF7	4	T>=5	short_vs_test_all_reads	0.2952064851809616	1209
+4	MCF7	4	T>=5	truth_half_vs_half	0.07203725486527644	1209
+4	MCF7	4	short reads: lowest third	short_vs_truth	0.2645484201294498	489
+4	MCF7	4	short reads: lowest third	test_all_reads_vs_truth	0.009735077540260765	489
+4	MCF7	4	short reads: lowest third	short_vs_test_all_reads	0.2697451676306551	489
+4	MCF7	4	short reads: lowest third	truth_half_vs_half	0.03159168005118707	489
+4	MCF7	4	short reads: middle third	short_vs_truth	0.2504383746214682	489
+4	MCF7	4	short reads: middle third	test_all_reads_vs_truth	0.017958295405527895	489
+4	MCF7	4	short reads: middle third	short_vs_test_all_reads	0.24404480325717443	489
+4	MCF7	4	short reads: middle third	truth_half_vs_half	0.07798439807198443	487
+4	MCF7	4	short reads: highest third	short_vs_truth	0.30751102978629125	490
+4	MCF7	4	short reads: highest third	test_all_reads_vs_truth	0.02435035947335133	490
+4	MCF7	4	short reads: highest third	short_vs_test_all_reads	0.30141980548894787	490
+4	MCF7	4	short reads: highest third	truth_half_vs_half	0.08888231950778731	474
+4	MCF7	4	truth reads<300	short_vs_truth	0.26344646807150823	1027
+4	MCF7	4	truth reads<300	test_all_reads_vs_truth	0.021691717796341818	1027
+4	MCF7	4	truth reads<300	short_vs_test_all_reads	0.256060307890103	1027
+4	MCF7	4	truth reads<300	truth_half_vs_half	0.07991766990836302	1023
+4	MCF7	4	truth reads 300-999	short_vs_truth	0.2733253354154356	305
+4	MCF7	4	truth reads 300-999	test_all_reads_vs_truth	0.007573774656039883	305
+4	MCF7	4	truth reads 300-999	short_vs_test_all_reads	0.2783166628767015	305
+4	MCF7	4	truth reads 300-999	truth_half_vs_half	0.035163221925997946	299
+4	MCF7	4	truth reads>=1000	short_vs_truth	0.3572440971862849	136
+4	MCF7	4	truth reads>=1000	test_all_reads_vs_truth	0.00651720636395291	136
+4	MCF7	4	truth reads>=1000	short_vs_test_all_reads	0.37557707406767177	136
+4	MCF7	4	truth reads>=1000	truth_half_vs_half	0.02568260297382289	128
+4	MCF7	4	sequin genes	short_vs_known	0.07295048667514785	15
+4	MCF7	4	sequin genes	pooled_long_truth_vs_known	0.045978220337422944	15
+4	MCF7	4	sequin genes	test_all_reads_vs_known	0.04210395934096603	15
+5	K562	4	all	short_vs_truth	0.2564358782795517	1573
+5	K562	4	all	test_all_reads_vs_truth	0.015366325822984047	1573
+5	K562	4	all	short_vs_test_all_reads	0.260220328976031	1573
+5	K562	4	all	truth_half_vs_half	0.02976745659631683	1573
+5	K562	4	T=2	short_vs_truth	0.1323225379326355	74
+5	K562	4	T=2	test_all_reads_vs_truth	0.007017085979011242	74
+5	K562	4	T=2	short_vs_test_all_reads	0.1382808213656495	74
+5	K562	4	T=2	truth_half_vs_half	0.029091417248121587	74
+5	K562	4	T=3-4	short_vs_truth	0.17525743054244705	189
+5	K562	4	T=3-4	test_all_reads_vs_truth	0.007075459930263007	189
+5	K562	4	T=3-4	short_vs_test_all_reads	0.16628230582435993	189
+5	K562	4	T=3-4	truth_half_vs_half	0.015833497829982623	189
+5	K562	4	T>=5	short_vs_truth	0.27515886591923455	1310
+5	K562	4	T>=5	test_all_reads_vs_truth	0.017034125366631573	1310
+5	K562	4	T>=5	short_vs_test_all_reads	0.28066140526521727	1310
+5	K562	4	T>=5	truth_half_vs_half	0.031815964320441724	1310
+5	K562	4	short reads: lowest third	short_vs_truth	0.2632765772140574	524
+5	K562	4	short reads: lowest third	test_all_reads_vs_truth	0.014920312227886435	524
+5	K562	4	short reads: lowest third	short_vs_test_all_reads	0.266915774806302	524
+5	K562	4	short reads: lowest third	truth_half_vs_half	0.028215882672678102	524
+5	K562	4	short reads: middle third	short_vs_truth	0.22015075225692934	524
+5	K562	4	short reads: middle third	test_all_reads_vs_truth	0.015412259477906807	524
+5	K562	4	short reads: middle third	short_vs_test_all_reads	0.22322131077745136	524
+5	K562	4	short reads: middle third	truth_half_vs_half	0.03038417139634052	524
+5	K562	4	short reads: highest third	short_vs_truth	0.28582422074464325	525
+5	K562	4	short reads: highest third	test_all_reads_vs_truth	0.015765643706129994	525
+5	K562	4	short reads: highest third	short_vs_test_all_reads	0.29046618025411425	525
+5	K562	4	short reads: highest third	truth_half_vs_half	0.030700535035886885	525
+5	K562	4	truth reads<300	short_vs_truth	0.23792560532955292	1125
+5	K562	4	truth reads<300	test_all_reads_vs_truth	0.01863389165093716	1125
+5	K562	4	truth reads<300	short_vs_test_all_reads	0.24189812564428737	1125
+5	K562	4	truth reads<300	truth_half_vs_half	0.03649573262835827	1125
+5	K562	4	truth reads 300-999	short_vs_truth	0.2862062890320964	339
+5	K562	4	truth reads 300-999	test_all_reads_vs_truth	0.00837830023496688	339
+5	K562	4	truth reads 300-999	short_vs_test_all_reads	0.2879538787872324	339
+5	K562	4	truth reads 300-999	truth_half_vs_half	0.015683945878466277	339
+5	K562	4	truth reads>=1000	short_vs_truth	0.35489356473492684	109
+5	K562	4	truth reads>=1000	test_all_reads_vs_truth	0.0033748498403286748	109
+5	K562	4	truth reads>=1000	short_vs_test_all_reads	0.36307175431744704	109
+5	K562	4	truth reads>=1000	truth_half_vs_half	0.004125251067002344	109

@@ -1,0 +1,9 @@
+{
+ "note": "Settings of the analysis of isoform features and predicted proteins. Rules are in heldout/BIOLOGY.md. No setting changes after the first value is seen.",
+ "min_share": 0.1,
+ "clear_usage": 0.5,
+ "consistent_share": 0.8,
+ "consistent_cells": 0.5,
+ "permutations": 1000,
+ "top_genes": 0.1
+}

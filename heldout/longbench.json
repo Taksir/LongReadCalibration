@@ -1,0 +1,16 @@
+{
+ "note": "Settings of the outside test on LongBench. Rules and pass criteria are in heldout/LONGBENCH.md. No setting changes after the first count matrix is opened.",
+ "lines": ["H1975", "H2228", "HCC827", "H211", "H526", "H146", "H69", "SHP77"],
+ "min_short_reads": 100,
+ "min_long_reads": 100,
+ "min_genes": 1000,
+ "kappa_short": 10,
+ "reference_floor": 0.001,
+ "panel_size": 500,
+ "budget": 5000,
+ "budgets": [1000, 5000, 30000],
+ "replicates": 20,
+ "bootstrap": 5000,
+ "bootstrap_rank": 1000,
+ "seed": 20261224
+}

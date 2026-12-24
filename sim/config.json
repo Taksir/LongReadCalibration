@@ -1,0 +1,386 @@
+{
+ "version": 2,
+ "note": "Pre-registered simulation settings. Fixed before any policy comparison was run. Changes after the first main run need a new version and a note in results/sim/summary.md.",
+ "short_read_length": 150,
+ "truth": {
+  "annotation": "Ensembl 91 (SG-NEx)",
+  "runs": {
+   "rep3": "GIS_K562_Illumina_Rep3-Run1",
+   "rep4": "GIS_K562_Illumina_Rep4-Run1",
+   "rep5": "GIS_k562_Illumina_Rep5-Run1"
+  },
+  "truth_run": "rep3",
+  "design_alt_run": "rep4",
+  "plug_in_note": "Usage and gene expression of K562 Illumina Rep3 are a plug-in truth for simulation only."
+ },
+ "universe": {
+  "seed": 20261210,
+  "isoform_bins": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   1000
+  ],
+  "per_cell": 50,
+  "note": "Cells: isoform count bin x K tercile x expression tercile (45 cells), up to per_cell genes each; plus all genes with a rank-deficient short-read matrix (our matrix) or an infinite regular condition number in the miniQuant code."
+ },
+ "long_reads": {
+  "full_length_share": 0.3,
+  "design_full_length_share": 0.3,
+  "min_len": 100
+ },
+ "capture": {
+  "efficiency": "constant 1",
+  "on_target_fraction": 0.8
+ },
+ "prior_a": 0.05,
+ "budgets_per_gene": [
+  10,
+  50,
+  250
+ ],
+ "panel_sizes": [
+  50,
+  200,
+  500
+ ],
+ "replicates": 40,
+ "seeds": {
+  "short_reads": 11,
+  "long_reads": 12,
+  "policy": 13,
+  "allocation": 14
+ },
+ "design": {
+  "source": "observed",
+  "pilot_fraction": 1.0,
+  "note": "observed = short reads of the same replicate; rep4 or rep5 = expression of another Illumina run"
+ },
+ "policies": [
+  "none",
+  "uniform",
+  "K",
+  "K_expr50",
+  "K_expr25",
+  "K_expr75",
+  "expr",
+  "invvar",
+  "voi_first",
+  "voi_capacity",
+  "voi_capacity_mc",
+  "oracle",
+  "oracle_mc",
+  "oracle_free",
+  "lowdepth",
+  "invvar_gridsize"
+ ],
+ "K_expr_quantiles": {
+  "main": 0.5,
+  "other": [
+   0.25,
+   0.75
+  ]
+ },
+ "voi_capacity": {
+  "delta": 0.05,
+  "polish": true
+ },
+ "voi_capacity_mc": {
+  "draws": 10,
+  "grid": [
+   10,
+   100,
+   1000
+  ],
+  "note": "plug-in preposterior estimate of the squared-error gain by simulation from the design usage, no Fisher form"
+ },
+ "estimator": {
+  "tol": 1e-09,
+  "maxit": 3000
+ },
+ "errors": [
+  "sq_usage",
+  "wre_abundance"
+ ],
+ "oracle_mc": {
+  "draws": 30,
+  "grid": [
+   10,
+   100,
+   1000
+  ],
+  "note": "same simulation as voi_capacity_mc but from the true usage and depth, computed once"
+ },
+ "variants": {
+  "cap_unknown": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "capture": {
+    "sigma_log": 0.7,
+    "design_knows": false
+   }
+  },
+  "cap_known": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "capture": {
+    "sigma_log": 0.7,
+    "design_knows": true
+   }
+  },
+  "ot50": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "capture": {
+    "on_target_fraction": 0.5
+   }
+  },
+  "ot100": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "capture": {
+    "on_target_fraction": 1.0
+   }
+  },
+  "ff05_aligned": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "long_reads": {
+    "full_length_share": 0.05,
+    "design_full_length_share": 0.05
+   }
+  },
+  "ff70_aligned": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "long_reads": {
+    "full_length_share": 0.7,
+    "design_full_length_share": 0.7
+   }
+  },
+  "ff05_mis": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "long_reads": {
+    "full_length_share": 0.05,
+    "design_full_length_share": 0.3
+   }
+  },
+  "ff70_mis": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "long_reads": {
+    "full_length_share": 0.7,
+    "design_full_length_share": 0.3
+   }
+  },
+  "prior_lo": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "prior_a": 0.005
+  },
+  "prior_hi": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free"
+   ],
+   "prior_a": 0.5
+  },
+  "pilot10": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free",
+    "lowdepth",
+    "invvar_gridsize"
+   ],
+   "design": {
+    "source": "observed",
+    "pilot_fraction": 0.1
+   }
+  },
+  "design_rep4": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free",
+    "lowdepth",
+    "invvar_gridsize"
+   ],
+   "design": {
+    "source": "rep4",
+    "pilot_fraction": 1.0
+   }
+  },
+  "design_indep": {
+   "replicates": 16,
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "expr",
+    "invvar",
+    "voi_first",
+    "voi_capacity",
+    "oracle",
+    "oracle_free",
+    "lowdepth",
+    "invvar_gridsize"
+   ],
+   "design": {
+    "source": "independent",
+    "note": "design from a second, independent draw of the short reads (same depth law, fresh seed). The evaluated short reads are not seen by the design. Added 2026-12-10, before the run."
+   }
+  }
+ },
+ "model_check": {
+  "replicates": 100,
+  "n_grid": [
+   10,
+   100,
+   1000
+  ],
+  "seed": 31
+ },
+ "readlevel_check": {
+  "genes": 40,
+  "reads_per_gene": 200000,
+  "seed": 41,
+  "note": "reads generated from transcript coordinates; classes found by an independent routine; compared with the class matrices"
+ },
+ "analysis": {
+  "ci": "paired differences across replicates, mean and 95% t interval; bootstrap over replicates as a check",
+  "primary_policies_for_key_number": [
+   "voi_capacity",
+   "K_expr50"
+  ]
+ },
+ "note_v2": "2026-12-11: two policies appended at the end of the lists of the main run and of the variants design_rep4, design_indep and pilot10 (lowdepth = fewest short reads at design time; invvar_gridsize = largest variance with as many genes as the capacity-grid panel holds). Appending keeps the seeds of every earlier policy. The pilot10 design no longer starts its fit from the fit to all reads, and an empty pilot gives flat usage and depth 0. Runs of the added policies use run_sim.py --only."
+}

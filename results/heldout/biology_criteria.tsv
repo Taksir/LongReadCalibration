@@ -1,0 +1,10 @@
+code	statement	passed	cells	result
+B1	different predicted products in more than a tenth of protein-coding genes	44	44	pass
+B2	more than between two long-read libraries of the sample	35	36	fail
+B3	calibration lowers the share	43	44	fail
+B4	length: longer isoforms in long reads	44	44	pass
+B4	coding: more usage in long reads	44	44	pass
+B4	retained_intron: less usage in long reads	44	44	pass
+B4	nmd: less usage in long reads	41	44	fail
+B4	lacks_5prime: less usage in long reads	42	44	fail
+B4	lacks_3prime: less usage in long reads	44	44	pass

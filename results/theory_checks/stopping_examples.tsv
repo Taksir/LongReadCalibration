@@ -1,0 +1,25 @@
+statement	quantity	value
+S5.3	price of capture, 10 equal genes, weights spread 1x	1.0000
+S5.3	price of capture, 10 equal genes, weights spread 10x	1.2924
+S5.3	price of capture, 10 equal genes, weights spread 100x	2.4818
+S5.6	max sd/theta = 0.2 gives q = 0.04, Delta_1/Delta >= 1/1.04	0.9615
+S5.7	one-read Bayes value at alpha (10,1)	0.00114784
+S5.7	one-read Bayes value at alpha (10,2)	0.00164366
+S5.7	alpha (1, 1), lambda c 0.001, horizon 120: optimal / one-step / best fixed n	0.0338067 / 0.0338067 / 0.0345185
+S5.7	alpha (10, 1), lambda c 0.001, horizon 120: optimal / one-step / best fixed n	0.013488 / 0.013488 / 0.0136263
+S5.7	alpha (10, 1), lambda c 0.0001, horizon 300: optimal / one-step / best fixed n	0.00633469 / 0.00633634 / 0.006685
+S5.7	alpha (1, 1), lambda c 0.0001, horizon 300: optimal / one-step / best fixed n	0.0110096 / 0.0110102 / 0.0113471
+S5.7	alpha (3, 2, 4), lambda c 0.001, horizon 60: optimal / one-step / best fixed n	0.0390322 / 0.0390322 / 0.0390741
+S5.7	alpha (20, 1, 1), lambda c 0.0001, horizon 80: optimal / one-step / best fixed n	0.00571923 / 0.00571966 / 0.00585138
+S5.7	alpha (1, 1, 1), lambda c 0.0001, horizon 80: optimal / one-step / best fixed n	0.0137137 / 0.0137138 / 0.0138423
+S5.7	working-model instance: B	[[0.458121,0.000933,0.702502,0.141517], [0.50277 ,0.383824,0.150269,0.315831], [0.      ,0.10793 ,0.147229,0.275585], [0.039109,0.252517,0.      ,0.218122], [0.      ,0.254796,0.      ,0.048946]]
+S5.7	working-model instance: theta	[0.647298,0.095466,0.171858,0.085378]
+S5.7	working-model instance: J	[[ 2.231611, 0.189878, 0.786797], [ 0.189878, 6.88078 ,-0.300052], [ 0.786797,-0.300052, 1.521654]]
+S5.7	working-model instance: Delta_1 before, after	0.181007, 0.196884
+S2.8	counterexample B (rows = classes), full precision	[[0.05924767473499421, 0.37720434096870487, 0.5561511419181193, 0.001524670171592895], [0.47083236002874324, 0.12735896611446923, 0.0, 0.9984753298284071], [0.4699199652362626, 0.49543669291682596, 0.4438488580818807, 0.0]]
+S2.8	counterexample theta, full precision	[0.44367093886601294, 0.2858837340740866, 0.03155102365882385, 0.23889430340107667]
+S2.8	counterexample J0 (tangent coordinates, U from genemodel.tangent_basis), full precision	[[1.0507834424510971, -0.6169353309925534, 0.17570054094915863], [-0.6169353309925534, 0.3835825509731378, -0.1195172275421701], [0.17570054094915863, -0.1195172275421701, 0.07613209367619306]]
+S2.8	counterexample condition number of J0	132.3
+S2.8	counterexample R0, E R1, E R2 (full-precision inputs)	112.554464, 80.49825588, 39.44548248
+S2.8	counterexample second difference (full-precision inputs)	-8.996565309
+S2.8	counterexample R0, E R1, E R2 (inputs rounded to 6 decimals)	112.5486036, 80.49399743, 39.44371472

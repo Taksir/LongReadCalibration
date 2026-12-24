@@ -1,0 +1,51 @@
+
+Hct116 rep4 genes 4704 runs {'salmon_sr': 1, 'rsem_sr': 1, 'dcDNA_bambu': 5, 'dcDNA_nano': 5, 'dRNA_salmon': 13, 'dRNA_bambu': 13, 'dRNA_nano': 13, 'cDNA_bambu': 6, 'PB_bambu': 0, 'PB_salmon': 0}
+            ours_truth  salmon_sr  rsem_sr  dcDNA_bambu  dcDNA_nano  dRNA_salmon  dRNA_bambu  dRNA_nano  cDNA_bambu
+ours_short       0.242      0.102    0.046        0.299       0.252        0.373       0.297      0.240       0.320
+salmon_sr        0.248      0.000    0.077        0.287       0.254        0.356       0.287      0.247       0.309
+rsem_sr          0.195      0.077    0.000        0.245       0.226        0.315       0.248      0.214       0.263
+ours_truth       0.000      0.248    0.195        0.160       0.154        0.187       0.164      0.126       0.185
+by depth fifth (median nS [487, 965, 1541, 2498, 6081] )
+  ours_short vs ours_truth [np.float64(0.229), np.float64(0.228), np.float64(0.222), np.float64(0.253), np.float64(0.279)]
+  ours_short vs dRNA_bambu [np.float64(0.255), np.float64(0.27), np.float64(0.279), np.float64(0.307), np.float64(0.374)]
+  ours_short vs dRNA_nano  [np.float64(0.233), np.float64(0.235), np.float64(0.219), np.float64(0.239), np.float64(0.271)]
+  salmon_sr  vs ours_truth [np.float64(0.235), np.float64(0.234), np.float64(0.238), np.float64(0.257), np.float64(0.277)]
+  salmon_sr  vs dRNA_bambu [np.float64(0.251), np.float64(0.263), np.float64(0.28), np.float64(0.293), np.float64(0.346)]
+  salmon_sr  vs dRNA_nano  [np.float64(0.237), np.float64(0.236), np.float64(0.233), np.float64(0.25), np.float64(0.282)]
+  rsem_sr    vs ours_truth [np.float64(0.179), np.float64(0.181), np.float64(0.178), np.float64(0.212), np.float64(0.225)]
+  rsem_sr    vs dRNA_bambu [np.float64(0.208), np.float64(0.226), np.float64(0.238), np.float64(0.258), np.float64(0.309)]
+  rsem_sr    vs dRNA_nano  [np.float64(0.195), np.float64(0.202), np.float64(0.197), np.float64(0.222), np.float64(0.255)]
+
+MCF7 rep3 genes 2397 runs {'salmon_sr': 1, 'rsem_sr': 1, 'dcDNA_bambu': 3, 'dcDNA_nano': 3, 'dRNA_salmon': 7, 'dRNA_bambu': 7, 'dRNA_nano': 7, 'cDNA_bambu': 1, 'PB_bambu': 1, 'PB_salmon': 1}
+            ours_truth  salmon_sr  rsem_sr  dcDNA_bambu  dcDNA_nano  dRNA_salmon  dRNA_bambu  dRNA_nano  cDNA_bambu  PB_bambu  PB_salmon
+ours_short       0.305      0.087    0.044        0.340       0.311        0.443       0.339      0.309       0.390     0.463      0.499
+salmon_sr        0.234      0.000    0.052        0.270       0.255        0.348       0.261      0.250       0.311     0.374      0.409
+rsem_sr          0.231      0.052    0.000        0.273       0.259        0.356       0.263      0.253       0.310     0.372      0.414
+ours_truth       0.000      0.234    0.231        0.168       0.126        0.170       0.143      0.112       0.198     0.232      0.240
+by depth fifth (median nS [651, 1102, 1646, 2605, 6063] )
+  ours_short vs ours_truth [np.float64(0.288), np.float64(0.28), np.float64(0.294), np.float64(0.296), np.float64(0.368)]
+  ours_short vs dRNA_bambu [np.float64(0.29), np.float64(0.295), np.float64(0.312), np.float64(0.345), np.float64(0.45)]
+  ours_short vs dRNA_nano  [np.float64(0.292), np.float64(0.279), np.float64(0.299), np.float64(0.309), np.float64(0.365)]
+  salmon_sr  vs ours_truth [np.float64(0.224), np.float64(0.203), np.float64(0.223), np.float64(0.238), np.float64(0.28)]
+  salmon_sr  vs dRNA_bambu [np.float64(0.228), np.float64(0.217), np.float64(0.241), np.float64(0.275), np.float64(0.345)]
+  salmon_sr  vs dRNA_nano  [np.float64(0.228), np.float64(0.208), np.float64(0.244), np.float64(0.256), np.float64(0.315)]
+  rsem_sr    vs ours_truth [np.float64(0.212), np.float64(0.204), np.float64(0.219), np.float64(0.231), np.float64(0.287)]
+  rsem_sr    vs dRNA_bambu [np.float64(0.213), np.float64(0.227), np.float64(0.236), np.float64(0.282), np.float64(0.36)]
+  rsem_sr    vs dRNA_nano  [np.float64(0.217), np.float64(0.218), np.float64(0.243), np.float64(0.26), np.float64(0.327)]
+
+K562 rep4 genes 1478 runs {'salmon_sr': 1, 'rsem_sr': 1, 'dcDNA_bambu': 5, 'dcDNA_nano': 5, 'dRNA_salmon': 4, 'dRNA_bambu': 4, 'dRNA_nano': 4, 'cDNA_bambu': 2, 'PB_bambu': 1, 'PB_salmon': 1}
+            ours_truth  salmon_sr  rsem_sr  dcDNA_bambu  dcDNA_nano  dRNA_salmon  dRNA_bambu  dRNA_nano  cDNA_bambu  PB_bambu  PB_salmon
+ours_short       0.250      0.105    0.047        0.299       0.265        0.366       0.320      0.260       0.327     0.385      0.440
+salmon_sr        0.242      0.000    0.076        0.278       0.241        0.341       0.306      0.249       0.308     0.372      0.421
+rsem_sr          0.193      0.076    0.000        0.238       0.224        0.291       0.258      0.215       0.257     0.312      0.371
+ours_truth       0.000      0.242    0.193        0.145       0.132        0.169       0.162      0.101       0.176     0.265      0.272
+by depth fifth (median nS [1039, 1959, 3386, 5930, 13530] )
+  ours_short vs ours_truth [np.float64(0.26), np.float64(0.229), np.float64(0.211), np.float64(0.24), np.float64(0.311)]
+  ours_short vs dRNA_bambu [np.float64(0.288), np.float64(0.274), np.float64(0.262), np.float64(0.327), np.float64(0.451)]
+  ours_short vs dRNA_nano  [np.float64(0.272), np.float64(0.251), np.float64(0.217), np.float64(0.245), np.float64(0.313)]
+  salmon_sr  vs ours_truth [np.float64(0.217), np.float64(0.237), np.float64(0.219), np.float64(0.249), np.float64(0.29)]
+  salmon_sr  vs dRNA_bambu [np.float64(0.242), np.float64(0.282), np.float64(0.275), np.float64(0.328), np.float64(0.404)]
+  salmon_sr  vs dRNA_nano  [np.float64(0.222), np.float64(0.249), np.float64(0.216), np.float64(0.246), np.float64(0.313)]
+  rsem_sr    vs ours_truth [np.float64(0.183), np.float64(0.163), np.float64(0.162), np.float64(0.2), np.float64(0.256)]
+  rsem_sr    vs dRNA_bambu [np.float64(0.213), np.float64(0.203), np.float64(0.212), np.float64(0.289), np.float64(0.374)]
+  rsem_sr    vs dRNA_nano  [np.float64(0.197), np.float64(0.185), np.float64(0.178), np.float64(0.223), np.float64(0.294)]

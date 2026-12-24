@@ -1,0 +1,12 @@
+claim	quantity	value
+S2.8b	instance	B = I_4, theta = (9,9,1,1)/20, W = I_3, U = [u1 u2 u3], u1 = (1,-1,10,-10)/sqrt(202), u2 = (1,1,-1,-1)/2, u3 = (10,-10,-1,1)/sqrt(202), J0 = diag(1/100, 1/10, 10)
+S2.8b	f0, f1, f2 (exact, shown to 9 decimals)	110.100000000, 79.880973391, 44.992563783
+S2.8b	second difference f0 - 2 f1 + f2 (exact rational: yes)	-4.669382999
+S2.8b	float64 cross-check of the second difference	-4.669382999
+S3.8(b)	gene A: exons [[(0, 749), (1200, 1400)], [(0, 749), (1500, 1700)]]	K = 5.479956, rank 2, effective lengths [800.0, 800.0], I_S = 0.500000, I_L = 2.000000, Delta(0) = 8.0000e-06, Delta_1 = 7.9681e-06
+S3.8(b)	gene B: exons [[(0, 474), (600, 1075), (1200, 1400)], [(0, 474), (600, 1075), (1500, 1700)]]	K = 4.458438, rank 2, effective lengths [1000.0, 1000.0], I_S = 0.400000, I_L = 2.000000, Delta(0) = 1.2500e-05, Delta_1 = 1.2438e-05
+S3.8(b)	equal n_S and I_L; K_A > K_B but Delta_A < Delta_B (derivative and one-read value)	PASS
+S3.8(b)	gene A: truncated-read class matrix (columns = isoforms)	[[1.,0.],  [0.,1.]]
+S3.8(b)	gene B: truncated-read class matrix (columns = isoforms)	[[1.,0.],  [0.,1.]]
+S4.5b	SUBSET SUM reduction, exhaustive: m <= 5 integers in 1..6, every target 1 <= tau < sum	6469 instances, 321639 panels, violations 0
+S4.5b	identity gamma - G(x) = 2(x-T)^2 / ((T+1)^2 (x+1)(x+2)) (symbolic)	PASS

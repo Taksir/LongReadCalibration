@@ -1,0 +1,12 @@
+a	b	n_genes	spearman	kendall	top100_overlap	top100_expected_random	top500_overlap	top500_expected_random	top2000_overlap	top2000_expected_random	set
+K_mq_code	voi_structure	29878	0.91925	0.74886	5	0.33469	100	8.3674	773	133.88	gencode50_full_rank_both
+K_mq_code	voi1_L150_f05_n1000	35205	0.90555	0.73196	8	0.28405	113	7.1013	782	113.62	gencode50_sensitivity_code_K
+voi1_L150_f30_n1000	voi1_L150_f05_n1000	35205	0.99486	0.94847	87	0.28405	422	7.1013	1744	113.62	gencode50_sensitivity_vs_base_value
+K_mq_code	voi1_L150_f70_n1000	35205	0.91169	0.74524	3	0.28405	93	7.1013	682	113.62	gencode50_sensitivity_code_K
+voi1_L150_f30_n1000	voi1_L150_f70_n1000	35205	0.99801	0.96369	64	0.28405	368	7.1013	1643	113.62	gencode50_sensitivity_vs_base_value
+K_mq_code	voi1_L150_f30_n100	35205	0.89523	0.71967	7	0.28405	123	7.1013	790	113.62	gencode50_sensitivity_code_K
+voi1_L150_f30_n1000	voi1_L150_f30_n100	35205	0.99403	0.94124	70	0.28405	357	7.1013	1518	113.62	gencode50_sensitivity_vs_base_value
+K_mq_code	voi1_L150_f30_n10000	35205	0.91614	0.74923	4	0.28405	92	7.1013	652	113.62	gencode50_sensitivity_code_K
+voi1_L150_f30_n1000	voi1_L150_f30_n10000	35205	0.99837	0.97422	82	0.28405	399	7.1013	1617	113.62	gencode50_sensitivity_vs_base_value
+K_mq_code	voi_structure	12240	0.78504	0.59422	27	0.81699	213	20.425	1192	326.8	ensembl91_full_rank_both
+K_mq_code	voi_first_read_expr	12240	0.19979	0.13524	10	0.81699	75	20.425	495	326.8	ensembl91_full_rank_both

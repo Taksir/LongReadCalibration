@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "dry_run_note": "Budgets were widened from [10000, 30000, 100000] to [2000, 5000, 10000, 30000, 100000] after a 2-replicate dry run on Hct116 rep3 showed that panels of low-expression genes hold fewer test reads than the large budgets. Settings changed only here, before any main run; no policy-specific setting was touched.",
+ "note": "SG-NEx settings, fixed before any policy comparison on SG-NEx data. A change after the first main run needs a new version and a note in results/sgnex/summary.md.",
+ "reduce_dir": "/tmp/work/reduced",
+ "prior_a": 0.05,
+ "min_short_reads_design": 100,
+ "min_long_reads_truth": 100,
+ "truth_full_share": "estimated from the pooled truth reads of each test configuration (share of reads that start within tau5 of the 5' end, among used reads)",
+ "policies": [
+  "none",
+  "uniform",
+  "K",
+  "K_expr50",
+  "expr",
+  "invvar",
+  "voi_first",
+  "voi_capacity",
+  "oracle",
+  "lowdepth",
+  "invvar_gridsize"
+ ],
+ "K_expr_quantile": 0.5,
+ "voi_capacity": {
+  "delta": 0.05,
+  "polish": true
+ },
+ "panel_sizes": [
+  50,
+  200,
+  500
+ ],
+ "budgets": [
+  2000,
+  5000,
+  10000,
+  30000,
+  100000
+ ],
+ "on_target_fraction": 1.0,
+ "replicates": 20,
+ "seeds": {
+  "policy": 13,
+  "reads": 12
+ },
+ "estimator": {
+  "tol": 1e-09,
+  "maxit": 3000
+ },
+ "tests": [
+  {
+   "line": "Hct116",
+   "test_rep": 3,
+   "design_illumina_rep": 3,
+   "sequin_mix": "sequinMixAV1",
+   "alt_design_illumina_rep": 4
+  },
+  {
+   "line": "Hct116",
+   "test_rep": 4,
+   "design_illumina_rep": 4,
+   "sequin_mix": "sequinMixAV1",
+   "alt_design_illumina_rep": 5
+  },
+  {
+   "line": "Hct116",
+   "test_rep": 5,
+   "design_illumina_rep": 5,
+   "sequin_mix": "sequinMixAV1",
+   "alt_design_illumina_rep": 3
+  },
+  {
+   "line": "MCF7",
+   "test_rep": 3,
+   "design_illumina_rep": 3,
+   "alt_design_illumina_rep": 4,
+   "sequin_mix": "sequinMixAV1"
+  },
+  {
+   "line": "MCF7",
+   "test_rep": 4,
+   "design_illumina_rep": 4,
+   "alt_design_illumina_rep": 3,
+   "sequin_mix": "sequinMixAV1"
+  },
+  {
+   "line": "K562",
+   "test_rep": 4,
+   "design_illumina_rep": 4,
+   "alt_design_illumina_rep": 3,
+   "sequin_mix": "sequinMixAV1"
+  }
+ ],
+ "sensitivity": "see variants: design_alt (design from another Illumina replicate), ff_est01 and ff_est03 (estimator and design use full-length share 0.1 or 0.3; truth keeps the fitted share), ot80 (20% of reads off target)",
+ "variants": {
+  "design_alt": {
+   "replicates": 10,
+   "budgets": [
+    5000,
+    30000
+   ],
+   "panel_sizes": [
+    200,
+    500
+   ],
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "invvar",
+    "voi_capacity",
+    "oracle"
+   ],
+   "on_target_fraction": 1.0,
+   "design_alt": true
+  },
+  "ff_est01": {
+   "replicates": 10,
+   "budgets": [
+    5000,
+    30000
+   ],
+   "panel_sizes": [
+    200,
+    500
+   ],
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "invvar",
+    "voi_capacity",
+    "oracle"
+   ],
+   "on_target_fraction": 1.0,
+   "ff_est": 0.1
+  },
+  "ff_est03": {
+   "replicates": 10,
+   "budgets": [
+    5000,
+    30000
+   ],
+   "panel_sizes": [
+    200,
+    500
+   ],
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "invvar",
+    "voi_capacity",
+    "oracle"
+   ],
+   "on_target_fraction": 1.0,
+   "ff_est": 0.3
+  },
+  "ot80": {
+   "replicates": 10,
+   "budgets": [
+    5000,
+    30000
+   ],
+   "panel_sizes": [
+    200,
+    500
+   ],
+   "policies": [
+    "none",
+    "uniform",
+    "K",
+    "K_expr50",
+    "invvar",
+    "voi_capacity",
+    "oracle"
+   ],
+   "on_target_fraction": 0.8
+  }
+ },
+ "sequin_note": "Mix A version 1 for every sample used: within-sample Spearman of sequin read counts against the SG-NEx concentration table is 0.94 to 0.96 for v1 and 0.13 to 0.22 for v2 (reduced tx tables).",
+ "note_v2": "2026-12-11: policies lowdepth (fewest short reads in the design replicate) and invvar_gridsize (largest variance, as many genes as the capacity-grid panel) appended to the main list. Appending keeps the read seeds of the earlier policies. They were run alone with --only lowdepth,invvar_gridsize --tag added."
+}

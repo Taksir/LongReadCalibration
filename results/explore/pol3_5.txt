@@ -1,0 +1,21 @@
+test 5 genes 1572 with reference 1453
+truth ours, tempered estimator, no long reads 251.0, short-only full weight 256.6
+  k=200 B=1000: none 210.7(1572)  learned 191.3(200)  K 236.4(200)  K+expr 234.6(200)  expr 227.4(200)  gini 234.3(200)  lowdepth 228.2(200)  R0 229.4(200)  learned_top 202.5(200)  VOI_now 246.5(36)  VOI_d3 232.7(200)  hind 180.9(200)
+  k=200 B=5000: none 151.8(1572)  learned 173.4(200)  K 226.8(200)  K+expr 224.2(200)  expr 216.1(200)  gini 224.4(200)  lowdepth 218.8(200)  R0 219.1(200)  learned_top 173.1(200)  VOI_now 239.2(87)  VOI_d3 220.2(200)  hind 165.2(200)
+  k=200 B=30000: none 67.4(1572)  learned 161.2(200)  K 220.9(200)  K+expr 219.5(200)  expr 209.5(200)  gini 219.5(200)  lowdepth 216.8(200)  R0 217.0(200)  learned_top 159.5(200)  VOI_now 219.7(200)  VOI_d3 217.3(200)  hind 151.1(200)
+  k=500 B=1000: none 210.7(1572)  learned 186.4(285)  K 227.3(500)  K+expr 218.0(500)  expr 218.3(500)  gini 214.6(500)  lowdepth 215.7(500)  R0 212.9(500)  learned_top 193.8(500)  VOI_now 246.5(36)  VOI_d3 210.9(500)  hind 165.6(477)
+  k=500 B=5000: none 151.8(1572)  learned 140.1(500)  K 203.5(500)  K+expr 189.3(500)  expr 189.9(500)  gini 184.2(500)  lowdepth 189.1(500)  R0 183.1(500)  learned_top 141.1(500)  VOI_now 239.2(87)  VOI_d3 181.1(500)  hind 117.8(500)
+  k=500 B=30000: none 67.4(1572)  learned 122.1(500)  K 182.1(500)  K+expr 169.0(500)  expr 168.2(500)  gini 163.8(500)  lowdepth 176.2(500)  R0 168.6(500)  learned_top 103.8(500)  VOI_now 211.6(245)  VOI_d3 160.0(500)  hind 87.6(500)
+  k=1572 B=1000: none 210.7(1572)  learned 186.4(285)  VOI_now 246.5(36)  VOI_d3 199.7(846)  hind 165.6(477)
+  k=1572 B=5000: none 151.8(1572)  learned 132.1(640)  VOI_now 239.2(87)  VOI_d3 132.4(1132)  hind 100.9(874)
+  k=1572 B=30000: none 67.4(1572)  learned 65.4(1016)  VOI_now 211.6(245)  VOI_d3 66.0(1334)  hind 46.1(1190)
+truth dRNA, tempered estimator, no long reads 244.6, short-only full weight 265.9
+  k=200 B=1000: none 219.4(1572)  learned 196.4(200)  K 239.9(200)  K+expr 237.8(200)  expr 232.0(200)  gini 233.8(200)  lowdepth 223.9(200)  R0 229.9(200)  learned_top 208.9(200)  VOI_now 241.4(36)  VOI_d3 232.7(200)  hind 178.1(200)
+  k=200 B=5000: none 180.4(1572)  learned 184.4(200)  K 238.8(200)  K+expr 235.1(200)  expr 225.6(200)  gini 229.1(200)  lowdepth 216.8(200)  R0 223.2(200)  learned_top 186.5(200)  VOI_now 236.9(87)  VOI_d3 224.1(200)  hind 161.3(200)
+  k=200 B=30000: none 130.6(1572)  learned 180.5(200)  K 238.6(200)  K+expr 233.6(200)  expr 222.7(200)  gini 226.7(200)  lowdepth 215.4(200)  R0 222.7(200)  learned_top 176.7(200)  VOI_now 222.9(200)  VOI_d3 225.1(200)  hind 151.3(200)
+  k=500 B=1000: none 219.4(1572)  learned 192.0(285)  K 233.8(500)  K+expr 227.6(500)  expr 225.8(500)  gini 221.4(500)  lowdepth 212.0(500)  R0 215.3(500)  learned_top 204.2(500)  VOI_now 241.4(36)  VOI_d3 215.8(500)  hind 168.8(429)
+  k=500 B=5000: none 180.4(1572)  learned 164.9(500)  K 224.9(500)  K+expr 213.5(500)  expr 209.8(500)  gini 204.2(500)  lowdepth 190.2(500)  R0 196.3(500)  learned_top 168.3(500)  VOI_now 236.9(87)  VOI_d3 197.7(500)  hind 129.2(500)
+  k=500 B=30000: none 130.6(1572)  learned 153.9(500)  K 216.9(500)  K+expr 205.9(500)  expr 200.5(500)  gini 195.1(500)  lowdepth 180.9(500)  R0 190.1(500)  learned_top 146.4(500)  VOI_now 216.7(245)  VOI_d3 196.2(500)  hind 106.4(500)
+  k=1572 B=1000: none 219.4(1572)  learned 192.0(285)  VOI_now 241.4(36)  VOI_d3 207.3(846)  hind 168.8(429)
+  k=1572 B=5000: none 180.4(1572)  learned 161.9(640)  VOI_now 236.9(87)  VOI_d3 164.6(1132)  hind 121.6(733)
+  k=1572 B=30000: none 130.6(1572)  learned 124.8(1016)  VOI_now 216.7(245)  VOI_d3 129.2(1334)  hind 86.9(981)

@@ -1,0 +1,80 @@
+hypothesis	line	truth	value	passed	detail
+H1a	A549	direct_cDNA	0.0764779	True	removed learned 0.1227 K 0.0462
+H1b	A549	direct_cDNA	0.0584909	True	best other lowdepth: removed 0.0642
+H2	A549	direct_cDNA	0.0224208	True	removed learned_free 0.1301 none 0.1077
+H3	A549	direct_cDNA	1.18448	True	Salmon error 0.255 to 0.302, 1/n ratio 0.055
+H3	A549	direct_cDNA	1.31274	True	RSEM error 0.193 to 0.254, 1/n ratio 0.055
+H4	A549	direct_cDNA	0.028447	True	n=2: tempered 0.1044 full 0.2536 long 0.1329
+H4	A549	direct_cDNA	0.0049426	True	n=8: tempered 0.0413 full 0.2428 long 0.0462
+H5a	A549	direct_cDNA	0.245751	True	no new reads: reference 0.0125 short 0.2582; own long reads per gene to match 64
+H1a	A549	direct_RNA	0.0648276	True	removed learned 0.0835 K 0.0187
+H1b	A549	direct_RNA	0.0321728	True	best other lowdepth: removed 0.0513
+H2	A549	direct_RNA	0.0217372	True	removed learned_free 0.0886 none 0.0669
+H3	A549	direct_RNA	1.2453	True	Salmon error 0.257 to 0.320, 1/n ratio 0.055
+H3	A549	direct_RNA	1.42074	True	RSEM error 0.202 to 0.287, 1/n ratio 0.055
+H4	A549	direct_RNA	0.03995	True	n=2: tempered 0.1534 full 0.2600 long 0.1933
+H4	A549	direct_RNA	0.012019	True	n=8: tempered 0.1210 full 0.2510 long 0.1330
+H5a	A549	direct_RNA	0.153413	True	no new reads: reference 0.1093 short 0.2627; own long reads per gene to match 32
+H5b	A549	direct_cDNA	0.00115197	True	removed shift 0.00144 none 0.00029
+H5b	A549	direct_cDNA	0.000997494	True	removed shift 0.00144 K 0.00044
+H1a	HepG2	direct_cDNA	0.0665221	True	removed learned 0.1323 K 0.0658
+H1b	HepG2	direct_cDNA	0.0504233	True	best other K_expr50: removed 0.0819
+H2	HepG2	direct_cDNA	0.0124875	True	removed learned_free 0.1399 none 0.1274
+H3	HepG2	direct_cDNA	1.18453	True	Salmon error 0.238 to 0.281, 1/n ratio 0.048
+H3	HepG2	direct_cDNA	1.1527	True	RSEM error 0.208 to 0.240, 1/n ratio 0.047
+H4	HepG2	direct_cDNA	0.026516	True	n=2: tempered 0.1014 full 0.2570 long 0.1279
+H4	HepG2	direct_cDNA	0.0055976	True	n=8: tempered 0.0405 full 0.2451 long 0.0461
+H5a	HepG2	direct_cDNA	0.251149	True	no new reads: reference 0.0168 short 0.2680; own long reads per gene to match 256
+H1a	HepG2	direct_RNA	0.0619685	True	removed learned 0.0904 K 0.0284
+H1b	HepG2	direct_RNA	0.0302588	True	best other lowdepth: removed 0.0601
+H2	HepG2	direct_RNA	0.0192903	True	removed learned_free 0.0975 none 0.0782
+H3	HepG2	direct_RNA	1.27366	True	Salmon error 0.235 to 0.299, 1/n ratio 0.048
+H3	HepG2	direct_RNA	1.35516	True	RSEM error 0.209 to 0.283, 1/n ratio 0.047
+H4	HepG2	direct_RNA	0.034338	True	n=2: tempered 0.1482 full 0.2686 long 0.1825
+H4	HepG2	direct_RNA	0.011754	True	n=8: tempered 0.1200 full 0.2590 long 0.1317
+H5a	HepG2	direct_RNA	0.168735	True	no new reads: reference 0.1105 short 0.2792; own long reads per gene to match 64
+H5b	HepG2	direct_cDNA	0.00204485	True	removed shift 0.00317 none 0.00113
+H5b	HepG2	direct_cDNA	0.00202655	True	removed shift 0.00317 K 0.00115
+H1a	H9	direct_cDNA	0.0358262	True	removed learned 0.0457 K 0.0098
+H1b	H9	direct_cDNA	0.0282176	True	best other expr: removed 0.0175
+H2	H9	direct_cDNA	0.0209615	True	removed learned_free 0.0613 none 0.0404
+H3	H9	direct_cDNA	1.25061	True	Salmon error 0.170 to 0.212, 1/n ratio 0.056
+H3	H9	direct_cDNA	1.3442	True	RSEM error 0.177 to 0.238, 1/n ratio 0.056
+H4	H9	direct_cDNA	0.040819	True	n=2: tempered 0.1083 full 0.2357 long 0.1491
+H4	H9	direct_cDNA	0.0078283	True	n=8: tempered 0.0476 full 0.2193 long 0.0555
+H5a	H9	direct_cDNA	0.225026	True	no new reads: reference 0.0175 short 0.2425; own long reads per gene to match 32
+H1a	H9	direct_RNA	0.0270231	True	removed learned 0.0258 K -0.0012
+H1b	H9	direct_RNA	0.0148781	True	best other lowdepth: removed 0.0109
+H2	H9	direct_RNA	0.0118638	True	removed learned_free 0.0352 none 0.0234
+H3	H9	direct_RNA	1.25127	True	Salmon error 0.193 to 0.242, 1/n ratio 0.056
+H3	H9	direct_RNA	1.24094	True	RSEM error 0.200 to 0.248, 1/n ratio 0.056
+H4	H9	direct_RNA	0.065662	True	n=2: tempered 0.1702 full 0.2420 long 0.2358
+H4	H9	direct_RNA	0.023716	True	n=8: tempered 0.1494 full 0.2300 long 0.1731
+H5a	H9	direct_RNA	0.11294	True	no new reads: reference 0.1363 short 0.2493; own long reads per gene to match 32
+H5b	H9	direct_cDNA	0.00134805	True	removed shift 0.00157 none 0.00022
+H5b	H9	direct_cDNA	0.00108317	True	removed shift 0.00157 K 0.00048
+H1a	HEYA8	direct_cDNA	0.0427114	True	removed learned 0.0547 K 0.0120
+H1b	HEYA8	direct_cDNA	0.0344646	True	best other expr: removed 0.0203
+H2	HEYA8	direct_cDNA	0.02913	True	removed learned_free 0.0727 none 0.0436
+H3	HEYA8	direct_cDNA	1.33108	True	Salmon error 0.165 to 0.220, 1/n ratio 0.046
+H3	HEYA8	direct_cDNA	1.37745	True	RSEM error 0.170 to 0.235, 1/n ratio 0.046
+H4	HEYA8	direct_cDNA	0.037885	True	n=2: tempered 0.1053 full 0.2377 long 0.1432
+H4	HEYA8	direct_cDNA	0.0062574	True	n=8: tempered 0.0430 full 0.2200 long 0.0492
+H5a	HEYA8	direct_cDNA	0.223545	True	no new reads: reference 0.0177 short 0.2412; own long reads per gene to match 32
+H1a	HEYA8	direct_RNA	0.0318657	True	removed learned 0.0323 K 0.0005
+H1b	HEYA8	direct_RNA	0.0174835	True	best other lowdepth: removed 0.0148
+H2	HEYA8	direct_RNA	0.0180899	True	removed learned_free 0.0438 none 0.0257
+H3	HEYA8	direct_RNA	1.32421	True	Salmon error 0.200 to 0.265, 1/n ratio 0.046
+H3	HEYA8	direct_RNA	1.30815	True	RSEM error 0.206 to 0.269, 1/n ratio 0.046
+H4	HEYA8	direct_RNA	0.059256	True	n=2: tempered 0.1734 full 0.2520 long 0.2327
+H4	HEYA8	direct_RNA	0.019272	True	n=8: tempered 0.1494 full 0.2388 long 0.1686
+H5a	HEYA8	direct_RNA	0.117034	True	no new reads: reference 0.1388 short 0.2558; own long reads per gene to match 32
+H5b	HEYA8	direct_cDNA	0.00154533	True	removed shift 0.00178 none 0.00023
+H5b	HEYA8	direct_cDNA	0.0013374	True	removed shift 0.00178 K 0.00044
+H1a	ALL	both	1	True	8 of 8
+H1b	ALL	both	1	True	8 of 8
+H2	ALL	both	1	True	8 of 8
+H3	ALL	both	1	True	16 of 16
+H4	ALL	both	1	True	16 of 16
+H5a	ALL	both	1	True	8 of 8
+H5b	ALL	both	1	True	8 of 8

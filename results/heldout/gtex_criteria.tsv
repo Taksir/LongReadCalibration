@@ -1,0 +1,6 @@
+code	statement	passed	cells	result
+G1	same-tissue calibration lowers the error, per sample	53	53	pass
+G2	the shared offset is more than half of the disagreement, per tissue	9	9	pass
+G3	calibration with another tissue lowers the error, per pair of tissues	72	72	pass
+G4a	calibrated usage beats copied usage, same tissue	0	9	fail
+G4b	calibrated usage beats copied usage, another tissue	71	72	fail

@@ -1,0 +1,5 @@
+variant	n_reps	arms_compared	max_rel_diff
+main	40	48	1.24e-07
+design_rep4	16	48	7.7e-08
+design_indep	16	48	7.45e-08
+pilot10	16	96	1.25e-07

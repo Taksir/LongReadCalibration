@@ -1,0 +1,33 @@
+statement	check	result	detail
+S5.1	R R'' >= 2 R'^2 (1/R concave), 4000 random (J0, I_L, W)	PASS	min R R''/(2 R'^2) = 1.000000000000
+S5.1	hyperbolic envelope R(n) >= R(0)^2/(R(0) + n Delta(0))	PASS	min ratio = 1.000000000000
+S5.1	(b) is strict in the scalar family for n2 > n1 (v = a = b = 1, n1 = 0, n2 = 1: 3 vs 2)	PASS	200 random cases strict: True
+S5.1	equality R R'' = 2 R'^2 in the scalar family	PASS	max |ratio - 1| = 3.3e-16
+S5.2	continuous oracle n* (Delta(n*) = lambda c) minimises F on a fine grid	PASS	failures 0 of 300
+S5.2	batch rule (stop at first batch with decrement < lambda c m) is the grid optimum	PASS	failures 0 of 300
+S5.2	scalar closed form n* = max(0, (sqrt(v b/(lambda c)) - a)/b)	PASS	failures 0 of 200
+S5.3	run-level stop: sum_g (w_g/W) Delta_g(N w_g/W) = lambda c minimises F_S	PASS	failures 0 of 100
+S5.3	capture objective >= free per-gene objective	PASS	100 of 100
+S5.3	capture = free when w_g proportional to the free n_g*	PASS	failures 0 of 100
+S5.3	price of capture (a_g = 0) = sqrt(W sum u_g/w_g) / sum sqrt(u_g) >= 1	PASS	failures 0 of 200; ratio range 1.0009 to 20.8771
+S5.3	nested panels dropped in order of n_g*/w_g give exactly n_g*, total sum n_g*	PASS	failures 0 of 100
+S5.3	best next-batch panel value = max over capacities of knapsacks (incremental gains)	PASS	failures 0 of 80
+S5.4	min_c(p_c/p^_c) I <= I^ <= max_c(p_c/p^_c) I; class ratios within isoform ratios	PASS	failures 0 of 500
+S5.4	regret of the plug-in optimum <= (1-a) R(n^) + (b-1) R(n*), random perturbations	PASS	failures 0 of 400; relative regret median 0.00e+00, max 4.04e-01
+S5.4	(e) Chernoff: P(max_c |p~_c/p_c - 1| <= eps) >= 1 - delta, delta = 0.1 (4000 draws each)	PASS	lowest coverage 0.9995
+S5.5	second-order bound: regret <= R(min(n^, n*)) e^2/(2 lambda c Delta(n^)), e = |lambda c - Delta(n^)|	PASS	failures 0 of 919; regret/bound median 0.393, max 0.500
+S5.5	scalar family: Delta^/Delta in [r-/r+^2, r+/r-^2] when a, b scale by factors in [r-, r+]	PASS	failures 0 of 500
+S5.6	Delta_1 rule stops no later than the Delta rule (toy genes, 30% full length)	PASS	failures 0 of 375
+S5.6	Fisher-cost gap of the two rules <= q^2 R(n_1)/2, q = max_c h_c' J^-1 h_c	PASS	failures 0 of 375; q median 0.275, max 646
+S5.6	full-length reads: q_t = (sd_t/theta_t)^2 in the working model	PASS	failures 0 of 200
+S5.7	Dirichlet, full-length: E[rho after m reads] = rho a0/(a0 + m) (exact enumeration)	PASS	failures 0 of 100
+S5.7	stop set of the one-step rule is not closed: alpha = (10,1), m = 1	PASS	one-read value 0.00114784 at (10,1), 0.00164366 at (10,2) after a read of isoform 2
+S5.7	exact DP: one-step rule is not optimal; sequential beats the best fixed n	PASS	worst excess of one-step rule 2.60e-04; worst excess of best fixed n 5.53e-02
+S5.7	working model, W = I: one-read value rises after one observed read	PASS	T = 4, value 0.181 -> 0.1969 after a read in class 4
+S5.8	(c) for nonincreasing r*, stopping at the first r* < lambda' maximises the integral (step functions)	PASS	failures 0 of 300
+S5.8	accept iff v_g/t_g >= r*, r* root of sum pi_g (v_g - r t_g)_+ = r t0 (brute force over accept sets)	PASS	failures 0 of 300
+S2.8	REFUTED: E tr((J0+S_n)^-1) not discretely convex at n = 0 (W = I, random class matrix)	PASS	8 of 20000 random instances violate; worst f0 - 2 f1 + f2 = -8.99657 (relative -0.0799)
+S2.8	counterexample is stable: second difference < -8.9 with full and with 6-decimal inputs	PASS	-8.996565 (full), -8.995676 (rounded inputs); cond(J0) = 132.3
+S5.1c	run level: R_S R_S'' >= 2 R_S'^2 for R_S(N) = sum_g R_g(N s_g), 2000 random panels	PASS	min R_S R_S''/(2 R_S'^2) = 1.000000000000
+S5.1c	run level: 1/Delta_S(N2) - 1/Delta_S(N1) >= 2 (N2 - N1)/R_S(N1)	PASS	failures 0 of 2000
+S5.4	sequential plug-in on toy genes: realised regret <= first-order bound in every run	PASS	failures 0 of 1200

@@ -1,0 +1,30 @@
+MCF7 bambu_lr PacBio total 585567 scale: max gene 9026 median 30.3
+  n>=0: genes 2421 noise 0.033  ours 0.464 salmon 0.376 rsem 0.375 ONTdc 0.236 dRNA 0.283 dRNAbam 0.186 ours_vs_ONT 0.306
+  n>=20: genes 1396 noise 0.003  ours 0.462 salmon 0.370 rsem 0.369 ONTdc 0.205 dRNA 0.269 dRNAbam 0.150 ours_vs_ONT 0.301
+  n>=50: genes 936 noise 0.002  ours 0.485 salmon 0.391 rsem 0.386 ONTdc 0.212 dRNA 0.285 dRNAbam 0.147 ours_vs_ONT 0.313
+  n>=100: genes 629 noise 0.001  ours 0.506 salmon 0.405 rsem 0.401 ONTdc 0.223 dRNA 0.299 dRNAbam 0.153 ours_vs_ONT 0.324
+MCF7 NanoCount_lr PacBio total 793823 scale: max gene 16107 median 45.0
+  n>=0: genes 2353 noise 0.025  ours 0.465 salmon 0.406 rsem 0.409 ONTdc 0.270 dRNA 0.187 dRNAbam 0.331 ours_vs_ONT 0.304
+  n>=20: genes 1533 noise 0.005  ours 0.447 salmon 0.387 rsem 0.389 ONTdc 0.227 dRNA 0.137 dRNAbam 0.298 ours_vs_ONT 0.306
+  n>=50: genes 1123 noise 0.002  ours 0.447 salmon 0.390 rsem 0.391 ONTdc 0.220 dRNA 0.117 dRNAbam 0.299 ours_vs_ONT 0.315
+  n>=100: genes 777 noise 0.001  ours 0.457 salmon 0.400 rsem 0.399 ONTdc 0.227 dRNA 0.112 dRNAbam 0.314 ours_vs_ONT 0.321
+MCF7 salmon_lr PacBio total 801529 scale: max gene 13955 median 40.9
+  n>=0: genes 2438 noise 0.024  ours 0.502 salmon 0.413 rsem 0.418 ONTdc 0.247 dRNA 0.281 dRNAbam 0.249 ours_vs_ONT 0.305
+  n>=20: genes 1555 noise 0.003  ours 0.471 salmon 0.385 rsem 0.387 ONTdc 0.194 dRNA 0.241 dRNAbam 0.194 ours_vs_ONT 0.301
+  n>=50: genes 1119 noise 0.002  ours 0.492 salmon 0.403 rsem 0.405 ONTdc 0.192 dRNA 0.248 dRNAbam 0.190 ours_vs_ONT 0.314
+  n>=100: genes 760 noise 0.001  ours 0.518 salmon 0.425 rsem 0.422 ONTdc 0.203 dRNA 0.267 dRNAbam 0.197 ours_vs_ONT 0.322
+K562 bambu_lr PacBio total 552188 scale: max gene 8892 median 19.8
+  n>=0: genes 1501 noise 0.042  ours 0.392 salmon 0.380 rsem 0.320 ONTdc 0.275 dRNA 0.320 dRNAbam 0.247 ours_vs_ONT 0.254
+  n>=20: genes 747 noise 0.002  ours 0.325 salmon 0.336 rsem 0.256 ONTdc 0.210 dRNA 0.273 dRNAbam 0.210 ours_vs_ONT 0.217
+  n>=50: genes 564 noise 0.001  ours 0.308 salmon 0.332 rsem 0.238 ONTdc 0.204 dRNA 0.271 dRNAbam 0.210 ours_vs_ONT 0.212
+  n>=100: genes 406 noise 0.001  ours 0.308 salmon 0.324 rsem 0.236 ONTdc 0.208 dRNA 0.277 dRNAbam 0.229 ours_vs_ONT 0.212
+K562 NanoCount_lr PacBio total 753504 scale: max gene 10303 median 38.6
+  n>=0: genes 1413 noise 0.030  ours 0.404 salmon 0.396 rsem 0.364 ONTdc 0.283 dRNA 0.218 dRNAbam 0.359 ours_vs_ONT 0.252
+  n>=20: genes 841 noise 0.004  ours 0.330 salmon 0.329 rsem 0.293 ONTdc 0.211 dRNA 0.133 dRNAbam 0.314 ours_vs_ONT 0.234
+  n>=50: genes 653 noise 0.002  ours 0.309 salmon 0.319 rsem 0.278 ONTdc 0.201 dRNA 0.118 dRNAbam 0.311 ours_vs_ONT 0.216
+  n>=100: genes 493 noise 0.001  ours 0.293 salmon 0.311 rsem 0.264 ONTdc 0.191 dRNA 0.103 dRNAbam 0.294 ours_vs_ONT 0.212
+K562 salmon_lr PacBio total 748835 scale: max gene 10049 median 28.5
+  n>=0: genes 1495 noise 0.032  ours 0.444 salmon 0.422 rsem 0.374 ONTdc 0.277 dRNA 0.321 dRNAbam 0.303 ours_vs_ONT 0.251
+  n>=20: genes 824 noise 0.003  ours 0.351 salmon 0.354 rsem 0.287 ONTdc 0.191 dRNA 0.248 dRNAbam 0.238 ours_vs_ONT 0.222
+  n>=50: genes 627 noise 0.001  ours 0.343 salmon 0.355 rsem 0.281 ONTdc 0.186 dRNA 0.253 dRNAbam 0.238 ours_vs_ONT 0.210
+  n>=100: genes 476 noise 0.001  ours 0.326 salmon 0.347 rsem 0.266 ONTdc 0.179 dRNA 0.251 dRNAbam 0.242 ours_vs_ONT 0.210

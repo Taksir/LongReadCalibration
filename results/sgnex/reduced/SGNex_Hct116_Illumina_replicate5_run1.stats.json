@@ -1,0 +1,21 @@
+{
+ "bam": "SGNex_Hct116_Illumina_replicate5_run1.bam",
+ "counts": {
+  "R1_in_kept_genes": 28422483,
+  "drop_window_past_3prime": 0,
+  "spike_R1": 8396,
+  "used": 28422483
+ },
+ "idx_reads_in_scanned_contigs": 197112972,
+ "kind": "short",
+ "n_class_rows": 481449,
+ "params": {
+  "L": 150,
+  "min_aln_frac": 0.5,
+  "min_len": 100,
+  "tau3": 50,
+  "tau5": 25
+ },
+ "sample": "SGNex_Hct116_Illumina_replicate5_run1",
+ "seconds": 86.0
+}

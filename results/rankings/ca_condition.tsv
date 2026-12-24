@@ -1,0 +1,3 @@
+set	n_genes	n_full_rank	n_cond_ok	frac_cond_ok_of_full_rank	frac_cond_ok_of_all	median_cA	max_cA
+ensembl91_multi_isoform	22137	22015	19242	0.87404	0.869223	3.32274	203.221
+ensembl91_expressed	12498	12423	11425	0.919665	0.914146	3.29682	56.9646

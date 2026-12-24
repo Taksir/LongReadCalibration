@@ -1,0 +1,10 @@
+{
+ "note": "Settings of the tissue test on GTEx. Rules and pass criteria are in heldout/GTEX.md. No setting changes after the first value of the count tables is opened.",
+ "min_short_reads": 100,
+ "min_long_reads": 100,
+ "min_genes": 500,
+ "min_samples": 3,
+ "weight": 0.5,
+ "bootstrap": 5000,
+ "seed": 20261224
+}

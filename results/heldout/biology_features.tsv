@@ -1,0 +1,265 @@
+study	cell	truth	feature	genes	shift	ci_lo	ci_hi
+SG-NEx	A549	direct_cDNA	length	1720	0.354176	0.336642	0.370659
+SG-NEx	A549	direct_cDNA	coding	1567	0.132255	0.122381	0.14255
+SG-NEx	A549	direct_cDNA	retained_intron	1190	-0.0723525	-0.0813293	-0.0633008
+SG-NEx	A549	direct_cDNA	nmd	811	-0.034484	-0.0428095	-0.0260595
+SG-NEx	A549	direct_cDNA	lacks_5prime	192	-0.0612007	-0.0842754	-0.0395741
+SG-NEx	A549	direct_cDNA	lacks_3prime	227	-0.0732706	-0.0888371	-0.0582668
+SG-NEx	A549	direct_RNA	length	1720	0.317644	0.301258	0.333745
+SG-NEx	A549	direct_RNA	coding	1567	0.12473	0.114943	0.134916
+SG-NEx	A549	direct_RNA	retained_intron	1190	-0.0809645	-0.0894835	-0.0719506
+SG-NEx	A549	direct_RNA	nmd	811	-0.0164666	-0.0263443	-0.00669206
+SG-NEx	A549	direct_RNA	lacks_5prime	192	-0.0650702	-0.0870523	-0.0446144
+SG-NEx	A549	direct_RNA	lacks_3prime	227	-0.0710347	-0.0870012	-0.056162
+SG-NEx	A549	PacBio	length	766	0.520612	0.489497	0.552458
+SG-NEx	A549	PacBio	coding	712	0.203542	0.189199	0.217821
+SG-NEx	A549	PacBio	retained_intron	563	-0.114024	-0.126259	-0.102092
+SG-NEx	A549	PacBio	nmd	395	-0.0605282	-0.0702229	-0.0511706
+SG-NEx	A549	PacBio	lacks_5prime	103	-0.0155303	-0.0479124	0.0200564
+SG-NEx	A549	PacBio	lacks_3prime	135	-0.060685	-0.0783476	-0.0452599
+SG-NEx	HepG2	direct_cDNA	length	1286	0.335511	0.31713	0.353875
+SG-NEx	HepG2	direct_cDNA	coding	1170	0.129703	0.118588	0.140317
+SG-NEx	HepG2	direct_cDNA	retained_intron	896	-0.0732743	-0.0840942	-0.0631589
+SG-NEx	HepG2	direct_cDNA	nmd	593	-0.0327883	-0.0420155	-0.0236927
+SG-NEx	HepG2	direct_cDNA	lacks_5prime	144	-0.0778196	-0.105926	-0.0509601
+SG-NEx	HepG2	direct_cDNA	lacks_3prime	175	-0.0639453	-0.0808847	-0.0493506
+SG-NEx	HepG2	direct_RNA	length	1286	0.30206	0.284066	0.31961
+SG-NEx	HepG2	direct_RNA	coding	1170	0.116271	0.104571	0.127465
+SG-NEx	HepG2	direct_RNA	retained_intron	896	-0.0783226	-0.0889347	-0.0673017
+SG-NEx	HepG2	direct_RNA	nmd	593	-0.0100858	-0.0213308	0.00171761
+SG-NEx	HepG2	direct_RNA	lacks_5prime	144	-0.0774098	-0.10277	-0.0531077
+SG-NEx	HepG2	direct_RNA	lacks_3prime	175	-0.0622329	-0.0792604	-0.0470272
+SG-NEx	HepG2	PacBio	length	656	0.450626	0.418723	0.482122
+SG-NEx	HepG2	PacBio	coding	612	0.190304	0.17613	0.205108
+SG-NEx	HepG2	PacBio	retained_intron	471	-0.108529	-0.121785	-0.095575
+SG-NEx	HepG2	PacBio	nmd	319	-0.062912	-0.0751855	-0.0514906
+SG-NEx	HepG2	PacBio	lacks_5prime	95	-0.0271887	-0.0594452	0.00602539
+SG-NEx	HepG2	PacBio	lacks_3prime	107	-0.0594954	-0.0756017	-0.0449292
+SG-NEx	H9	direct_cDNA	length	4324	0.233684	0.225228	0.242222
+SG-NEx	H9	direct_cDNA	coding	3911	0.0905991	0.084761	0.0961862
+SG-NEx	H9	direct_cDNA	retained_intron	2911	-0.0663329	-0.0714839	-0.0610337
+SG-NEx	H9	direct_cDNA	nmd	2061	-0.00595227	-0.0108512	-0.000674234
+SG-NEx	H9	direct_cDNA	lacks_5prime	528	-0.0519888	-0.0661357	-0.0379531
+SG-NEx	H9	direct_cDNA	lacks_3prime	589	-0.0459855	-0.0537241	-0.038917
+SG-NEx	H9	direct_RNA	length	4324	0.192478	0.183521	0.20136
+SG-NEx	H9	direct_RNA	coding	3911	0.0844167	0.0783334	0.0905326
+SG-NEx	H9	direct_RNA	retained_intron	2911	-0.0830678	-0.0883455	-0.0774815
+SG-NEx	H9	direct_RNA	nmd	2061	0.0216263	0.0151056	0.0282558
+SG-NEx	H9	direct_RNA	lacks_5prime	528	-0.058857	-0.0721394	-0.0453013
+SG-NEx	H9	direct_RNA	lacks_3prime	589	-0.0371482	-0.0455675	-0.0288729
+SG-NEx	HEYA8	direct_cDNA	length	3951	0.223684	0.214551	0.232403
+SG-NEx	HEYA8	direct_cDNA	coding	3573	0.0719034	0.0661673	0.0775004
+SG-NEx	HEYA8	direct_cDNA	retained_intron	2638	-0.0413688	-0.0464284	-0.0363044
+SG-NEx	HEYA8	direct_cDNA	nmd	1887	-0.00746838	-0.0130487	-0.0020366
+SG-NEx	HEYA8	direct_cDNA	lacks_5prime	469	-0.0572903	-0.0731353	-0.0420671
+SG-NEx	HEYA8	direct_cDNA	lacks_3prime	541	-0.0476252	-0.0555025	-0.0396962
+SG-NEx	HEYA8	direct_RNA	length	3951	0.18385	0.174686	0.193177
+SG-NEx	HEYA8	direct_RNA	coding	3573	0.0610967	0.0547225	0.0675234
+SG-NEx	HEYA8	direct_RNA	retained_intron	2638	-0.052092	-0.0571941	-0.0468979
+SG-NEx	HEYA8	direct_RNA	nmd	1887	0.0188224	0.0116565	0.0258916
+SG-NEx	HEYA8	direct_RNA	lacks_5prime	469	-0.063902	-0.0790143	-0.0492397
+SG-NEx	HEYA8	direct_RNA	lacks_3prime	541	-0.0435634	-0.0517773	-0.0357822
+SG-NEx	HEYA8	PacBio	length	1762	0.34771	0.328298	0.366929
+SG-NEx	HEYA8	PacBio	coding	1626	0.143133	0.134676	0.151548
+SG-NEx	HEYA8	PacBio	retained_intron	1249	-0.0817081	-0.0892759	-0.0745996
+SG-NEx	HEYA8	PacBio	nmd	903	-0.0463762	-0.0536502	-0.0390918
+SG-NEx	HEYA8	PacBio	lacks_5prime	244	-0.0558062	-0.0769907	-0.0362593
+SG-NEx	HEYA8	PacBio	lacks_3prime	293	-0.0457877	-0.0561997	-0.0356996
+LongBench	H1975	ONT_cDNA	length	8071	0.32407	0.31273	0.33544
+LongBench	H1975	ONT_cDNA	coding	7098	0.123205	0.118244	0.128301
+LongBench	H1975	ONT_cDNA	retained_intron	5271	-0.0729785	-0.0768491	-0.0692626
+LongBench	H1975	ONT_cDNA	nmd	4172	-0.047982	-0.052741	-0.0430555
+LongBench	H1975	ONT_cDNA	lacks_5prime	935	-0.0356031	-0.0460872	-0.0251329
+LongBench	H1975	ONT_cDNA	lacks_3prime	1006	-0.034828	-0.0410016	-0.0290089
+LongBench	H1975	ONT_direct_RNA	length	8071	0.438498	0.427521	0.449708
+LongBench	H1975	ONT_direct_RNA	coding	7098	0.164267	0.15988	0.168952
+LongBench	H1975	ONT_direct_RNA	retained_intron	5271	-0.0848798	-0.088296	-0.0816746
+LongBench	H1975	ONT_direct_RNA	nmd	4172	-0.071687	-0.0761101	-0.0673277
+LongBench	H1975	ONT_direct_RNA	lacks_5prime	935	-0.0332212	-0.0437527	-0.0227255
+LongBench	H1975	ONT_direct_RNA	lacks_3prime	1006	-0.0416708	-0.0476779	-0.0358508
+LongBench	H1975	PacBio	length	8071	0.43592	0.424686	0.44749
+LongBench	H1975	PacBio	coding	7098	0.140968	0.136057	0.146027
+LongBench	H1975	PacBio	retained_intron	5271	-0.0666433	-0.0704177	-0.0627697
+LongBench	H1975	PacBio	nmd	4172	-0.0596184	-0.0642192	-0.0549719
+LongBench	H1975	PacBio	lacks_5prime	935	-0.0550471	-0.0667886	-0.0437421
+LongBench	H1975	PacBio	lacks_3prime	1006	-0.040119	-0.046774	-0.0333578
+LongBench	H2228	ONT_cDNA	length	8040	0.306115	0.295281	0.316425
+LongBench	H2228	ONT_cDNA	coding	7136	0.122349	0.117473	0.127238
+LongBench	H2228	ONT_cDNA	retained_intron	5294	-0.0750141	-0.0788018	-0.0711642
+LongBench	H2228	ONT_cDNA	nmd	4178	-0.0413503	-0.0462932	-0.0363889
+LongBench	H2228	ONT_cDNA	lacks_5prime	953	-0.0342738	-0.0452055	-0.0238533
+LongBench	H2228	ONT_cDNA	lacks_3prime	1024	-0.034942	-0.0406208	-0.0294093
+LongBench	H2228	ONT_direct_RNA	length	8040	0.401019	0.390423	0.411268
+LongBench	H2228	ONT_direct_RNA	coding	7136	0.159846	0.155577	0.164281
+LongBench	H2228	ONT_direct_RNA	retained_intron	5294	-0.0866172	-0.0899763	-0.083374
+LongBench	H2228	ONT_direct_RNA	nmd	4178	-0.0675521	-0.0718284	-0.0632345
+LongBench	H2228	ONT_direct_RNA	lacks_5prime	953	-0.0361826	-0.0462935	-0.0265768
+LongBench	H2228	ONT_direct_RNA	lacks_3prime	1024	-0.0382581	-0.0439529	-0.0324216
+LongBench	H2228	PacBio	length	8040	0.405523	0.394614	0.415864
+LongBench	H2228	PacBio	coding	7136	0.131389	0.126662	0.136216
+LongBench	H2228	PacBio	retained_intron	5294	-0.062927	-0.0668396	-0.0590788
+LongBench	H2228	PacBio	nmd	4178	-0.0567112	-0.0612686	-0.0521872
+LongBench	H2228	PacBio	lacks_5prime	953	-0.0608656	-0.0723948	-0.0492683
+LongBench	H2228	PacBio	lacks_3prime	1024	-0.0388786	-0.0455543	-0.0323593
+LongBench	HCC827	ONT_cDNA	length	7823	0.302381	0.291707	0.313089
+LongBench	HCC827	ONT_cDNA	coding	6885	0.126027	0.120927	0.13114
+LongBench	HCC827	ONT_cDNA	retained_intron	5139	-0.0811061	-0.0851558	-0.0770224
+LongBench	HCC827	ONT_cDNA	nmd	4031	-0.0394595	-0.0445773	-0.0344098
+LongBench	HCC827	ONT_cDNA	lacks_5prime	923	-0.0329162	-0.0439626	-0.0218309
+LongBench	HCC827	ONT_cDNA	lacks_3prime	992	-0.028183	-0.0339405	-0.0225584
+LongBench	HCC827	ONT_direct_RNA	length	7823	0.417261	0.406672	0.428113
+LongBench	HCC827	ONT_direct_RNA	coding	6885	0.169719	0.16523	0.174426
+LongBench	HCC827	ONT_direct_RNA	retained_intron	5139	-0.0941302	-0.0977303	-0.0905584
+LongBench	HCC827	ONT_direct_RNA	nmd	4031	-0.0673282	-0.0717982	-0.0630123
+LongBench	HCC827	ONT_direct_RNA	lacks_5prime	923	-0.0345814	-0.0451377	-0.0243116
+LongBench	HCC827	ONT_direct_RNA	lacks_3prime	992	-0.0329282	-0.0383728	-0.0273916
+LongBench	HCC827	PacBio	length	7823	0.411303	0.400313	0.422421
+LongBench	HCC827	PacBio	coding	6885	0.140959	0.135976	0.145917
+LongBench	HCC827	PacBio	retained_intron	5139	-0.0699748	-0.0739397	-0.0660782
+LongBench	HCC827	PacBio	nmd	4031	-0.0559174	-0.0606691	-0.051394
+LongBench	HCC827	PacBio	lacks_5prime	923	-0.0553937	-0.0674443	-0.0439763
+LongBench	HCC827	PacBio	lacks_3prime	992	-0.0314665	-0.0376037	-0.0252938
+LongBench	H211	ONT_cDNA	length	6880	0.306516	0.294512	0.318486
+LongBench	H211	ONT_cDNA	coding	6058	0.152392	0.147171	0.157742
+LongBench	H211	ONT_cDNA	retained_intron	4528	-0.107415	-0.111769	-0.103077
+LongBench	H211	ONT_cDNA	nmd	3620	-0.0450655	-0.0497971	-0.0403689
+LongBench	H211	ONT_cDNA	lacks_5prime	788	-0.0354792	-0.0456276	-0.0255647
+LongBench	H211	ONT_cDNA	lacks_3prime	867	-0.0333223	-0.0402746	-0.0268326
+LongBench	H211	ONT_direct_RNA	length	6880	0.416778	0.405908	0.428128
+LongBench	H211	ONT_direct_RNA	coding	6058	0.189487	0.184668	0.194255
+LongBench	H211	ONT_direct_RNA	retained_intron	4528	-0.118521	-0.122319	-0.114458
+LongBench	H211	ONT_direct_RNA	nmd	3620	-0.0663652	-0.070694	-0.0621102
+LongBench	H211	ONT_direct_RNA	lacks_5prime	788	-0.0245227	-0.0335679	-0.015751
+LongBench	H211	ONT_direct_RNA	lacks_3prime	867	-0.0413369	-0.0478322	-0.0350893
+LongBench	H211	PacBio	length	6880	0.432011	0.421246	0.443198
+LongBench	H211	PacBio	coding	6058	0.142318	0.137014	0.147578
+LongBench	H211	PacBio	retained_intron	4528	-0.0754112	-0.0801755	-0.0707988
+LongBench	H211	PacBio	nmd	3620	-0.051887	-0.0564924	-0.0473005
+LongBench	H211	PacBio	lacks_5prime	788	-0.0556105	-0.0665653	-0.0450977
+LongBench	H211	PacBio	lacks_3prime	867	-0.0417932	-0.0489103	-0.0349204
+LongBench	H526	ONT_cDNA	length	7583	0.287239	0.276609	0.298611
+LongBench	H526	ONT_cDNA	coding	6636	0.137985	0.13315	0.142907
+LongBench	H526	ONT_cDNA	retained_intron	4941	-0.0933739	-0.0972729	-0.0892359
+LongBench	H526	ONT_cDNA	nmd	3895	-0.0405447	-0.0450658	-0.0361173
+LongBench	H526	ONT_cDNA	lacks_5prime	887	-0.0375811	-0.0476092	-0.0277895
+LongBench	H526	ONT_cDNA	lacks_3prime	956	-0.0375763	-0.0434208	-0.0316344
+LongBench	H526	ONT_direct_RNA	length	7583	0.398787	0.388385	0.408817
+LongBench	H526	ONT_direct_RNA	coding	6636	0.170766	0.166608	0.175428
+LongBench	H526	ONT_direct_RNA	retained_intron	4941	-0.102147	-0.105576	-0.0986184
+LongBench	H526	ONT_direct_RNA	nmd	3895	-0.0605519	-0.0645576	-0.0565301
+LongBench	H526	ONT_direct_RNA	lacks_5prime	887	-0.0326194	-0.0420116	-0.0232389
+LongBench	H526	ONT_direct_RNA	lacks_3prime	956	-0.0447847	-0.0509103	-0.039006
+LongBench	H526	PacBio	length	7583	0.398491	0.387994	0.409328
+LongBench	H526	PacBio	coding	6636	0.136656	0.131508	0.141695
+LongBench	H526	PacBio	retained_intron	4941	-0.0727136	-0.0771266	-0.0683716
+LongBench	H526	PacBio	nmd	3895	-0.0473652	-0.0518074	-0.0430314
+LongBench	H526	PacBio	lacks_5prime	887	-0.0595791	-0.0708663	-0.0481159
+LongBench	H526	PacBio	lacks_3prime	956	-0.0437834	-0.0509909	-0.0369489
+LongBench	H146	ONT_cDNA	length	7667	0.287151	0.276192	0.297779
+LongBench	H146	ONT_cDNA	coding	6692	0.148602	0.14351	0.153559
+LongBench	H146	ONT_cDNA	retained_intron	4949	-0.106433	-0.110778	-0.102093
+LongBench	H146	ONT_cDNA	nmd	3940	-0.0399452	-0.0443682	-0.0355068
+LongBench	H146	ONT_cDNA	lacks_5prime	913	-0.0392373	-0.0495192	-0.028993
+LongBench	H146	ONT_cDNA	lacks_3prime	999	-0.0345224	-0.0402694	-0.0288552
+LongBench	H146	ONT_direct_RNA	length	7667	0.425198	0.414998	0.435559
+LongBench	H146	ONT_direct_RNA	coding	6692	0.188616	0.184189	0.19294
+LongBench	H146	ONT_direct_RNA	retained_intron	4949	-0.11596	-0.119829	-0.112201
+LongBench	H146	ONT_direct_RNA	nmd	3940	-0.0633917	-0.0673448	-0.0594136
+LongBench	H146	ONT_direct_RNA	lacks_5prime	913	-0.037609	-0.047095	-0.028908
+LongBench	H146	ONT_direct_RNA	lacks_3prime	999	-0.0443351	-0.0500867	-0.0385863
+LongBench	H146	PacBio	length	7667	0.409975	0.399855	0.42038
+LongBench	H146	PacBio	coding	6692	0.14021	0.135236	0.145167
+LongBench	H146	PacBio	retained_intron	4949	-0.0741423	-0.0788005	-0.0695185
+LongBench	H146	PacBio	nmd	3940	-0.0478799	-0.0521184	-0.0436585
+LongBench	H146	PacBio	lacks_5prime	913	-0.0558839	-0.0670305	-0.0448105
+LongBench	H146	PacBio	lacks_3prime	999	-0.0448596	-0.0516153	-0.0384334
+LongBench	H69	ONT_cDNA	length	7846	0.30377	0.292895	0.314746
+LongBench	H69	ONT_cDNA	coding	6843	0.146944	0.142104	0.15187
+LongBench	H69	ONT_cDNA	retained_intron	5095	-0.100652	-0.104863	-0.0965471
+LongBench	H69	ONT_cDNA	nmd	4019	-0.045574	-0.0499429	-0.0411491
+LongBench	H69	ONT_cDNA	lacks_5prime	918	-0.0363174	-0.0462484	-0.0264886
+LongBench	H69	ONT_cDNA	lacks_3prime	981	-0.0340957	-0.0401735	-0.0282538
+LongBench	H69	ONT_direct_RNA	length	7846	0.419654	0.409344	0.429812
+LongBench	H69	ONT_direct_RNA	coding	6843	0.183298	0.178927	0.187777
+LongBench	H69	ONT_direct_RNA	retained_intron	5095	-0.113167	-0.116892	-0.109492
+LongBench	H69	ONT_direct_RNA	nmd	4019	-0.0639329	-0.0678855	-0.0598405
+LongBench	H69	ONT_direct_RNA	lacks_5prime	918	-0.0338463	-0.0434528	-0.0244679
+LongBench	H69	ONT_direct_RNA	lacks_3prime	981	-0.0412938	-0.0473095	-0.0355901
+LongBench	H69	PacBio	length	7846	0.411176	0.400895	0.421533
+LongBench	H69	PacBio	coding	6843	0.133614	0.128629	0.138554
+LongBench	H69	PacBio	retained_intron	5095	-0.069565	-0.0739041	-0.0652206
+LongBench	H69	PacBio	nmd	4019	-0.0486737	-0.0530649	-0.0443781
+LongBench	H69	PacBio	lacks_5prime	918	-0.0533994	-0.0639304	-0.0428523
+LongBench	H69	PacBio	lacks_3prime	981	-0.0418195	-0.0484917	-0.0353806
+LongBench	SHP77	ONT_cDNA	length	7702	0.297225	0.286379	0.308126
+LongBench	SHP77	ONT_cDNA	coding	6719	0.136535	0.131693	0.141515
+LongBench	SHP77	ONT_cDNA	retained_intron	4994	-0.085732	-0.0896742	-0.0816581
+LongBench	SHP77	ONT_cDNA	nmd	3957	-0.0473991	-0.0518905	-0.04295
+LongBench	SHP77	ONT_cDNA	lacks_5prime	890	-0.032415	-0.0426239	-0.0225561
+LongBench	SHP77	ONT_cDNA	lacks_3prime	969	-0.0292027	-0.0352739	-0.0232254
+LongBench	SHP77	ONT_direct_RNA	length	7702	0.408207	0.397897	0.419018
+LongBench	SHP77	ONT_direct_RNA	coding	6719	0.169584	0.165196	0.173984
+LongBench	SHP77	ONT_direct_RNA	retained_intron	4994	-0.0953121	-0.0987674	-0.0919214
+LongBench	SHP77	ONT_direct_RNA	nmd	3957	-0.0647955	-0.0689713	-0.0605743
+LongBench	SHP77	ONT_direct_RNA	lacks_5prime	890	-0.0345005	-0.04434	-0.0252057
+LongBench	SHP77	ONT_direct_RNA	lacks_3prime	969	-0.0366643	-0.0426188	-0.0310149
+LongBench	SHP77	PacBio	length	7702	0.411382	0.401369	0.421552
+LongBench	SHP77	PacBio	coding	6719	0.131572	0.126539	0.136654
+LongBench	SHP77	PacBio	retained_intron	4994	-0.0619212	-0.0662748	-0.0575895
+LongBench	SHP77	PacBio	nmd	3957	-0.0522045	-0.0567228	-0.0475289
+LongBench	SHP77	PacBio	lacks_5prime	890	-0.0542778	-0.0653714	-0.0433785
+LongBench	SHP77	PacBio	lacks_3prime	969	-0.0381955	-0.0452589	-0.0314642
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	length	3650.83	0.300198	0.285767	0.315444
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	coding	3177.83	0.112864	0.106006	0.119745
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	retained_intron	2280.83	-0.066203	-0.0725507	-0.0597285
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	nmd	1580	-0.04815	-0.0548014	-0.0415955
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	lacks_5prime	317.667	-0.0648972	-0.0811496	-0.0500694
+GTEx	Brain - Cerebellar Hemisphere	nanopore_cDNA	lacks_3prime	382.833	-0.0389285	-0.0489174	-0.0299415
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	length	2530.6	0.294854	0.275801	0.314027
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	coding	2196	0.0994758	0.0921327	0.106734
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	retained_intron	1494.2	-0.0514479	-0.0573069	-0.0457276
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	nmd	1012.4	-0.056352	-0.0653028	-0.048101
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	lacks_5prime	178.8	-0.0709845	-0.0993921	-0.0454546
+GTEx	Brain - Frontal Cortex (BA9)	nanopore_cDNA	lacks_3prime	206	-0.0377381	-0.053639	-0.0243664
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	length	1675.33	0.313532	0.288123	0.33922
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	coding	1448	0.103298	0.0945088	0.112685
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	retained_intron	985.333	-0.0559001	-0.0630487	-0.049083
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	nmd	657	-0.056261	-0.0670327	-0.0454802
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	lacks_5prime	105.833	-0.0678675	-0.109365	-0.030678
+GTEx	Brain - Putamen (basal ganglia)	nanopore_cDNA	lacks_3prime	125.167	-0.0370001	-0.058505	-0.0193427
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	length	3228.33	0.361604	0.34333	0.380209
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	coding	2849.33	0.121226	0.114909	0.127714
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	retained_intron	1970.33	-0.0644342	-0.0695686	-0.059535
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	nmd	1377.17	-0.0625704	-0.0697821	-0.0555376
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	lacks_5prime	256.667	-0.0709516	-0.091432	-0.0522541
+GTEx	Cells - Cultured fibroblasts	nanopore_cDNA	lacks_3prime	330.833	-0.0440714	-0.0558366	-0.0338024
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	length	2241.67	0.377638	0.35382	0.401522
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	coding	1956.83	0.129015	0.120719	0.137642
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	retained_intron	1352.33	-0.0702777	-0.0768298	-0.0638662
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	nmd	902.5	-0.0685046	-0.0791904	-0.0586988
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	lacks_5prime	165.167	-0.0634695	-0.089516	-0.0395087
+GTEx	Heart - Atrial Appendage	nanopore_cDNA	lacks_3prime	209.667	-0.0415739	-0.0575226	-0.0276846
+GTEx	Heart - Left Ventricle	nanopore_cDNA	length	1472	0.391583	0.359745	0.422779
+GTEx	Heart - Left Ventricle	nanopore_cDNA	coding	1291.86	0.124527	0.113909	0.135157
+GTEx	Heart - Left Ventricle	nanopore_cDNA	retained_intron	906.714	-0.0603297	-0.0685807	-0.052597
+GTEx	Heart - Left Ventricle	nanopore_cDNA	nmd	579.571	-0.0744209	-0.0875884	-0.0613403
+GTEx	Heart - Left Ventricle	nanopore_cDNA	lacks_5prime	94.8571	-0.0379401	-0.0654227	-0.0134839
+GTEx	Heart - Left Ventricle	nanopore_cDNA	lacks_3prime	134.857	-0.0467253	-0.0689116	-0.0271347
+GTEx	Liver	nanopore_cDNA	length	2053.8	0.365488	0.341636	0.389861
+GTEx	Liver	nanopore_cDNA	coding	1806	0.120571	0.112035	0.129367
+GTEx	Liver	nanopore_cDNA	retained_intron	1244.6	-0.0644252	-0.0715034	-0.0574853
+GTEx	Liver	nanopore_cDNA	nmd	822.6	-0.0646868	-0.0752649	-0.0545977
+GTEx	Liver	nanopore_cDNA	lacks_5prime	134.2	-0.0784529	-0.110299	-0.0490578
+GTEx	Liver	nanopore_cDNA	lacks_3prime	173.6	-0.0486913	-0.0659192	-0.0334803
+GTEx	Lung	nanopore_cDNA	length	2827.83	0.356118	0.336806	0.376754
+GTEx	Lung	nanopore_cDNA	coding	2479.33	0.129114	0.121726	0.13675
+GTEx	Lung	nanopore_cDNA	retained_intron	1711.83	-0.0759796	-0.0822198	-0.0697685
+GTEx	Lung	nanopore_cDNA	nmd	1136.83	-0.0608996	-0.0692316	-0.0528534
+GTEx	Lung	nanopore_cDNA	lacks_5prime	202.333	-0.0699742	-0.0938802	-0.048175
+GTEx	Lung	nanopore_cDNA	lacks_3prime	250.167	-0.043412	-0.0572795	-0.0319807
+GTEx	Muscle - Skeletal	nanopore_cDNA	length	2234.83	0.375961	0.352429	0.398585
+GTEx	Muscle - Skeletal	nanopore_cDNA	coding	1967	0.122525	0.114208	0.130872
+GTEx	Muscle - Skeletal	nanopore_cDNA	retained_intron	1387.5	-0.0578879	-0.0638804	-0.0517394
+GTEx	Muscle - Skeletal	nanopore_cDNA	nmd	931.333	-0.0709046	-0.0812174	-0.0614413
+GTEx	Muscle - Skeletal	nanopore_cDNA	lacks_5prime	173	-0.069224	-0.0961982	-0.0445118
+GTEx	Muscle - Skeletal	nanopore_cDNA	lacks_3prime	217.333	-0.0424545	-0.058513	-0.0283464
